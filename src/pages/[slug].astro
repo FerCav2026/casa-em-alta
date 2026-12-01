@@ -489,6 +489,13 @@ const posts: Record<string, { titulo: string; descricao: string; categoria: stri
     dataCriacao: '2026-11-25',
     dataModificacao: '2026-11-25',
   },
+  'ventilador-de-teto-com-controle-remoto': {
+    titulo: 'Ventilador de Teto com Controle Remoto: 5 Modelos Comparados',
+    descricao: 'Ventilador de teto com controle remoto: compare 5 modelos Ventisol, Arno e Airwit entre os mais vendidos da Amazon, com motor, luz e notas.',
+    categoria: 'Rankings e Listas',
+    dataCriacao: '2026-12-01',
+    dataModificacao: '2026-12-01',
+  },
 };
 
 export function getStaticPaths() {
@@ -558,6 +565,7 @@ export function getStaticPaths() {
     'climatizador-wap': {},
     'mixer-3-em-1': {},
     'melhor-ferro-de-passar-roupa': {},
+    'ventilador-de-teto-com-controle-remoto': {},
     'extratora-wap': {},
     'melhor-batedeira-planetaria': {},
   }).map((slug) => ({ params: { slug } }));
@@ -667,6 +675,7 @@ const isClimatizadorMidea = slug === 'climatizador-midea';
 const isClimatizadorWap = slug === 'climatizador-wap';
 const isMixer3em1 = slug === 'mixer-3-em-1';
 const isMelhorFerroPassarRoupa = slug === 'melhor-ferro-de-passar-roupa';
+const isVentiladorTetoControleRemoto = slug === 'ventilador-de-teto-com-controle-remoto';
 const isExtratoraWap = slug === 'extratora-wap';
 const isMelhorBatedeiraPlanetaria = slug === 'melhor-batedeira-planetaria';
 
@@ -735,13 +744,14 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
   : isClimatizadorWap ? '/images/climatizador-wap/capa-climatizador-wap.webp'
   : isMixer3em1 ? '/images/mixer-3-em-1/capa-mixer-3-em-1.webp'
   : isMelhorFerroPassarRoupa ? '/images/melhor-ferro-de-passar-roupa/capa-melhor-ferro-de-passar-roupa.webp'
+  : isVentiladorTetoControleRemoto ? '/images/ventilador-de-teto-com-controle-remoto/capa-ventilador-de-teto-com-controle-remoto.webp'
   : isExtratoraWap ? '/images/extratora-wap/capa-extratora-wap.webp'
   : isMelhorBatedeiraPlanetaria ? '/images/melhor-batedeira-planetaria/capa-melhor-batedeira-planetaria.webp'
   : undefined;
 ---
 
 <BaseLayout
-  title={isPanelaEletricaOuConvencional || isMelhoresCafeteiras || isProjetorShopee || isComoArrumarArmarios || isLavaSeca || isFrigideiraAntiaderenteFerro || isFrigideira || isMelhorFrigideiraAntiaderente || isMelhorClimatizador || isArCondicionadoPortatil || isMelhorVentiladorColuna || isMelhorUmidificadorQuarto || isClimatizadorOuVentilador || isMelhorFrigobar || isMelhorSanduicheira || isMelhorCooktop || isMelhorMopGiratorio || isClimatizadorQuenteFrio || isClimatizadorMidea || isClimatizadorWap || isMixer3em1 || isMelhorFerroPassarRoupa || isExtratoraWap || isMelhorBatedeiraPlanetaria ? post.titulo : `${post.titulo} - Casa em Alta`}
+  title={isPanelaEletricaOuConvencional || isMelhoresCafeteiras || isProjetorShopee || isComoArrumarArmarios || isLavaSeca || isFrigideiraAntiaderenteFerro || isFrigideira || isMelhorFrigideiraAntiaderente || isMelhorClimatizador || isArCondicionadoPortatil || isMelhorVentiladorColuna || isMelhorUmidificadorQuarto || isClimatizadorOuVentilador || isMelhorFrigobar || isMelhorSanduicheira || isMelhorCooktop || isMelhorMopGiratorio || isClimatizadorQuenteFrio || isClimatizadorMidea || isClimatizadorWap || isMixer3em1 || isMelhorFerroPassarRoupa || isVentiladorTetoControleRemoto || isExtratoraWap || isMelhorBatedeiraPlanetaria ? post.titulo : `${post.titulo} - Casa em Alta`}
   description={post.descricao}
   image={coverImage}
   type="article"
@@ -33460,6 +33470,627 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
             <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
               <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
               <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Climatizador WAP: Qual Modelo Escolher</span>
+            </div>
+          </a>
+        </div>
+        </div>
+
+      </div>
+    )}
+
+    {isVentiladorTetoControleRemoto && (
+      <div>
+
+        <!-- Capa -->
+        <div class="rounded-2xl overflow-hidden mb-8 shadow-md">
+          <img src="/images/ventilador-de-teto-com-controle-remoto/capa-ventilador-de-teto-com-controle-remoto.webp" alt="Quarto com ventilador de teto branco ligado e controle remoto sobre a cabeceira" width="1280" height="720" class="w-full h-auto object-cover" loading="eager" />
+        </div>
+
+        <!-- Introdução -->
+        <div class="bg-orange-50 border border-orange-100 rounded-2xl p-6 mb-8">
+          <p class="text-slate-800 text-base leading-relaxed mb-3">
+            Para sala e quarto, o ventilador de teto com controle remoto pelo qual sugerimos começar é o Ventisol Aires: é o mais avaliado da lista, com 6.222 avaliações e nota 4,6, tem motor inverter de 30 W, 6 velocidades e timer de 4 horas. Para ambientes maiores, o Arno Ultimate VX15 indica uma área de até 25 m².
+          </p>
+          <p class="text-slate-800 text-base leading-relaxed mb-3">
+            Já tive ventilador de teto em casa. Parece que ventila pouco, mas ajuda muito: eu só dormia com ele ligado. O barulho era suportável e não nos incomodava. O que atrapalha o sono de verdade é o calor.
+          </p>
+          <p class="text-slate-800 text-base leading-relaxed">
+            Não testei os cinco modelos abaixo. Este artigo é uma comparação feita com os dados dos anúncios da Amazon Brasil, consultados em 01/12/2026, na busca por "Ventilador de Teto com Controle Remoto" ordenada pelos mais vendidos.
+          </p>
+        </div>
+
+        <!-- Em resumo -->
+        <div class="bg-purple-50 border border-purple-100 rounded-2xl p-6 mb-10">
+          <p class="text-slate-800 font-bold text-base mb-3">Em resumo</p>
+          <p class="text-sm text-slate-700 leading-relaxed">
+            Mais avaliado: <a href="#avaliacao-ventisol-aires" class="text-orange-500 font-semibold hover:underline"><strong>Ventisol Aires</strong></a>. Primeiro da busca: <a href="#avaliacao-ventisol-fenix" class="text-orange-500 font-semibold hover:underline"><strong>Ventisol Fênix</strong></a>. Para ambientes maiores: <a href="#avaliacao-arno-ultimate-vx15" class="text-orange-500 font-semibold hover:underline"><strong>Arno Ultimate VX15</strong></a>. Opção de entrada, que não é ventilador fixo: <a href="#avaliacao-lampada-ventilador-led" class="text-orange-500 font-semibold hover:underline"><strong>lâmpada com ventilador</strong></a>. Motor BLDC e função reversa: <a href="#avaliacao-airwit-91cm" class="text-orange-500 font-semibold hover:underline"><strong>Airwit 91 cm</strong></a>.
+          </p>
+        </div>
+
+        <!-- Índice -->
+        <nav class="border border-slate-200 rounded-2xl p-6 mb-10 bg-white">
+          <p class="font-bold text-slate-800 mb-3">Índice</p>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#tabela-comparativa" class="text-orange-500 hover:text-orange-600 font-medium">Comparação dos cinco ventiladores de teto</a></li>
+            <li><a href="#sala-ou-quarto" class="text-orange-500 hover:text-orange-600 font-medium">Ventilador de teto para sala ou para quarto</a></li>
+            <li><a href="#barulho-consumo-altura" class="text-orange-500 hover:text-orange-600 font-medium">Ventilador de teto silencioso, consumo e altura do teto</a></li>
+            <li><a href="#modelos" class="text-orange-500 hover:text-orange-600 font-medium">Os 5 modelos analisados</a></li>
+            <li><a href="#faq" class="text-orange-500 hover:text-orange-600 font-medium">Perguntas frequentes</a></li>
+          </ul>
+        </nav>
+
+        <h2 id="tabela-comparativa" class="text-2xl font-bold text-slate-900 mb-4">Comparação dos cinco ventiladores de teto com controle remoto</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-4">
+          A tabela reúne o que cada anúncio informa. Um dos cinco, a lâmpada com ventilador, é de outra categoria: não é fixado no forro e serve como alternativa simples.
+        </p>
+        <div class="overflow-x-auto mb-3">
+          <table class="w-full text-sm border-collapse"><caption class="sr-only">Comparação de 5 ventiladores de teto com controle remoto: tipo, motor, velocidades, luz e nota (fontes: anúncios da Amazon Brasil, 01/12/2026)</caption>
+            <thead>
+              <tr class="bg-slate-100">
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Modelo</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Tipo</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Motor</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Velocidades</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Luz</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Nota (avaliações)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-ventisol-aires" class="text-orange-600 hover:text-orange-700 underline font-semibold">Ventisol Aires</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Ventilador de teto</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Inverter, 30 W</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">6</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">2 luminárias</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,6 (6.222)</td>
+              </tr>
+              <tr class="bg-slate-50">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-ventisol-fenix" class="text-orange-600 hover:text-orange-700 underline font-semibold">Ventisol Fênix</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Ventilador de teto</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Brushless, inverter</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Não informado</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">LED integrado</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,6 (862)</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-arno-ultimate-vx15" class="text-orange-600 hover:text-orange-700 underline font-semibold">Arno Ultimate VX15</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Ventilador de teto</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">150 W (total, com 2 lâmpadas)</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">6</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Até 2 lâmpadas, não incluídas</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,6 (4.357)</td>
+              </tr>
+              <tr class="bg-slate-50">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-lampada-ventilador-led" class="text-orange-600 hover:text-orange-700 underline font-semibold">Lâmpada com ventilador</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Lâmpada com hélices (E27)</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Não informado</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">3</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">LED 60 W</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,3 (482)</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-airwit-91cm" class="text-orange-600 hover:text-orange-700 underline font-semibold">Airwit 91 cm</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Ventilador de teto</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">BLDC</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">6</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">LED 20 W, 3 cores</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,7 (23)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-slate-500 text-xs mb-10">Dados dos anúncios da Amazon Brasil em 01/12/2026. "Não informado" significa que o anúncio não traz esse dado.</p>
+
+        <h2 id="sala-ou-quarto" class="text-2xl font-bold text-slate-900 mb-4">Ventilador de teto para sala ou para quarto</h2>
+        <ul class="list-disc list-inside space-y-2 text-slate-700 mb-10 ml-2">
+          <li><strong>No quarto,</strong> pesam o barulho em velocidade baixa e o timer para desligar sozinho. O Aires tem timer de até 4 horas e o Arno tem modo Dormir e timer, segundo os anúncios.</li>
+          <li><strong>Na sala,</strong> contam o diâmetro e a área indicada. O Arno indica até 25 m², o Fênix tem 96 cm de diâmetro e o Airwit cerca de 90 cm.</li>
+          <li><strong>Com luz ou sem luz:</strong> o Fênix traz placa LED integrada, o Airwit tem luz com 3 cores, e o Aires e o Arno aceitam lâmpadas. Confira o que vem incluso.</li>
+        </ul>
+
+        <h2 id="barulho-consumo-altura" class="text-2xl font-bold text-slate-900 mb-4">Ventilador de teto silencioso, consumo e altura do teto</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-4">
+          <strong>Barulho.</strong> Nenhum anúncio informa decibéis. Os modelos Ventisol citam motor inverter, o Airwit cita motor BLDC e a lâmpada com ventilador promete funcionamento silencioso. Não medimos. No ventilador que tive, o barulho era suportável.
+        </p>
+        <p class="text-slate-700 text-base leading-relaxed mb-4">
+          <strong>Consumo.</strong> Multiplique a potência pelas horas de uso. Um modelo de 30 W, como o Aires, ligado por 8 horas consome 0,24 kWh. Os 150 W do Arno são o total com duas lâmpadas incandescentes, segundo o anúncio, então o motor sozinho gasta menos que isso. Multiplique pelo valor do kWh da sua conta de luz para ver o custo. Para comparar com outros aparelhos da casa, veja <a href="/quanto-gasta-de-energia-eletrodomesticos" class="text-orange-500 font-semibold hover:underline">quanto cada eletrodoméstico gasta de energia</a>. O Fênix e o Airwit não informam a potência do motor.
+        </p>
+        <p class="text-slate-700 text-base leading-relaxed mb-10">
+          <strong>Altura do teto.</strong> Em pé-direito baixo, olhe a altura do aparelho. A ficha do Aires informa 14 cm e a do Fênix, 46 cm. Antes de comprar, confira no manual a distância mínima entre as pás e o piso.
+        </p>
+
+        <h2 id="modelos" class="text-2xl font-bold text-slate-900 mb-4">Os 5 modelos analisados</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-8">
+          Posições, notas, estoque e compras do mês são os que apareciam em 01/12/2026 e podem mudar.
+        </p>
+
+        <h3 id="ventisol-aires" class="text-xl font-bold text-slate-900 mb-3">Ventisol Aires: o ventilador de teto mais avaliado da lista</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          O Aires ficou em 4º na busca por mais vendidos, com mais de 2 mil compras no mês passado. É o líder em avaliações: nota 4,6 de 5 em 6.222 opiniões, bem acima dos outros quatro.
+        </p>
+
+        <div id="avaliacao-ventisol-aires" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-orange-500 px-6 py-4">
+            <span class="inline-block bg-white text-orange-600 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Mais avaliado</span>
+            <p class="text-white font-black text-xl">Ventisol Aires Inverter, 6 velocidades (modelo 14222)</p>
+            <p class="text-orange-100 text-sm mt-1">Bivolt, segundo o título do anúncio (Amazon Brasil, consultado em 01/12/2026)</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-40 md:w-44 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-4 h-64">
+              <img src="/images/ventilador-de-teto-com-controle-remoto/ventisol-aires-2.webp" alt="Ventilador de teto Ventisol Aires branco com três pás e lustre pendente" width="1280" height="739" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                O Ventisol Aires usa motor inverter de 30 W, que a marca anuncia como até 75% mais econômico que os ventiladores convencionais. Tem 6 velocidades, timer de até 4 horas e controle remoto incluído. O anúncio cita lustre para duas luminárias.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0B9NRQDD8?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Motor:</strong> inverter, 30 W</li>
+                <li><strong>Velocidades:</strong> 6</li>
+                <li><strong>Timer:</strong> até 4 horas</li>
+                <li><strong>Luz:</strong> lustre com duas luminárias</li>
+                <li><strong>Medidas:</strong> 80 x 80 cm, 14 cm de altura</li>
+                <li><strong>Peso:</strong> 3,1 kg</li>
+                <li><strong>Garantia:</strong> 12 meses, segundo a ficha</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Maior número de avaliações da lista</li>
+                    <li>Motor inverter de 30 W, que o anúncio apresenta como econômico</li>
+                    <li>Timer de 4 horas, útil no quarto</li>
+                    <li>Altura de 14 cm, a menor informada na ficha</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>A ficha lista só o ventilador e o controle como itens incluídos, então as lâmpadas do lustre podem ser compradas à parte</li>
+                    <li>Diâmetro menor que o do Fênix e o do Airwit</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> o ponto de partida para quem quer um modelo com muito histórico de avaliações, consumo baixo e timer para dormir.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="ventisol-fenix" class="text-xl font-bold text-slate-900 mb-3">Ventisol Fênix: o primeiro da busca por mais vendidos</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          O Fênix com placa LED apareceu em 1º na busca e tinha mais de 2 mil compras no mês passado. A nota é 4,6 de 5, em 862 avaliações.
+        </p>
+
+        <div id="avaliacao-ventisol-fenix" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-slate-800 px-6 py-4">
+            <span class="inline-block bg-white text-slate-800 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Primeiro da busca</span>
+            <p class="text-white font-black text-xl">Ventisol Fênix Inverter com placa LED (modelo 14217)</p>
+            <p class="text-slate-300 text-sm mt-1">Bivolt, branco (Amazon Brasil, consultado em 01/12/2026)</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-40 md:w-44 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-4 h-64">
+              <img src="/images/ventilador-de-teto-com-controle-remoto/ventisol-fenix-1.webp" alt="Ventilador de teto Ventisol Fênix branco com três pás e luminária redonda" width="838" height="684" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                O Fênix tem motor brushless inverter, motor e haste em aço tratado e placa LED integrada, ou seja, a luz já vem incluída. O anúncio informa selo A do Inmetro, rotação de 410 RPM e controle remoto.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0CLT37N72?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Motor:</strong> brushless, inverter</li>
+                <li><strong>Luz:</strong> placa LED integrada</li>
+                <li><strong>Rotação:</strong> 410 RPM</li>
+                <li><strong>Medidas:</strong> 96 x 96 cm, 46 cm de altura</li>
+                <li><strong>Peso:</strong> 3,5 kg</li>
+                <li><strong>Eficiência:</strong> selo A do Inmetro, segundo o anúncio</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Luz LED já integrada</li>
+                    <li>Selo A do Inmetro, segundo o anúncio</li>
+                    <li>Primeiro lugar na busca</li>
+                    <li>Diâmetro de 96 cm, o maior da lista</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>O anúncio não informa potência nem número de velocidades</li>
+                    <li>Mais alto que o Aires, 46 cm contra 14 cm</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para quem quer luz integrada e um diâmetro maior, e aceita conferir os dados que o anúncio não traz.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="arno-ultimate-vx15" class="text-xl font-bold text-slate-900 mb-3">Arno Ultimate VX15: indicado para até 25 m²</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          A Arno aparece uma vez na lista dos mais vendidos, com o Ultimate VX15 em 14º. Tem nota 4,6 de 5 em 4.357 avaliações, o segundo maior volume entre os cinco.
+        </p>
+
+        <div id="avaliacao-arno-ultimate-vx15" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-orange-500 px-6 py-4">
+            <span class="inline-block bg-white text-orange-600 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Para ambientes maiores</span>
+            <p class="text-white font-black text-xl">Arno Ultimate VX15, prata</p>
+            <p class="text-orange-100 text-sm mt-1">Bivolt, 3 pás (Amazon Brasil, consultado em 01/12/2026)</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-40 md:w-44 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-4 h-64">
+              <img src="/images/ventilador-de-teto-com-controle-remoto/arno-ultimate-vx15-1.webp" alt="Ventilador de teto Arno Ultimate prata com três pás e controle remoto na mão" width="1093" height="947" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                O Arno Ultimate tem 150 W, 6 velocidades e quatro funções no controle: Dormir, Brisa, Exaustor e Timer. O anúncio indica ambientes de até 25 m², informa 150 W de potência total, com duas lâmpadas incandescentes, cita instalação com apenas 2 fios e selo Procel de eficiência A. Aceita até duas lâmpadas de até 14 cm, que não acompanham o produto.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0CP4CS1XJ?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Potência:</strong> 150 W no total, com duas lâmpadas incandescentes, segundo o anúncio</li>
+                <li><strong>Velocidades:</strong> 6</li>
+                <li><strong>Funções:</strong> Dormir, Brisa, Exaustor e Timer</li>
+                <li><strong>Pás:</strong> 3</li>
+                <li><strong>Ambiente indicado:</strong> até 25 m²</li>
+                <li><strong>Luz:</strong> até 2 lâmpadas, não incluídas</li>
+                <li><strong>Eficiência:</strong> Procel A</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Indicado para a maior área da lista, 25 m²</li>
+                    <li>Modo Dormir e timer no controle</li>
+                    <li>Selo Procel A</li>
+                    <li>Fabricado no Brasil, segundo a ficha</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Preço mais alto da lista na consulta</li>
+                    <li>As lâmpadas não acompanham</li>
+                    <li>O anúncio informa 150 W de potência total, contando duas lâmpadas incandescentes</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para sala grande e para quem prefere uma marca tradicional, aceitando pagar mais e comprar as lâmpadas à parte.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="lampada-ventilador-led" class="text-xl font-bold text-slate-900 mb-3">Lâmpada com ventilador: a opção de entrada, que não é um ventilador de teto fixo</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          Apareceu em 3º na busca, com mais de 1 mil compras no mês passado e nota 4,3 de 5 em 482 avaliações. Chama atenção pelo preço, o menor da lista, mas é um produto de outra categoria.
+        </p>
+
+        <div id="avaliacao-lampada-ventilador-led" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-slate-800 px-6 py-4">
+            <span class="inline-block bg-white text-slate-800 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Opção de entrada</span>
+            <p class="text-white font-black text-xl">Lâmpada com ventilador LED 60W, base E27, com controle remoto</p>
+            <p class="text-slate-300 text-sm mt-1">Bivolt, marca genérica (Amazon Brasil, consultado em 01/12/2026)</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-40 md:w-44 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-4 h-64">
+              <img src="/images/ventilador-de-teto-com-controle-remoto/lampada-ventilador-led-3.webp" alt="Lâmpada com ventilador de hélices rosqueada no teto de um quarto, com o ar em movimento" width="1000" height="1000" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                Este item não é um ventilador fixado no forro. É uma lâmpada com hélices que rosqueia na base E27, como uma lâmpada comum, e tem luz LED de 60 W com três tons e 3 velocidades, tudo no controle remoto. Serve para quem mora de aluguel ou não quer mexer na fiação. O fluxo de ar de um modelo deste tamanho tende a ser bem menor que o de um ventilador de teto de verdade. O anúncio promete funcionamento silencioso, que não conseguimos confirmar.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0G59J279Q?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Tipo:</strong> lâmpada com hélices, base E27</li>
+                <li><strong>Luz:</strong> LED 60 W, 3 tons</li>
+                <li><strong>Velocidades:</strong> 3</li>
+                <li><strong>Controle:</strong> remoto, infravermelho</li>
+                <li><strong>Voltagem:</strong> 85 V a 265 V, segundo o anúncio</li>
+                <li><strong>Material:</strong> plástico</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Instalação sem furar o teto, segundo o anúncio</li>
+                    <li>Luz e ventilação em um item só</li>
+                    <li>O menor preço da lista</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Marca genérica, com poucos dados técnicos</li>
+                    <li>O anúncio não informa a potência do motor nem o ruído em decibéis</li>
+                    <li>Alcance de ar menor que o dos ventiladores fixos</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> uma solução simples para quarto pequeno ou imóvel alugado, mas não substitui um ventilador de teto em sala ou quarto grande.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="airwit-91cm" class="text-xl font-bold text-slate-900 mb-3">Airwit 91 cm: motor BLDC e função reversa</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          O Airwit de 91 cm ficou em 12º, com mais de 200 compras no mês passado. A nota é 4,7 de 5, mas em apenas 23 avaliações, então é cedo para tirar conclusões.
+        </p>
+
+        <div id="avaliacao-airwit-91cm" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-orange-500 px-6 py-4">
+            <span class="inline-block bg-white text-orange-600 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Motor BLDC</span>
+            <p class="text-white font-black text-xl">Airwit Ventilador de Teto 91 cm, branco, com controle remoto</p>
+            <p class="text-orange-100 text-sm mt-1">Bivolt, segundo o anúncio (Amazon Brasil, consultado em 01/12/2026)</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-40 md:w-44 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-4 h-64">
+              <img src="/images/ventilador-de-teto-com-controle-remoto/airwit-91cm-1.webp" alt="Ventilador de teto Airwit branco com três pás em um quarto, com controle remoto ao lado" width="1254" height="1254" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                O Airwit usa motor BLDC com 6 velocidades e função reversa. A luz é LED de 20 W com três cores, regulagem de intensidade e memória. O controle remoto tem alcance de até 12 m, segundo o anúncio.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0H3ZC2QHY?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Diâmetro:</strong> cerca de 90 cm</li>
+                <li><strong>Motor:</strong> BLDC</li>
+                <li><strong>Velocidades:</strong> 6, com função reversa</li>
+                <li><strong>Luz:</strong> LED 20 W, 3 cores, com memória</li>
+                <li><strong>Controle:</strong> alcance de até 12 m</li>
+                <li><strong>Peso:</strong> 3 kg</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Função reversa</li>
+                    <li>Luz com 3 cores e intensidade regulável</li>
+                    <li>Controle remoto com alcance de até 12 m, segundo o anúncio</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Apenas 23 avaliações</li>
+                    <li>O anúncio não informa a potência do motor</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para quem quer luz com três tons e função reversa e aceita um modelo com poucas avaliações.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin:32px 0;font-family:sans-serif;">
+          <p style="font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#c2410c;margin:0 0 12px;">Leia também:</p>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <a href="/climatizador-ou-ventilador" rel="noopener" style="text-decoration:none;background:#ffffff;border:1px solid #e8e8e8;border-radius:14px;overflow:hidden;display:flex;align-items:stretch;">
+            <div style="width:clamp(90px,28vw,200px);flex-shrink:0;">
+              <img src="/images/climatizador-ou-ventilador/capa-climatizador-ou-ventilador.webp" alt="Climatizador ou ventilador" style="width:100%;height:100%;min-height:72px;object-fit:cover;display:block;" loading="lazy" width="200" height="133" />
+            </div>
+            <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+              <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
+              <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Climatizador ou Ventilador: Qual é Melhor para Apartamento?</span>
+            </div>
+          </a>
+        </div>
+        </div>
+
+        <h2 id="faq" class="text-2xl font-bold text-slate-900 mb-6">Perguntas frequentes</h2>
+        <div class="space-y-3 mb-6">
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Qual o melhor ventilador de teto com controle remoto?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              Depende do ambiente. Pelos dados dos anúncios, nosso ponto de partida é o Ventisol Aires: tem o maior número de avaliações, motor inverter de 30 W e timer de 4 horas. Para sala grande, o Arno Ultimate VX15 indica ambientes de até 25 m². Não testamos nenhum dos modelos.
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Ventilador de teto é silencioso?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              Depende do modelo e da velocidade. Nenhum anúncio informa o ruído em decibéis. Os anúncios do Aires e do Airwit chamam o motor de silencioso, e o Arno tem modo Dormir. O barulho real só dá para saber com o aparelho instalado, e em velocidade baixa ele tende a ser menor.
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Ventilador de teto gasta muito energia?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              Gasta pouco comparado a um ar-condicionado. Para estimar, multiplique a potência pelas horas de uso: um modelo de 30 W ligado por 8 horas consome 0,24 kWh. Os 150 W do Arno são o total com duas lâmpadas incandescentes, segundo o anúncio, então o motor gasta menos. Multiplique pelo valor do kWh da sua conta de luz para ver o custo.
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Ventilador de teto serve para sala e para quarto?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              Serve para os dois. A diferença está no tamanho do ambiente e no uso: no quarto pesam o ruído em velocidade baixa e o timer; na sala, o diâmetro e a área indicada pelo fabricante. Em pé-direito baixo, confira a altura do ventilador no anúncio e a distância mínima do piso no manual.
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Dá para instalar ventilador de teto sozinho?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              Alguns anúncios falam em instalação simples, como o do Arno, que cita apenas 2 fios. Mesmo assim, desligue o disjuntor, siga o manual e fixe o aparelho em um ponto próprio para ventilador, que aguente peso e vibração. Se você não tem experiência com instalação elétrica, contrate um eletricista.
+            </div>
+          </details>
+        </div>
+        <p class="text-slate-700 text-base leading-relaxed mb-10">
+          Se ainda está em dúvida entre ventilador e outro aparelho, veja a comparação de <a href="/climatizador-ou-ventilador" class="text-orange-500 font-semibold hover:underline">climatizador ou ventilador</a>. Para ambientes sem ponto no teto, veja o <a href="/melhor-ventilador-de-coluna" class="text-orange-500 font-semibold hover:underline">melhor ventilador de coluna</a>.
+        </p>
+
+        <!-- Schema FAQ -->
+        <script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Qual o melhor ventilador de teto com controle remoto?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Depende do ambiente. Pelos dados dos anúncios, nosso ponto de partida é o Ventisol Aires: tem o maior número de avaliações, motor inverter de 30 W e timer de 4 horas. Para sala grande, o Arno Ultimate VX15 indica ambientes de até 25 m². Não testamos nenhum dos modelos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ventilador de teto é silencioso?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Depende do modelo e da velocidade. Nenhum anúncio informa o ruído em decibéis. Os anúncios do Aires e do Airwit chamam o motor de silencioso, e o Arno tem modo Dormir. O barulho real só dá para saber com o aparelho instalado, e em velocidade baixa ele tende a ser menor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ventilador de teto gasta muito energia?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Gasta pouco comparado a um ar-condicionado. Para estimar, multiplique a potência pelas horas de uso: um modelo de 30 W ligado por 8 horas consome 0,24 kWh. Os 150 W do Arno são o total com duas lâmpadas incandescentes, segundo o anúncio, então o motor gasta menos. Multiplique pelo valor do kWh da sua conta de luz para ver o custo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ventilador de teto serve para sala e para quarto?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Serve para os dois. A diferença está no tamanho do ambiente e no uso: no quarto pesam o ruído em velocidade baixa e o timer; na sala, o diâmetro e a área indicada pelo fabricante. Em pé-direito baixo, confira a altura do ventilador no anúncio e a distância mínima do piso no manual."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dá para instalar ventilador de teto sozinho?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Alguns anúncios falam em instalação simples, como o do Arno, que cita apenas 2 fios. Mesmo assim, desligue o disjuntor, siga o manual e fixe o aparelho em um ponto próprio para ventilador, que aguente peso e vibração. Se você não tem experiência com instalação elétrica, contrate um eletricista."
+      }
+    }
+  ]
+})} />
+
+        <!-- Schema ItemList (Product de afiliado, sem offers) -->
+        <script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "5 ventiladores de teto com controle remoto comparados",
+  "numberOfItems": 5,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Product",
+        "name": "Ventisol Aires Inverter, 6 velocidades (modelo 14222)",
+        "image": "https://www.casaemalta.com.br/images/ventilador-de-teto-com-controle-remoto/ventisol-aires-2.webp",
+        "description": "O Ventisol Aires usa motor inverter de 30 W, que a marca anuncia como até 75% mais econômico que os ventiladores convencionais. Tem 6 velocidades, timer de até 4 horas e controle remoto incluído. O anúncio cita lustre para duas luminárias.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Ventisol"
+        },
+        "url": "https://www.amazon.com.br/dp/B0B9NRQDD8?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Product",
+        "name": "Ventisol Fênix Inverter com placa LED (modelo 14217)",
+        "image": "https://www.casaemalta.com.br/images/ventilador-de-teto-com-controle-remoto/ventisol-fenix-1.webp",
+        "description": "O Fênix tem motor brushless inverter, motor e haste em aço tratado e placa LED integrada, ou seja, a luz já vem incluída. O anúncio informa selo A do Inmetro, rotação de 410 RPM e controle remoto.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Ventisol"
+        },
+        "url": "https://www.amazon.com.br/dp/B0CLT37N72?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Product",
+        "name": "Arno Ultimate VX15, prata",
+        "image": "https://www.casaemalta.com.br/images/ventilador-de-teto-com-controle-remoto/arno-ultimate-vx15-1.webp",
+        "description": "O Arno Ultimate tem 150 W, 6 velocidades e quatro funções no controle: Dormir, Brisa, Exaustor e Timer. O anúncio indica ambientes de até 25 m², informa 150 W de potência total, com duas lâmpadas incandescentes, cita instalação com apenas 2 fios e selo Procel de eficiência A. Aceita até duas lâmpadas de até 14 cm, que não acompanham o produto.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Arno"
+        },
+        "url": "https://www.amazon.com.br/dp/B0CP4CS1XJ?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "Product",
+        "name": "Lâmpada com ventilador LED 60W, base E27, com controle remoto",
+        "image": "https://www.casaemalta.com.br/images/ventilador-de-teto-com-controle-remoto/lampada-ventilador-led-3.webp",
+        "description": "Este item não é um ventilador fixado no forro. É uma lâmpada com hélices que rosqueia na base E27, como uma lâmpada comum, e tem luz LED de 60 W com três tons e 3 velocidades, tudo no controle remoto. Serve para quem mora de aluguel ou não quer mexer na fiação. O fluxo de ar de um modelo deste tamanho tende a ser bem menor que o de um ventilador de teto de verdade. O anúncio promete funcionamento silencioso, que não conseguimos confirmar.",
+        "url": "https://www.amazon.com.br/dp/B0G59J279Q?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "Product",
+        "name": "Airwit Ventilador de Teto 91 cm, branco, com controle remoto",
+        "image": "https://www.casaemalta.com.br/images/ventilador-de-teto-com-controle-remoto/airwit-91cm-1.webp",
+        "description": "O Airwit usa motor BLDC com 6 velocidades e função reversa. A luz é LED de 20 W com três cores, regulagem de intensidade e memória. O controle remoto tem alcance de até 12 m, segundo o anúncio.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Airwit"
+        },
+        "url": "https://www.amazon.com.br/dp/B0H3ZC2QHY?tag=casaemalta03-20"
+      }
+    }
+  ]
+})} />
+
+        <div style="margin:24px 0 0;font-family:sans-serif;">
+          <p style="font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#c2410c;margin:0 0 12px;">Leia também:</p>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <a href="/melhor-climatizador-de-ar" rel="noopener" style="text-decoration:none;background:#ffffff;border:1px solid #e8e8e8;border-radius:14px;overflow:hidden;display:flex;align-items:stretch;">
+            <div style="width:clamp(90px,28vw,200px);flex-shrink:0;">
+              <img src="/images/melhor-climatizador-de-ar/capa-melhor-climatizador-de-ar.webp" alt="Melhor climatizador de ar" style="width:100%;height:100%;min-height:72px;object-fit:cover;display:block;" loading="lazy" width="200" height="133" />
+            </div>
+            <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+              <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
+              <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Melhor Climatizador de Ar: os 5 Mais Vendidos de 2026</span>
+            </div>
+          </a>
+          <a href="/melhor-ventilador-de-coluna" rel="noopener" style="text-decoration:none;background:#ffffff;border:1px solid #e8e8e8;border-radius:14px;overflow:hidden;display:flex;align-items:stretch;">
+            <div style="width:clamp(90px,28vw,200px);flex-shrink:0;">
+              <img src="/images/melhor-ventilador-de-coluna/capa-melhor-ventilador-de-coluna-v2.webp" alt="Melhor ventilador de coluna" style="width:100%;height:100%;min-height:72px;object-fit:cover;display:block;" loading="lazy" width="200" height="133" />
+            </div>
+            <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+              <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
+              <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Melhor Ventilador de Coluna: os 5 Mais Vendidos de 2026</span>
             </div>
           </a>
         </div>
