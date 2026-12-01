@@ -733,6 +733,16 @@ export const posts: Post[] = [
     categoria: 'rankings-e-listas',
     categoriaLabel: 'Rankings e Listas',
     categoriaColor: 'bg-green-100 text-green-700',
+  },
+  {
+    slug: 'ventilador-de-teto-com-controle-remoto',
+    titulo: 'Ventilador de Teto com Controle Remoto: 5 Modelos Comparados',
+    resumo: 'Ventilador de teto com controle remoto: comparamos 5 modelos entre os mais vendidos da Amazon Brasil para sala e quarto.',
+    tempo: '8 min de leitura',
+    imagem: '/images/ventilador-de-teto-com-controle-remoto/capa-ventilador-de-teto-com-controle-remoto.webp',
+    categoria: 'rankings-e-listas',
+    categoriaLabel: 'Rankings e Listas',
+    categoriaColor: 'bg-green-100 text-green-700',
   }
 ];
 
