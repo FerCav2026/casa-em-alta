@@ -496,6 +496,13 @@ const posts: Record<string, { titulo: string; descricao: string; categoria: stri
     dataCriacao: '2026-12-01',
     dataModificacao: '2026-12-01',
   },
+  'potes-hermeticos': {
+    titulo: 'Potes Herméticos para Mantimentos: Vidro ou Plástico?',
+    descricao: 'Potes herméticos para mantimentos: compare 5 opções de vidro e plástico entre os mais vendidos da Amazon e saiba qual combina com a sua cozinha.',
+    categoria: 'Rankings e Listas',
+    dataCriacao: '2026-12-08',
+    dataModificacao: '2026-12-08',
+  },
 };
 
 export function getStaticPaths() {
@@ -565,6 +572,7 @@ export function getStaticPaths() {
     'climatizador-wap': {},
     'mixer-3-em-1': {},
     'melhor-ferro-de-passar-roupa': {},
+    'potes-hermeticos': {},
     'ventilador-de-teto-com-controle-remoto': {},
     'extratora-wap': {},
     'melhor-batedeira-planetaria': {},
@@ -675,6 +683,7 @@ const isClimatizadorMidea = slug === 'climatizador-midea';
 const isClimatizadorWap = slug === 'climatizador-wap';
 const isMixer3em1 = slug === 'mixer-3-em-1';
 const isMelhorFerroPassarRoupa = slug === 'melhor-ferro-de-passar-roupa';
+const isPotesHermeticos = slug === 'potes-hermeticos';
 const isVentiladorTetoControleRemoto = slug === 'ventilador-de-teto-com-controle-remoto';
 const isExtratoraWap = slug === 'extratora-wap';
 const isMelhorBatedeiraPlanetaria = slug === 'melhor-batedeira-planetaria';
@@ -744,6 +753,7 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
   : isClimatizadorWap ? '/images/climatizador-wap/capa-climatizador-wap.webp'
   : isMixer3em1 ? '/images/mixer-3-em-1/capa-mixer-3-em-1.webp'
   : isMelhorFerroPassarRoupa ? '/images/melhor-ferro-de-passar-roupa/capa-melhor-ferro-de-passar-roupa.webp'
+  : isPotesHermeticos ? '/images/potes-hermeticos/capa-potes-hermeticos.webp'
   : isVentiladorTetoControleRemoto ? '/images/ventilador-de-teto-com-controle-remoto/capa-ventilador-de-teto-com-controle-remoto.webp'
   : isExtratoraWap ? '/images/extratora-wap/capa-extratora-wap.webp'
   : isMelhorBatedeiraPlanetaria ? '/images/melhor-batedeira-planetaria/capa-melhor-batedeira-planetaria.webp'
@@ -751,7 +761,7 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
 ---
 
 <BaseLayout
-  title={isPanelaEletricaOuConvencional || isMelhoresCafeteiras || isProjetorShopee || isComoArrumarArmarios || isLavaSeca || isFrigideiraAntiaderenteFerro || isFrigideira || isMelhorFrigideiraAntiaderente || isMelhorClimatizador || isArCondicionadoPortatil || isMelhorVentiladorColuna || isMelhorUmidificadorQuarto || isClimatizadorOuVentilador || isMelhorFrigobar || isMelhorSanduicheira || isMelhorCooktop || isMelhorMopGiratorio || isClimatizadorQuenteFrio || isClimatizadorMidea || isClimatizadorWap || isMixer3em1 || isMelhorFerroPassarRoupa || isVentiladorTetoControleRemoto || isExtratoraWap || isMelhorBatedeiraPlanetaria ? post.titulo : `${post.titulo} - Casa em Alta`}
+  title={isPanelaEletricaOuConvencional || isMelhoresCafeteiras || isProjetorShopee || isComoArrumarArmarios || isLavaSeca || isFrigideiraAntiaderenteFerro || isFrigideira || isMelhorFrigideiraAntiaderente || isMelhorClimatizador || isArCondicionadoPortatil || isMelhorVentiladorColuna || isMelhorUmidificadorQuarto || isClimatizadorOuVentilador || isMelhorFrigobar || isMelhorSanduicheira || isMelhorCooktop || isMelhorMopGiratorio || isClimatizadorQuenteFrio || isClimatizadorMidea || isClimatizadorWap || isMixer3em1 || isMelhorFerroPassarRoupa || isPotesHermeticos || isVentiladorTetoControleRemoto || isExtratoraWap || isMelhorBatedeiraPlanetaria ? post.titulo : `${post.titulo} - Casa em Alta`}
   description={post.descricao}
   image={coverImage}
   type="article"
@@ -34134,6 +34144,624 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
             <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
               <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
               <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Melhor Ventilador de Coluna: os 5 Mais Vendidos de 2026</span>
+            </div>
+          </a>
+        </div>
+        </div>
+
+      </div>
+    )}
+
+    {isPotesHermeticos && (
+      <div>
+
+        <!-- Capa -->
+        <div class="rounded-2xl overflow-hidden mb-8 shadow-md">
+          <img src="/images/potes-hermeticos/capa-potes-hermeticos.webp" alt="Despensa organizada com potes herméticos de vidro e plástico cheios de mantimentos" width="1280" height="720" class="w-full h-auto object-cover" loading="eager" />
+        </div>
+
+        <!-- Introdução -->
+        <div class="bg-orange-50 border border-orange-100 rounded-2xl p-6 mb-8">
+          <p class="text-slate-800 text-base leading-relaxed mb-3">
+            Para escolher potes herméticos, pense no que vai guardar: plástico é mais leve e prático para a despensa inteira, e vidro é melhor para deixar à mostra e para comida pronta. Para padronizar o armário, comece pelo kit de 16 potes com 4 travas. Em vidro, o conjunto de 4 potes Electrolux é o mais avaliado da lista.
+          </p>
+          <p class="text-slate-800 text-base leading-relaxed mb-3">
+            Compro potes com frequência. Me dá uma paz manter a casa organizada e ver tudo padronizado nas prateleiras.
+          </p>
+          <p class="text-slate-800 text-base leading-relaxed">
+            Este artigo é uma comparação feita com os dados dos anúncios, não um teste dos cinco produtos. A seleção partiu da busca por "pote hermético" na Amazon Brasil, ordenada pelos mais vendidos, em 08/12/2026, com opções de plástico e de vidro para usos diferentes.
+          </p>
+        </div>
+
+        <!-- Em resumo -->
+        <div class="bg-purple-50 border border-purple-100 rounded-2xl p-6 mb-10">
+          <p class="text-slate-800 font-bold text-base mb-3">Em resumo</p>
+          <p class="text-sm text-slate-700 leading-relaxed">
+            Despensa inteira: <a href="#avaliacao-kit-16-potes-4-travas" class="text-orange-500 font-semibold hover:underline"><strong>Kit 16 com 4 travas</strong></a>. Uso geral e lava-louças: <a href="#avaliacao-electrolux-kit-8-plastico" class="text-orange-500 font-semibold hover:underline"><strong>Electrolux Kit 8</strong></a>. Vidro para a bancada: <a href="#avaliacao-electrolux-4-potes-vidro-bambu" class="text-orange-500 font-semibold hover:underline"><strong>Electrolux 4 potes</strong></a>. Comprar aos poucos: <a href="#avaliacao-oikos-pote-vidro-1100ml" class="text-orange-500 font-semibold hover:underline"><strong>Oikos 1,1 L</strong></a>. Marmitas: <a href="#avaliacao-kit-10-potes-vidro-640ml" class="text-orange-500 font-semibold hover:underline"><strong>Kit 10 de 640 ml</strong></a>.
+          </p>
+        </div>
+
+        <!-- Índice -->
+        <nav class="border border-slate-200 rounded-2xl p-6 mb-10 bg-white">
+          <p class="font-bold text-slate-800 mb-3">Índice</p>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#tabela-comparativa" class="text-orange-500 hover:text-orange-600 font-medium">Comparação dos potes herméticos</a></li>
+            <li><a href="#vidro-ou-plastico" class="text-orange-500 hover:text-orange-600 font-medium">Pote de vidro ou plástico: qual dura mais?</a></li>
+            <li><a href="#modelos" class="text-orange-500 hover:text-orange-600 font-medium">As 5 opções analisadas</a></li>
+            <li><a href="#como-escolher" class="text-orange-500 hover:text-orange-600 font-medium">Como escolher um kit de potes herméticos para mantimentos</a></li>
+            <li><a href="#faq" class="text-orange-500 hover:text-orange-600 font-medium">Perguntas frequentes</a></li>
+          </ul>
+        </nav>
+
+        <h2 id="tabela-comparativa" class="text-2xl font-bold text-slate-900 mb-4">Comparação dos potes herméticos</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-4">
+          Clique no nome do produto para ir direto à avaliação.
+        </p>
+        <div class="overflow-x-auto mb-3">
+          <table class="w-full text-sm border-collapse"><caption class="sr-only">Comparação de 5 opções de potes herméticos: material, número de peças, capacidade, uso e nota (fontes: anúncios da Amazon Brasil, 08/12/2026)</caption>
+            <thead>
+              <tr class="bg-slate-100">
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Produto</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Material</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Peças</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Capacidade</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Melhor para</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Nota (avaliações)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-kit-16-potes-4-travas" class="text-orange-600 hover:text-orange-700 underline font-semibold">Kit 16 com 4 travas</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Plástico</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">16</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">0,8 a 2,8 L</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Despensa inteira</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,7 (4.344)</td>
+              </tr>
+              <tr class="bg-slate-50">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-electrolux-kit-8-plastico" class="text-orange-600 hover:text-orange-700 underline font-semibold">Electrolux Kit 8</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Plástico</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">8</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,7 a 19,7 cm de altura</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Uso geral</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,8 (3.482)</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-electrolux-4-potes-vidro-bambu" class="text-orange-600 hover:text-orange-700 underline font-semibold">Electrolux 4 potes</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Vidro e bambu</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">0,5 a 2 L</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Deixar à mostra</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,8 (6.017)</td>
+              </tr>
+              <tr class="bg-slate-50">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-oikos-pote-vidro-1100ml" class="text-orange-600 hover:text-orange-700 underline font-semibold">Oikos 1,1 L</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Vidro e bambu</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">1</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">1,1 L</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Comprar aos poucos</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,7 (4.069)</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-kit-10-potes-vidro-640ml" class="text-orange-600 hover:text-orange-700 underline font-semibold">Kit 10 de 640 ml</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Vidro, tampa plástica</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">10</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">640 ml</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Marmitas</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,6 (1.341)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-slate-500 text-xs mb-10">Dados dos anúncios da Amazon Brasil em 08/12/2026. Notas e estoque podem mudar.</p>
+
+        <h2 id="vidro-ou-plastico" class="text-2xl font-bold text-slate-900 mb-4">Pote de vidro ou plástico: qual dura mais?</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-4">
+          O vidro dura mais com boa aparência, desde que não caia: risca menos e não costuma segurar cor nem cheiro. O plástico não estilhaça, mas pode riscar, ficar opaco e manchar com molhos e temperos. Em qualquer um dos dois, o anel de silicone, as travas e a tampa são as partes que mais pedem cuidado.
+        </p>
+        <p class="text-slate-700 text-base leading-relaxed mb-10">
+          Sobre o BPA, substância usada em alguns plásticos: segundo a <a href="https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/alimentos/bisfenol-a" target="_blank" rel="noopener" class="text-orange-500 font-semibold hover:underline">Anvisa, agência que regula alimentos e embalagens</a>, o Brasil proíbe o BPA em mamadeiras e em utensílios de alimentação para crianças de até 3 anos. Nos demais materiais, limita a 0,05 mg por quilo de alimento o quanto pode passar para a comida. Se isso pesa para você, procure a indicação "sem BPA" ou escolha vidro.
+        </p>
+
+        <h2 id="modelos" class="text-2xl font-bold text-slate-900 mb-4">As 5 opções de potes herméticos analisadas</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-8">
+          Posições, notas e compras do mês são as que apareciam em 08/12/2026 e podem mudar.
+        </p>
+
+        <h3 id="kit-16-potes-4-travas" class="text-xl font-bold text-slate-900 mb-3">Kit 16 potes com 4 travas: para padronizar a despensa de uma vez</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          Foi o 1º da busca por mais vendidos, com mais de 1 mil compras no mês passado e nota 4,7 de 5 em 4.344 avaliações.
+        </p>
+
+        <div id="avaliacao-kit-16-potes-4-travas" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-orange-500 px-6 py-4">
+            <span class="inline-block bg-white text-orange-600 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Despensa inteira</span>
+            <p class="text-white font-black text-xl">Kit 16 potes herméticos de plástico com 4 travas (Python Fly)</p>
+            <p class="text-orange-100 text-sm mt-1">Amazon Brasil, consultado em 08/12/2026</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-40 md:w-44 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-4 h-64">
+              <img src="/images/potes-hermeticos/kit-16-potes-4-travas.webp" alt="Kit com 16 potes herméticos de plástico transparente com travas, cheios de massas e grãos" width="994" height="1177" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                São 16 potes de plástico sem BPA em quatro tamanhos, quatro de cada, com tampa de quatro travas e vedação de silicone. Como todos têm a mesma base, de cerca de 10 x 14 cm, ficam alinhados e empilháveis na prateleira.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0G5QM4BBV?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Quantidade:</strong> 16 potes</li>
+                <li><strong>Tamanhos:</strong> 0,8 L, 1,4 L, 2 L e 2,8 L (4 de cada)</li>
+                <li><strong>Material:</strong> plástico sem BPA</li>
+                <li><strong>Fechamento:</strong> 4 travas</li>
+                <li><strong>Micro-ondas e freezer:</strong> sim, segundo o anúncio</li>
+                <li><strong>Lavagem:</strong> à mão</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Quatro tamanhos que combinam entre si</li>
+                    <li>Base igual em todos, bom para armário</li>
+                    <li>Vem com etiquetas</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Não vai à lava-louças</li>
+                    <li>Exige espaço: são 16 peças</li>
+                    <li>Os quatro potes de 2,8 L pedem mais de 30 cm livres na prateleira</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para quem quer trocar todos os saquinhos da despensa de uma vez e deixar tudo com a mesma cara.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="electrolux-kit-8-plastico" class="text-xl font-bold text-slate-900 mb-3">Potes herméticos Electrolux de plástico: o kit de 8 peças</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          Passou de 2 mil compras no mês passado e tem nota 4,8 de 5 em 3.482 avaliações.
+        </p>
+
+        <div id="avaliacao-electrolux-kit-8-plastico" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-slate-800 px-6 py-4">
+            <span class="inline-block bg-white text-slate-800 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Vai à lava-louças</span>
+            <p class="text-white font-black text-xl">Electrolux Kit 8 potes herméticos de plástico (A23119201)</p>
+            <p class="text-slate-300 text-sm mt-1">Amazon Brasil, consultado em 08/12/2026</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-40 md:w-44 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-4 h-64">
+              <img src="/images/potes-hermeticos/electrolux-kit-8-plastico.webp" alt="Oito potes herméticos Electrolux de plástico com tampa cinza em vários tamanhos" width="868" height="582" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                O kit reúne 8 potes de polipropileno, sem BPA, em tamanhos diferentes e com vedação de silicone. Há modelos baixos, bons para geladeira, e altos, para grãos. Segundo o anúncio, vão ao micro-ondas e à lava-louças.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B09XJK1XS1?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Quantidade:</strong> 8 potes</li>
+                <li><strong>Material:</strong> plástico (polipropileno) sem BPA</li>
+                <li><strong>Vedação:</strong> anel de silicone</li>
+                <li><strong>Alturas:</strong> cerca de 4,7 cm a 19,7 cm</li>
+                <li><strong>Micro-ondas e lava-louças:</strong> sim</li>
+                <li><strong>Garantia:</strong> 3 meses com o fabricante</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Mistura potes baixos e altos</li>
+                    <li>Vai à lava-louças</li>
+                    <li>Marca conhecida</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Peças pequenas, pouco úteis para quem compra arroz e feijão em volume</li>
+                    <li>Garantia curta</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para quem quer um kit de uso geral, entre geladeira e armário, e não quer lavar tudo à mão.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="electrolux-4-potes-vidro-bambu" class="text-xl font-bold text-slate-900 mb-3">Potes herméticos de vidro Electrolux com tampa de bambu</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          Tem o maior número de avaliações desta lista, 6.017, com nota 4,8 de 5 e mais de 2 mil compras no mês passado.
+        </p>
+
+        <div id="avaliacao-electrolux-4-potes-vidro-bambu" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-orange-500 px-6 py-4">
+            <span class="inline-block bg-white text-orange-600 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Vidro para deixar à mostra</span>
+            <p class="text-white font-black text-xl">Electrolux 4 potes de vidro com tampa de bambu</p>
+            <p class="text-orange-100 text-sm mt-1">Amazon Brasil, consultado em 08/12/2026</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-40 md:w-44 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-4 h-64">
+              <img src="/images/potes-hermeticos/electrolux-4-potes-vidro-bambu.webp" alt="Quatro potes de vidro Electrolux com tampa de bambu, com cereal, espaguete, grãos e biscoitos" width="900" height="914" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                São quatro potes redondos de vidro borossilicato, todos com 9,5 cm de largura e alturas diferentes. A tampa é de bambu com anel de silicone. As partes de vidro vão ao micro-ondas e à lava-louças; o anúncio indica o conjunto para alimentos secos.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B094S8TXCT?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Tamanhos:</strong> 0,5 L, 1,1 L, 1,3 L e 2 L</li>
+                <li><strong>Alturas:</strong> 10 cm, 18,5 cm, 22,7 cm e 30,7 cm</li>
+                <li><strong>Material:</strong> vidro borossilicato e bambu</li>
+                <li><strong>Uso indicado:</strong> alimentos secos</li>
+                <li><strong>Lava-louças:</strong> as partes de vidro</li>
+                <li><strong>Garantia:</strong> 3 meses com o fabricante</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Visual bonito para bancada ou prateleira aberta</li>
+                    <li>O pote de 2 L acomoda espaguete</li>
+                    <li>Muitas avaliações</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Pesa mais que o plástico e quebra se cair</li>
+                    <li>A tampa de bambu não deve ficar de molho</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para quem deixa os potes à vista e quer um conjunto pequeno e padronizado.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="oikos-pote-vidro-1100ml" class="text-xl font-bold text-slate-900 mb-3">Pote de vidro hermético Oikos: a opção por unidade</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          Tem nota 4,7 de 5 em 4.069 avaliações e passou de 200 compras no mês passado.
+        </p>
+
+        <div id="avaliacao-oikos-pote-vidro-1100ml" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-slate-800 px-6 py-4">
+            <span class="inline-block bg-white text-slate-800 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Comprar aos poucos</span>
+            <p class="text-white font-black text-xl">Pote de vidro hermético Oikos 1,1 L com tampa de bambu</p>
+            <p class="text-slate-300 text-sm mt-1">Amazon Brasil, consultado em 08/12/2026, vendido por unidade</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-40 md:w-44 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-4 h-64">
+              <img src="/images/potes-hermeticos/oikos-pote-vidro-1100ml.webp" alt="Pote de vidro Oikos de 1,1 litro com tampa de bambu cheio de arroz" width="1048" height="1182" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                É um pote redondo de vidro borossilicato com 1,1 L e tampa de bambu com anel de silicone. Por ser vendido avulso, dá para começar com um ou dois e completar depois, mantendo o mesmo desenho.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B084D26MWQ?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Capacidade:</strong> 1,1 L</li>
+                <li><strong>Medidas:</strong> cerca de 9,5 cm de largura e 19 cm de altura</li>
+                <li><strong>Peso:</strong> 360 g</li>
+                <li><strong>Material:</strong> vidro borossilicato e bambu</li>
+                <li><strong>Lavagem:</strong> à mão</li>
+                <li><strong>Garantia:</strong> 90 dias</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Menor investimento inicial</li>
+                    <li>Dá para aumentar a coleção aos poucos</li>
+                    <li>Vidro não segura cheiro como o plástico gasto</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>É uma unidade só</li>
+                    <li>A tampa de bambu pede secagem e lugar arejado</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para quem quer testar o vidro antes de montar um conjunto grande.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="kit-10-potes-vidro-640ml" class="text-xl font-bold text-slate-900 mb-3">Kit 10 potes de vidro de 640 ml: marmitas e geladeira</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          É o que mais vendeu entre os cinco, com mais de 6 mil compras no mês passado. A nota é 4,6 de 5 em 1.341 avaliações.
+        </p>
+
+        <div id="avaliacao-kit-10-potes-vidro-640ml" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-orange-500 px-6 py-4">
+            <span class="inline-block bg-white text-orange-600 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Marmitas</span>
+            <p class="text-white font-black text-xl">Kit 10 potes de vidro herméticos 640 ml com 4 travas (Gatao)</p>
+            <p class="text-orange-100 text-sm mt-1">Amazon Brasil, consultado em 08/12/2026</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-40 md:w-44 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-4 h-64">
+              <img src="/images/potes-hermeticos/kit-10-potes-vidro-640ml.webp" alt="Dez potes de vidro retangulares com tampa de quatro travas cheios de refeições" width="1182" height="1116" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                São 10 potes retangulares de vidro temperado com tampa plástica de quatro travas e anel de silicone. Aqui o foco é comida pronta, não mantimento seco. O vidro vai ao forno e ao micro-ondas sem a tampa.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0H51V6GGM?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Quantidade:</strong> 10 potes com tampa</li>
+                <li><strong>Capacidade:</strong> 640 ml cada</li>
+                <li><strong>Medidas:</strong> cerca de 13 x 17 x 5 cm</li>
+                <li><strong>Material:</strong> vidro temperado, tampa de plástico</li>
+                <li><strong>Forno e micro-ondas:</strong> só o vidro, sem a tampa</li>
+                <li><strong>Cuidado:</strong> evitar choque térmico</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Porções iguais para a semana</li>
+                    <li>Vai do freezer ao aquecimento com os devidos cuidados</li>
+                    <li>Travas nos quatro lados</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Pouco útil para guardar arroz cru, farinha ou macarrão</li>
+                    <li>Dez potes de vidro pesam e ocupam espaço</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para quem cozinha no fim de semana e leva ou congela marmitas.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin:32px 0;font-family:sans-serif;">
+          <p style="font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#c2410c;margin:0 0 12px;">Leia também:</p>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <a href="/como-arrumar-armarios" rel="noopener" style="text-decoration:none;background:#ffffff;border:1px solid #e8e8e8;border-radius:14px;overflow:hidden;display:flex;align-items:stretch;">
+            <div style="width:clamp(90px,28vw,200px);flex-shrink:0;">
+              <img src="/images/armarios-guia/capa-como-arrumar-armarios.webp" alt="Como arrumar armários da cozinha" style="width:100%;height:100%;min-height:72px;object-fit:cover;display:block;" loading="lazy" width="200" height="133" />
+            </div>
+            <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+              <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
+              <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Como Arrumar Armários da Cozinha: Guia Completo</span>
+            </div>
+          </a>
+        </div>
+        </div>
+
+        <h2 id="como-escolher" class="text-2xl font-bold text-slate-900 mb-4">Como escolher um kit de potes herméticos para mantimentos</h2>
+        <ul class="list-disc list-inside space-y-2 text-slate-700 mb-10 ml-2">
+          <li><strong>Meça a prateleira:</strong> altura e profundidade, antes de escolher o kit.</li>
+          <li><strong>Conte os pacotes:</strong> separe o que você compra sempre e o tamanho de cada embalagem.</li>
+          <li><strong>Prefira um formato só:</strong> potes iguais ou de mesma base aproveitam melhor o espaço.</li>
+          <li><strong>Pense no peso:</strong> vidro cheio em prateleira alta é desconfortável e arriscado.</li>
+          <li><strong>Anote a validade:</strong> ao tirar o alimento do pacote, escreva a data em uma etiqueta.</li>
+        </ul>
+
+        <h2 id="faq" class="text-2xl font-bold text-slate-900 mb-6">Perguntas frequentes</h2>
+        <div class="space-y-3 mb-6">
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Pote hermético de vidro ou plástico: qual é melhor?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              Depende do uso. O vidro não risca com facilidade nem segura cheiro, mas pesa e quebra. O plástico é leve e aguenta quedas melhor, mas pode riscar e manchar com o tempo. Para armário alto e casa com criança, o plástico é mais prático; para bancada e comida pronta, o vidro leva vantagem.
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Pote hermético evita caruncho nos mantimentos?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              Ajuda a impedir que insetos de fora entrem e que os de um pacote passem para outros. Mas não elimina ovos que já tenham vindo no alimento. Confira o pacote antes de guardar, lave e seque bem o pote e não misture a compra nova com o resto antigo.
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Pote de vidro hermético pode ir ao forno?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              Só se o fabricante informar. Entre os cinco desta lista, o anúncio do kit de 10 potes de 640 ml libera o vidro no forno sem a tampa. Tampas de plástico e de bambu não vão ao forno. Evite choque térmico, como tirar da geladeira e colocar direto no forno quente.
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Como limpar a tampa de bambu?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              Passe um pano úmido ou esponja macia, sem deixar de molho, e seque na hora. Guarde ou feche o pote só com a tampa bem seca. O anel de silicone pode ser lavado à parte, se o fabricante permitir a retirada.
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Quantos potes herméticos preciso para organizar a despensa?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              Conte os mantimentos que você compra sempre, como arroz, feijão, açúcar, café, farinha, macarrão e biscoitos, e confira o tamanho do pacote de cada um. Um pacote de 1 kg costuma pedir um pote com mais de 1 L, e o volume varia conforme o alimento.
+            </div>
+          </details>
+        </div>
+        <p class="text-slate-700 text-base leading-relaxed mb-10">
+          Com os potes escolhidos, o próximo passo é decidir onde cada coisa fica: veja <a href="/como-arrumar-armarios" class="text-orange-500 font-semibold hover:underline">como arrumar os armários da cozinha</a>.
+        </p>
+
+        <!-- Schema FAQ -->
+        <script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Pote hermético de vidro ou plástico: qual é melhor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Depende do uso. O vidro não risca com facilidade nem segura cheiro, mas pesa e quebra. O plástico é leve e aguenta quedas melhor, mas pode riscar e manchar com o tempo. Para armário alto e casa com criança, o plástico é mais prático; para bancada e comida pronta, o vidro leva vantagem."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pote hermético evita caruncho nos mantimentos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ajuda a impedir que insetos de fora entrem e que os de um pacote passem para outros. Mas não elimina ovos que já tenham vindo no alimento. Confira o pacote antes de guardar, lave e seque bem o pote e não misture a compra nova com o resto antigo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pote de vidro hermético pode ir ao forno?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Só se o fabricante informar. Entre os cinco desta lista, o anúncio do kit de 10 potes de 640 ml libera o vidro no forno sem a tampa. Tampas de plástico e de bambu não vão ao forno. Evite choque térmico, como tirar da geladeira e colocar direto no forno quente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como limpar a tampa de bambu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Passe um pano úmido ou esponja macia, sem deixar de molho, e seque na hora. Guarde ou feche o pote só com a tampa bem seca. O anel de silicone pode ser lavado à parte, se o fabricante permitir a retirada."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quantos potes herméticos preciso para organizar a despensa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Conte os mantimentos que você compra sempre, como arroz, feijão, açúcar, café, farinha, macarrão e biscoitos, e confira o tamanho do pacote de cada um. Um pacote de 1 kg costuma pedir um pote com mais de 1 L, e o volume varia conforme o alimento."
+      }
+    }
+  ]
+})} />
+
+        <!-- Schema ItemList (Product de afiliado, sem offers) -->
+        <script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "5 opções de potes herméticos para mantimentos",
+  "numberOfItems": 5,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Product",
+        "name": "Kit 16 potes herméticos de plástico com 4 travas (Python Fly)",
+        "image": "https://www.casaemalta.com.br/images/potes-hermeticos/kit-16-potes-4-travas.webp",
+        "description": "São 16 potes de plástico sem BPA em quatro tamanhos, quatro de cada, com tampa de quatro travas e vedação de silicone. Como todos têm a mesma base, de cerca de 10 x 14 cm, ficam alinhados e empilháveis na prateleira.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Python Fly"
+        },
+        "url": "https://www.amazon.com.br/dp/B0G5QM4BBV?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Product",
+        "name": "Electrolux Kit 8 potes herméticos de plástico (A23119201)",
+        "image": "https://www.casaemalta.com.br/images/potes-hermeticos/electrolux-kit-8-plastico.webp",
+        "description": "O kit reúne 8 potes de polipropileno, sem BPA, em tamanhos diferentes e com vedação de silicone. Há modelos baixos, bons para geladeira, e altos, para grãos. Segundo o anúncio, vão ao micro-ondas e à lava-louças.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Electrolux"
+        },
+        "url": "https://www.amazon.com.br/dp/B09XJK1XS1?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Product",
+        "name": "Electrolux 4 potes de vidro com tampa de bambu",
+        "image": "https://www.casaemalta.com.br/images/potes-hermeticos/electrolux-4-potes-vidro-bambu.webp",
+        "description": "São quatro potes redondos de vidro borossilicato, todos com 9,5 cm de largura e alturas diferentes. A tampa é de bambu com anel de silicone. As partes de vidro vão ao micro-ondas e à lava-louças; o anúncio indica o conjunto para alimentos secos.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Electrolux"
+        },
+        "url": "https://www.amazon.com.br/dp/B094S8TXCT?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "Product",
+        "name": "Pote de vidro hermético Oikos 1,1 L com tampa de bambu",
+        "image": "https://www.casaemalta.com.br/images/potes-hermeticos/oikos-pote-vidro-1100ml.webp",
+        "description": "É um pote redondo de vidro borossilicato com 1,1 L e tampa de bambu com anel de silicone. Por ser vendido avulso, dá para começar com um ou dois e completar depois, mantendo o mesmo desenho.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Oikos"
+        },
+        "url": "https://www.amazon.com.br/dp/B084D26MWQ?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "Product",
+        "name": "Kit 10 potes de vidro herméticos 640 ml com 4 travas (Gatao)",
+        "image": "https://www.casaemalta.com.br/images/potes-hermeticos/kit-10-potes-vidro-640ml.webp",
+        "description": "São 10 potes retangulares de vidro temperado com tampa plástica de quatro travas e anel de silicone. Aqui o foco é comida pronta, não mantimento seco. O vidro vai ao forno e ao micro-ondas sem a tampa.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Gatao"
+        },
+        "url": "https://www.amazon.com.br/dp/B0H51V6GGM?tag=casaemalta03-20"
+      }
+    }
+  ]
+})} />
+
+        <div style="margin:24px 0 0;font-family:sans-serif;">
+          <p style="font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#c2410c;margin:0 0 12px;">Leia também:</p>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <a href="/kit-organizacao-cozinha" rel="noopener" style="text-decoration:none;background:#ffffff;border:1px solid #e8e8e8;border-radius:14px;overflow:hidden;display:flex;align-items:stretch;">
+            <div style="width:clamp(90px,28vw,200px);flex-shrink:0;">
+              <img src="/images/kit-cozinha/capa-kit-cozinha.webp" alt="Kit organização de cozinha" style="width:100%;height:100%;min-height:72px;object-fit:cover;display:block;" loading="lazy" width="200" height="133" />
+            </div>
+            <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+              <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
+              <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Kit Organização de Cozinha: Monte o seu por R$ 150</span>
+            </div>
+          </a>
+          <a href="/organizadores-armario-barato" rel="noopener" style="text-decoration:none;background:#ffffff;border:1px solid #e8e8e8;border-radius:14px;overflow:hidden;display:flex;align-items:stretch;">
+            <div style="width:clamp(90px,28vw,200px);flex-shrink:0;">
+              <img src="/images/organizadores/capa-organizadores.webp" alt="Organizadores de armário baratos" style="width:100%;height:100%;min-height:72px;object-fit:cover;display:block;" loading="lazy" width="200" height="133" />
+            </div>
+            <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+              <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
+              <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">10 Organizadores de Armário Baratos que Valem Cada Centavo</span>
             </div>
           </a>
         </div>

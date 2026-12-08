@@ -743,6 +743,16 @@ export const posts: Post[] = [
     categoria: 'rankings-e-listas',
     categoriaLabel: 'Rankings e Listas',
     categoriaColor: 'bg-green-100 text-green-700',
+  },
+  {
+    slug: 'potes-hermeticos',
+    titulo: 'Potes Herméticos para Mantimentos: Vidro ou Plástico?',
+    resumo: 'Potes herméticos: comparamos opções de vidro e plástico para despensa, bancada e marmitas.',
+    tempo: '8 min de leitura',
+    imagem: '/images/potes-hermeticos/capa-potes-hermeticos.webp',
+    categoria: 'rankings-e-listas',
+    categoriaLabel: 'Rankings e Listas',
+    categoriaColor: 'bg-green-100 text-green-700',
   }
 ];
 
