@@ -753,6 +753,16 @@ export const posts: Post[] = [
     categoria: 'rankings-e-listas',
     categoriaLabel: 'Rankings e Listas',
     categoriaColor: 'bg-green-100 text-green-700',
+  },
+  {
+    slug: 'freezer-horizontal-pequeno',
+    titulo: 'Freezer Horizontal Pequeno Cabe em Apartamento? Medidas e Consumo',
+    resumo: 'Freezer horizontal pequeno: comparamos medidas, consumo e litros de 5 modelos para saber se cabem em apartamento.',
+    tempo: '8 min de leitura',
+    imagem: '/images/freezer-horizontal-pequeno/capa-freezer-horizontal-pequeno.webp',
+    categoria: 'rankings-e-listas',
+    categoriaLabel: 'Rankings e Listas',
+    categoriaColor: 'bg-green-100 text-green-700',
   }
 ];
 
