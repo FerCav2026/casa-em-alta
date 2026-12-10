@@ -503,6 +503,13 @@ const posts: Record<string, { titulo: string; descricao: string; categoria: stri
     dataCriacao: '2026-12-08',
     dataModificacao: '2026-12-08',
   },
+  'freezer-horizontal-pequeno': {
+    titulo: 'Freezer Horizontal Pequeno Cabe em Apartamento? Medidas e Consumo',
+    descricao: 'Freezer horizontal pequeno: veja medidas, espaço no chão e consumo de 5 modelos de 100 a 140 litros entre os mais vendidos da Amazon.',
+    categoria: 'Rankings e Listas',
+    dataCriacao: '2026-12-10',
+    dataModificacao: '2026-12-10',
+  },
 };
 
 export function getStaticPaths() {
@@ -572,6 +579,7 @@ export function getStaticPaths() {
     'climatizador-wap': {},
     'mixer-3-em-1': {},
     'melhor-ferro-de-passar-roupa': {},
+    'freezer-horizontal-pequeno': {},
     'potes-hermeticos': {},
     'ventilador-de-teto-com-controle-remoto': {},
     'extratora-wap': {},
@@ -683,6 +691,7 @@ const isClimatizadorMidea = slug === 'climatizador-midea';
 const isClimatizadorWap = slug === 'climatizador-wap';
 const isMixer3em1 = slug === 'mixer-3-em-1';
 const isMelhorFerroPassarRoupa = slug === 'melhor-ferro-de-passar-roupa';
+const isFreezerHorizontalPequeno = slug === 'freezer-horizontal-pequeno';
 const isPotesHermeticos = slug === 'potes-hermeticos';
 const isVentiladorTetoControleRemoto = slug === 'ventilador-de-teto-com-controle-remoto';
 const isExtratoraWap = slug === 'extratora-wap';
@@ -753,6 +762,7 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
   : isClimatizadorWap ? '/images/climatizador-wap/capa-climatizador-wap.webp'
   : isMixer3em1 ? '/images/mixer-3-em-1/capa-mixer-3-em-1.webp'
   : isMelhorFerroPassarRoupa ? '/images/melhor-ferro-de-passar-roupa/capa-melhor-ferro-de-passar-roupa.webp'
+  : isFreezerHorizontalPequeno ? '/images/freezer-horizontal-pequeno/capa-freezer-horizontal-pequeno.webp'
   : isPotesHermeticos ? '/images/potes-hermeticos/capa-potes-hermeticos.webp'
   : isVentiladorTetoControleRemoto ? '/images/ventilador-de-teto-com-controle-remoto/capa-ventilador-de-teto-com-controle-remoto.webp'
   : isExtratoraWap ? '/images/extratora-wap/capa-extratora-wap.webp'
@@ -761,7 +771,7 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
 ---
 
 <BaseLayout
-  title={isPanelaEletricaOuConvencional || isMelhoresCafeteiras || isProjetorShopee || isComoArrumarArmarios || isLavaSeca || isFrigideiraAntiaderenteFerro || isFrigideira || isMelhorFrigideiraAntiaderente || isMelhorClimatizador || isArCondicionadoPortatil || isMelhorVentiladorColuna || isMelhorUmidificadorQuarto || isClimatizadorOuVentilador || isMelhorFrigobar || isMelhorSanduicheira || isMelhorCooktop || isMelhorMopGiratorio || isClimatizadorQuenteFrio || isClimatizadorMidea || isClimatizadorWap || isMixer3em1 || isMelhorFerroPassarRoupa || isPotesHermeticos || isVentiladorTetoControleRemoto || isExtratoraWap || isMelhorBatedeiraPlanetaria ? post.titulo : `${post.titulo} - Casa em Alta`}
+  title={isPanelaEletricaOuConvencional || isMelhoresCafeteiras || isProjetorShopee || isComoArrumarArmarios || isLavaSeca || isFrigideiraAntiaderenteFerro || isFrigideira || isMelhorFrigideiraAntiaderente || isMelhorClimatizador || isArCondicionadoPortatil || isMelhorVentiladorColuna || isMelhorUmidificadorQuarto || isClimatizadorOuVentilador || isMelhorFrigobar || isMelhorSanduicheira || isMelhorCooktop || isMelhorMopGiratorio || isClimatizadorQuenteFrio || isClimatizadorMidea || isClimatizadorWap || isMixer3em1 || isMelhorFerroPassarRoupa || isFreezerHorizontalPequeno || isPotesHermeticos || isVentiladorTetoControleRemoto || isExtratoraWap || isMelhorBatedeiraPlanetaria ? post.titulo : `${post.titulo} - Casa em Alta`}
   description={post.descricao}
   image={coverImage}
   type="article"
@@ -34778,6 +34788,639 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
             <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
               <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
               <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">10 Organizadores de Armário Baratos que Valem Cada Centavo</span>
+            </div>
+          </a>
+        </div>
+        </div>
+
+      </div>
+    )}
+
+    {isFreezerHorizontalPequeno && (
+      <div>
+
+        <!-- Capa -->
+        <div class="rounded-2xl overflow-hidden mb-8 shadow-md">
+          <img src="/images/freezer-horizontal-pequeno/capa-freezer-horizontal-pequeno.webp" alt="Freezer horizontal pequeno branco em uma área de serviço de apartamento" width="1280" height="720" class="w-full h-auto object-cover" loading="eager" />
+        </div>
+
+        <!-- Introdução -->
+        <div class="bg-orange-50 border border-orange-100 rounded-2xl p-6 mb-8">
+          <p class="text-slate-800 text-base leading-relaxed mb-3">
+            Um freezer horizontal pequeno, de 100 a 140 litros, cabe em apartamento: os cinco modelos desta lista têm de 83 a 85 cm de altura e ocupam de 0,26 a 0,39 m² de chão. O Philco 99 L é o que ocupa menos espaço, e o Midea 100 L foi o mais vendido da busca. Entre os anúncios que informam o consumo, o gasto fica entre 17 e 28 kWh por mês.
+          </p>
+          <p class="text-slate-800 text-base leading-relaxed mb-3">
+            Não tenho freezer em casa, então este artigo não é um teste. É uma comparação feita com os dados dos anúncios e as medidas de cada modelo.
+          </p>
+          <p class="text-slate-800 text-base leading-relaxed">
+            A seleção partiu da busca por "Freezer Horizontal Pequeno" na Amazon Brasil, ordenada pelos mais vendidos, em 10/12/2026, entre os modelos de até cerca de 140 litros.
+          </p>
+        </div>
+
+        <!-- Em resumo -->
+        <div class="bg-purple-50 border border-purple-100 rounded-2xl p-6 mb-10">
+          <p class="text-slate-800 font-bold text-base mb-3">Em resumo</p>
+          <p class="text-sm text-slate-700 leading-relaxed">
+            Mais vendido: <a href="#avaliacao-midea-100l-inverter" class="text-orange-500 font-semibold hover:underline"><strong>Midea 100 L</strong></a>. Menor espaço no chão: <a href="#avaliacao-philco-99l-pfh105b" class="text-orange-500 font-semibold hover:underline"><strong>Philco 99 L</strong></a>. Mais litros com Inverter e bivolt: <a href="#avaliacao-midea-142l-inverter" class="text-orange-500 font-semibold hover:underline"><strong>Midea 142 L</strong></a>. Maior da lista, com chave: <a href="#avaliacao-philco-pfh160b" class="text-orange-500 font-semibold hover:underline"><strong>Philco PFH160B</strong></a>. Menor consumo informado: <a href="#avaliacao-electrolux-hb150" class="text-orange-500 font-semibold hover:underline"><strong>Electrolux HB150</strong></a>.
+          </p>
+        </div>
+
+        <!-- Índice -->
+        <nav class="border border-slate-200 rounded-2xl p-6 mb-10 bg-white">
+          <p class="font-bold text-slate-800 mb-3">Índice</p>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#tabela-comparativa" class="text-orange-500 hover:text-orange-600 font-medium">Comparação dos freezers horizontais pequenos</a></li>
+            <li><a href="#cabe-em-apartamento" class="text-orange-500 hover:text-orange-600 font-medium">Cabe em apartamento? Como medir o espaço</a></li>
+            <li><a href="#consumo" class="text-orange-500 hover:text-orange-600 font-medium">Consumo de energia</a></li>
+            <li><a href="#modelos" class="text-orange-500 hover:text-orange-600 font-medium">As 5 opções analisadas</a></li>
+            <li><a href="#quantos-litros" class="text-orange-500 hover:text-orange-600 font-medium">100 ou 140 litros: qual escolher</a></li>
+            <li><a href="#faq" class="text-orange-500 hover:text-orange-600 font-medium">Perguntas frequentes</a></li>
+          </ul>
+        </nav>
+
+        <h2 id="tabela-comparativa" class="text-2xl font-bold text-slate-900 mb-4">Comparação dos freezers horizontais pequenos</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-4">
+          Clique no nome do produto para ir direto à avaliação.
+        </p>
+        <div class="overflow-x-auto mb-3">
+          <table class="w-full text-sm border-collapse"><caption class="sr-only">Comparação de 5 freezers horizontais pequenos: litros, medidas, área no chão, consumo informado e nota (fontes: anúncios da Amazon Brasil, 10/12/2026)</caption>
+            <thead>
+              <tr class="bg-slate-100">
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Produto</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Litros</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Medidas L x P x A (cm)</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Chão (m²)</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Consumo informado</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Nota (avaliações)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-midea-100l-inverter" class="text-orange-600 hover:text-orange-700 underline font-semibold">Midea 100 L</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">100</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">54,5 x 49,5 x 85</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">0,27</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">não informado</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,6 (416)*</td>
+              </tr>
+              <tr class="bg-slate-50">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-philco-99l-pfh105b" class="text-orange-600 hover:text-orange-700 underline font-semibold">Philco 99 L</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">99</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">54,5 x 48,5 x 83</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">0,26</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">não informado</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,8 (604)</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-midea-142l-inverter" class="text-orange-600 hover:text-orange-700 underline font-semibold">Midea 142 L</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">142</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">63,2 x 55 x 85</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">0,35</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">não informado</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,6 (416)*</td>
+              </tr>
+              <tr class="bg-slate-50">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-philco-pfh160b" class="text-orange-600 hover:text-orange-700 underline font-semibold">Philco PFH160B</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">cerca de 140</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">70 x 55,5 x 84</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">0,39</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">27,9 kWh/mês</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,7 (395)</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-electrolux-hb150" class="text-orange-600 hover:text-orange-700 underline font-semibold">Electrolux HB150</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">141</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">63,2 x 56,1 x 83,4</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">0,35</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">17,2 kWh/mês</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,8 (21)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-slate-500 text-xs mb-1">* Os dois Midea compartilham as avaliações do anúncio. "Chão" é largura x profundidade.</p>
+        <p class="text-slate-500 text-xs mb-10">Dados dos anúncios da Amazon Brasil em 10/12/2026. Notas e estoque podem mudar.</p>
+
+        <h2 id="cabe-em-apartamento" class="text-2xl font-bold text-slate-900 mb-4">Freezer horizontal pequeno cabe em apartamento? Como medir o espaço</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-4">
+          Pelas medidas dos anúncios, o chão ocupado vai de 0,26 m² (Philco 99 L, 54,5 x 48,5 cm) a 0,39 m² (Philco PFH160B, 70 x 55,5 cm). Entre o Midea de 100 L e o de 142 L, são 42 litros a mais por cerca de 0,08 m² extras de chão. Antes de comprar, confira:
+        </p>
+        <ul class="list-disc list-inside space-y-2 text-slate-700 mb-10 ml-2">
+          <li><strong>Altura:</strong> os cinco ficam entre 83 e 85 cm, abaixo da maioria das bancadas, que costumam ter perto de 90 cm. Meça a sua.</li>
+          <li><strong>Tampa:</strong> a abertura é por cima, então meça o espaço livre acima do aparelho com a tampa aberta.</li>
+          <li><strong>Ventilação:</strong> deixe as folgas indicadas no manual nas laterais e atrás.</li>
+          <li><strong>Passagem:</strong> a largura vai de 54,5 a 70 cm. Meça porta, corredor e elevador; os de 54,5 cm são os mais fáceis de levar.</li>
+          <li><strong>Peso:</strong> de 19,5 kg (Midea 100 L) a 31 kg (Philco PFH160B). Vários modelos têm rodízios para mover na limpeza.</li>
+          <li><strong>Tomada:</strong> use uma tomada própria e evite extensão ou adaptador; veja a orientação do manual.</li>
+        </ul>
+
+        <h2 id="consumo" class="text-2xl font-bold text-slate-900 mb-4">Consumo de energia: quanto um freezer horizontal pequeno gasta</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-4">
+          Só dois anúncios trazem o consumo: 17,2 kWh por mês no Electrolux HB150 e 27,9 kWh por mês no Philco PFH160B. Os Midea e o Philco 99 L não informam o número no anúncio; a etiqueta de eficiência energética do produto traz o dado.
+        </p>
+        <p class="text-slate-700 text-base leading-relaxed mb-10">
+          Para ter uma ideia, a R$ 1,00 por kWh (valor só para facilitar a conta; use a tarifa da sua conta de luz), 17,2 kWh seriam R$ 17,20 por mês e 27,9 kWh, R$ 27,90. O gasto real muda com o calor do ambiente e com a frequência com que a tampa é aberta. Para simular com a sua tarifa, use a <a href="/quanto-gasta-de-energia-eletrodomesticos" class="text-orange-500 font-semibold hover:underline">calculadora de energia dos eletrodomésticos</a>.
+        </p>
+
+        <h2 id="modelos" class="text-2xl font-bold text-slate-900 mb-4">As 5 opções de freezer horizontal pequeno analisadas</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-8">
+          Posições, notas e compras do mês são as que apareciam em 10/12/2026 e podem mudar.
+        </p>
+
+        <h3 id="midea-100l-inverter" class="text-xl font-bold text-slate-900 mb-3">Freezer Midea 100 L Inverter: o mais vendido da busca</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          Foi o 1º da busca por mais vendidos, com mais de 1 mil compras no mês passado. A nota é 4,6 de 5 em 416 avaliações.
+        </p>
+
+        <div id="avaliacao-midea-100l-inverter" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-orange-500 px-6 py-4">
+            <span class="inline-block bg-white text-orange-600 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Mais vendido da busca</span>
+            <p class="text-white font-black text-xl">Freezer horizontal Midea 100 L Inverter Bivolt</p>
+            <p class="text-orange-100 text-sm mt-1">Amazon Brasil, consultado em 10/12/2026</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-full md:w-60 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-1 h-80 md:h-72">
+              <img src="/images/freezer-horizontal-pequeno/freezer-midea-100l-inverter.webp" alt="Freezer horizontal Midea branco de 100 litros com tampa e puxador cinza" width="610" height="972" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                É um freezer de uma tampa só, com 100 litros, motor Inverter e funcionamento em 127 V ou 220 V. Segundo o anúncio, pode operar como freezer (de -12 °C a -28 °C) ou como refrigerador e conservador (de 0 °C a 10 °C). Vem com um cesto de armazenagem.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0FK163DY6?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Capacidade:</strong> 100 litros</li>
+                <li><strong>Medidas (L x P x A):</strong> 54,5 x 49,5 x 85 cm</li>
+                <li><strong>Peso:</strong> 19,5 kg</li>
+                <li><strong>Voltagem:</strong> bivolt (127 V e 220 V)</li>
+                <li><strong>Classificação energética:</strong> A, no novo padrão</li>
+                <li><strong>Garantia:</strong> 12 meses, e 10 anos no compressor</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Funciona em 127 V e 220 V</li>
+                    <li>Peso baixo para mudar de lugar</li>
+                    <li>Função de refrigerador, além de freezer</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>O anúncio não informa o consumo em kWh</li>
+                    <li>Uma só prateleira-cesto, e a busca por itens pequenos no fundo é mais difícil</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para quem quer o modelo mais pedido da busca e precisa de um freezer que caiba em área de serviço ou corredor.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="philco-99l-pfh105b" class="text-xl font-bold text-slate-900 mb-3">Freezer Philco 99 L PFH105B: o que ocupa menos chão</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          Tem nota 4,8 de 5 em 604 avaliações, a maior nota entre os modelos com mais de 100 avaliações, e passou de 100 compras no mês passado.
+        </p>
+
+        <div id="avaliacao-philco-99l-pfh105b" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-slate-800 px-6 py-4">
+            <span class="inline-block bg-white text-slate-800 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Menor espaço no chão</span>
+            <p class="text-white font-black text-xl">Freezer horizontal Philco 99 L PFH105B 127 V</p>
+            <p class="text-slate-300 text-sm mt-1">Amazon Brasil, consultado em 10/12/2026</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-full md:w-60 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-1 h-80 md:h-72">
+              <img src="/images/freezer-horizontal-pequeno/freezer-philco-99l-pfh105b.webp" alt="Freezer horizontal Philco branco de 99 litros, modelo PFH105B" width="653" height="927" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                O PFH105B tem 99 litros, dupla função (congelador ou refrigerador, conforme a regulagem), cesto aramado, dreno frontal para o degelo e chave de segurança. Entre os cinco, é o que ocupa a menor área no chão, cerca de 0,26 m².
+              </p>
+              <a href="https://www.amazon.com.br/dp/B09H1R8DS9?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon (127V)</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Capacidade:</strong> 99 litros</li>
+                <li><strong>Medidas (L x P x A):</strong> 54,5 x 48,5 x 83 cm</li>
+                <li><strong>Peso:</strong> 27 kg</li>
+                <li><strong>Voltagem:</strong> 127 V</li>
+                <li><strong>Potência:</strong> 72 W</li>
+                <li><strong>Garantia:</strong> 1 ano</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Menor pegada no chão da lista</li>
+                    <li>Dreno frontal facilita o degelo</li>
+                    <li>Chave de segurança e 2 rodízios</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Só em 127 V</li>
+                    <li>O anúncio não informa o consumo em kWh</li>
+                    <li>Pesa mais que o Midea de tamanho parecido</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para quem tem pouco espaço, rede de 127 V e quer um freezer com nota alta e dupla função.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="midea-142l-inverter" class="text-xl font-bold text-slate-900 mb-3">Freezer Midea 142 L Inverter: 42 litros a mais</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          Tem nota 4,6 de 5, com as avaliações somadas às do Midea de 100 L, e passou de 100 compras no mês passado.
+        </p>
+
+        <div id="avaliacao-midea-142l-inverter" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-orange-500 px-6 py-4">
+            <span class="inline-block bg-white text-orange-600 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Inverter com mais espaço</span>
+            <p class="text-white font-black text-xl">Freezer horizontal Midea 142 L Inverter Bivolt</p>
+            <p class="text-orange-100 text-sm mt-1">Amazon Brasil, consultado em 10/12/2026</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-full md:w-60 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-1 h-80 md:h-72">
+              <img src="/images/freezer-horizontal-pequeno/freezer-midea-142l-inverter.webp" alt="Freezer horizontal Midea branco de 142 litros com puxador cinza e painel mecânico" width="631" height="839" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                É a versão maior do mesmo desenho: 142 litros, Inverter, bivolt e três funções (refrigerar, conservar e congelar, de 10 °C a -28 °C, pelo controle externo). Segundo o anúncio, tem puxador ergonômico, rodízios e é fabricado no Brasil.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0GJFS2Y3W?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Capacidade:</strong> 142 litros</li>
+                <li><strong>Medidas (L x P x A):</strong> 63,2 x 55 x 85 cm</li>
+                <li><strong>Peso:</strong> 23 kg</li>
+                <li><strong>Voltagem:</strong> bivolt (127 V e 220 V)</li>
+                <li><strong>Classificação energética:</strong> A, no novo padrão Inmetro</li>
+                <li><strong>Garantia:</strong> 12 meses</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Bivolt</li>
+                    <li>Rodízios e puxador</li>
+                    <li>Mais leve que o Philco PFH160B</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Pede 63 cm de largura livre</li>
+                    <li>O anúncio não informa o consumo em kWh</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para quem compra carne em volume ou faz marmitas e tem espaço para um aparelho de 63 cm de largura.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="philco-pfh160b" class="text-xl font-bold text-slate-900 mb-3">Freezer Philco PFH160B: o mais largo da lista</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          A versão de 220 V tem nota 4,7 de 5 em 395 avaliações. A de 127 V é um anúncio à parte, com nota 4,6 em 58 avaliações.
+        </p>
+
+        <div id="avaliacao-philco-pfh160b" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-slate-800 px-6 py-4">
+            <span class="inline-block bg-white text-slate-800 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Chave e 4 rodas</span>
+            <p class="text-white font-black text-xl">Freezer horizontal Philco PFH160B (cerca de 140 L)</p>
+            <p class="text-slate-300 text-sm mt-1">Amazon Brasil, consultado em 10/12/2026</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-full md:w-60 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-1 h-80 md:h-72">
+              <img src="/images/freezer-horizontal-pequeno/freezer-philco-pfh160b.webp" alt="Freezer horizontal Philco branco modelo PFH160B com puxador na tampa" width="643" height="798" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                É o maior da lista, com cerca de 140 litros, dupla função, trava com chave, dreno frontal e 4 rodas. O anúncio informa 27,9 kWh por mês e classificação energética A. É também o que mais ocupa o chão, perto de 0,39 m².
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0DSJX1LT4?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-3 transition-colors">Ver preço na Amazon (127V)</a>
+              <a href="https://www.amazon.com.br/dp/B08CVW1F33?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon (220V)</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Capacidade:</strong> cerca de 140 litros</li>
+                <li><strong>Medidas (L x P x A):</strong> 70 x 55,5 x 84 cm</li>
+                <li><strong>Peso:</strong> 31 kg</li>
+                <li><strong>Consumo informado:</strong> 27,9 kWh por mês</li>
+                <li><strong>Voltagem:</strong> vendido em 127 V e em 220 V, em anúncios separados</li>
+                <li><strong>Garantia:</strong> 1 ano</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Informa o consumo em kWh</li>
+                    <li>4 rodas e chave de segurança</li>
+                    <li>Nota alta com muitas avaliações na versão 220 V</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Largura de 70 cm, a maior da lista</li>
+                    <li>Mais pesado: 31 kg</li>
+                    <li>Mais consumo informado que o Electrolux</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para quem precisa de volume e tem 70 cm de largura livre, com a trava como ponto extra.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="electrolux-hb150" class="text-xl font-bold text-slate-900 mb-3">Freezer Electrolux HB150: o de menor consumo informado</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          É o mais novo da lista, com nota 4,8 de 5, mas em apenas 21 avaliações, e ficou na 12ª posição entre os freezers horizontais.
+        </p>
+
+        <div id="avaliacao-electrolux-hb150" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-orange-500 px-6 py-4">
+            <span class="inline-block bg-white text-orange-600 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Menor consumo informado</span>
+            <p class="text-white font-black text-xl">Freezer horizontal Electrolux HB150 Inverter 141 L Bivolt</p>
+            <p class="text-orange-100 text-sm mt-1">Amazon Brasil, consultado em 10/12/2026</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-full md:w-60 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-1 h-80 md:h-72">
+              <img src="/images/freezer-horizontal-pequeno/freezer-electrolux-hb150.webp" alt="Freezer horizontal Electrolux branco HB150 de uma porta com painel de controle" width="726" height="998" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                O HB150 tem 141 litros, tecnologia Inverter, funcionamento bivolt e uma porta com abertura por cima. O anúncio informa 17,2 kWh por mês, o menor número entre os modelos que trazem esse dado. A venda é feita por um vendedor parceiro da Amazon.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0H2NMQWLY?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Capacidade:</strong> 141 litros</li>
+                <li><strong>Medidas (L x P x A):</strong> 63,2 x 56,1 x 83,4 cm</li>
+                <li><strong>Peso:</strong> 25,5 kg</li>
+                <li><strong>Consumo informado:</strong> 17,2 kWh por mês</li>
+                <li><strong>Voltagem:</strong> bivolt, segundo o título do anúncio</li>
+                <li><strong>Garantia:</strong> 12 meses</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Menor consumo informado da lista</li>
+                    <li>Inverter e bivolt</li>
+                    <li>Marca conhecida</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Poucas avaliações ainda: 21</li>
+                    <li>Pede 63 cm de largura livre</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para quem prioriza a conta de luz e aceita um modelo novo, com poucas avaliações.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin:32px 0;font-family:sans-serif;">
+          <p style="font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#c2410c;margin:0 0 12px;">Leia também:</p>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <a href="/quanto-gasta-de-energia-eletrodomesticos" rel="noopener" style="text-decoration:none;background:#ffffff;border:1px solid #e8e8e8;border-radius:14px;overflow:hidden;display:flex;align-items:stretch;">
+            <div style="width:clamp(90px,28vw,200px);flex-shrink:0;">
+              <img src="/images/consumo-energia/capa-consumo-energia.webp" alt="Calculadora de energia dos eletrodomésticos" style="width:100%;height:100%;min-height:72px;object-fit:cover;display:block;" loading="lazy" width="200" height="133" />
+            </div>
+            <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+              <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
+              <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Quanto Gasta de Energia Cada Eletrodoméstico? Calcule Aqui</span>
+            </div>
+          </a>
+        </div>
+        </div>
+
+        <h2 id="quantos-litros" class="text-2xl font-bold text-slate-900 mb-4">Freezer horizontal de 100 ou 140 litros: qual escolher</h2>
+        <ul class="list-disc list-inside space-y-2 text-slate-700 mb-10 ml-2">
+          <li><strong>100 litros:</strong> costuma bastar para uma ou duas pessoas que só complementam a geladeira. Midea 100 L e Philco 99 L.</li>
+          <li><strong>Cerca de 140 litros:</strong> pensado para quem compra carne em volume ou faz marmitas para a semana. Midea 142 L, Philco PFH160B e Electrolux HB150.</li>
+          <li><strong>Dupla função:</strong> se você quer a opção de usar como geladeira, confira a faixa de temperatura no anúncio e no manual.</li>
+        </ul>
+
+        <h2 id="faq" class="text-2xl font-bold text-slate-900 mb-6">Perguntas frequentes</h2>
+        <div class="space-y-3 mb-6">
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Freezer horizontal pequeno cabe em apartamento?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              Cabe, se você medir antes. Os cinco modelos desta lista têm entre 83 e 85 cm de altura e ocupam de 0,26 a 0,39 m² de chão. Meça também a largura da porta e do corredor por onde ele vai passar e deixe espaço livre acima para abrir a tampa.
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Freezer horizontal pequeno gasta muito de energia?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              Os dois anúncios que informam o consumo trazem 17,2 kWh por mês (Electrolux HB150) e 27,9 kWh por mês (Philco PFH160B). Multiplique pela tarifa da sua conta de luz. O gasto real muda com a temperatura do ambiente, com quantas vezes a tampa é aberta e com a regulagem.
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Freezer horizontal ou vertical: qual é melhor para apartamento?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              O horizontal abre por cima e perde menos frio ao ser aberto, mas ocupa mais chão e exige vasculhar o fundo para achar o que está embaixo. O vertical ocupa menos área no chão e tem gavetas, mas pede mais altura. Para quem tem um canto largo e baixo, o horizontal costuma servir melhor.
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Quantos litros de freezer horizontal eu preciso?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              Para uma ou duas pessoas que só complementam a geladeira, 100 litros costumam bastar. Quem compra carne em volume ou prepara marmitas para a semana tende a precisar de cerca de 140 litros. Pense no que você guarda hoje e no espaço disponível.
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Freezer horizontal pode funcionar como geladeira?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              Os modelos com dupla função ou três funções permitem regular a temperatura para refrigerar. O anúncio do Midea informa de 0 °C a 10 °C para refrigerar e de -12 °C a -28 °C para congelar. Confira no manual a faixa de cada modelo antes de usar como geladeira.
+            </div>
+          </details>
+        </div>
+        <p class="text-slate-700 text-base leading-relaxed mb-10">
+          Para completar a cozinha, veja também o nosso comparativo de <a href="/melhor-frigobar" class="text-orange-500 font-semibold hover:underline">frigobares</a>.
+        </p>
+
+        <!-- Schema FAQ -->
+        <script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Freezer horizontal pequeno cabe em apartamento?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cabe, se você medir antes. Os cinco modelos desta lista têm entre 83 e 85 cm de altura e ocupam de 0,26 a 0,39 m² de chão. Meça também a largura da porta e do corredor por onde ele vai passar e deixe espaço livre acima para abrir a tampa."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Freezer horizontal pequeno gasta muito de energia?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os dois anúncios que informam o consumo trazem 17,2 kWh por mês (Electrolux HB150) e 27,9 kWh por mês (Philco PFH160B). Multiplique pela tarifa da sua conta de luz. O gasto real muda com a temperatura do ambiente, com quantas vezes a tampa é aberta e com a regulagem."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Freezer horizontal ou vertical: qual é melhor para apartamento?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O horizontal abre por cima e perde menos frio ao ser aberto, mas ocupa mais chão e exige vasculhar o fundo para achar o que está embaixo. O vertical ocupa menos área no chão e tem gavetas, mas pede mais altura. Para quem tem um canto largo e baixo, o horizontal costuma servir melhor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quantos litros de freezer horizontal eu preciso?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Para uma ou duas pessoas que só complementam a geladeira, 100 litros costumam bastar. Quem compra carne em volume ou prepara marmitas para a semana tende a precisar de cerca de 140 litros. Pense no que você guarda hoje e no espaço disponível."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Freezer horizontal pode funcionar como geladeira?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os modelos com dupla função ou três funções permitem regular a temperatura para refrigerar. O anúncio do Midea informa de 0 °C a 10 °C para refrigerar e de -12 °C a -28 °C para congelar. Confira no manual a faixa de cada modelo antes de usar como geladeira."
+      }
+    }
+  ]
+})} />
+
+        <!-- Schema ItemList (Product de afiliado, sem offers) -->
+        <script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "5 opções de freezer horizontal pequeno",
+  "numberOfItems": 5,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Product",
+        "name": "Freezer horizontal Midea 100 L Inverter Bivolt",
+        "image": "https://www.casaemalta.com.br/images/freezer-horizontal-pequeno/freezer-midea-100l-inverter.webp",
+        "description": "É um freezer de uma tampa só, com 100 litros, motor Inverter e funcionamento em 127 V ou 220 V. Segundo o anúncio, pode operar como freezer (de -12 °C a -28 °C) ou como refrigerador e conservador (de 0 °C a 10 °C). Vem com um cesto de armazenagem.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Midea"
+        },
+        "url": "https://www.amazon.com.br/dp/B0FK163DY6?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Product",
+        "name": "Freezer horizontal Philco 99 L PFH105B 127 V",
+        "image": "https://www.casaemalta.com.br/images/freezer-horizontal-pequeno/freezer-philco-99l-pfh105b.webp",
+        "description": "O PFH105B tem 99 litros, dupla função (congelador ou refrigerador, conforme a regulagem), cesto aramado, dreno frontal para o degelo e chave de segurança. Entre os cinco, é o que ocupa a menor área no chão, cerca de 0,26 m².",
+        "brand": {
+          "@type": "Brand",
+          "name": "Philco"
+        },
+        "url": "https://www.amazon.com.br/dp/B09H1R8DS9?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Product",
+        "name": "Freezer horizontal Midea 142 L Inverter Bivolt",
+        "image": "https://www.casaemalta.com.br/images/freezer-horizontal-pequeno/freezer-midea-142l-inverter.webp",
+        "description": "É a versão maior do mesmo desenho: 142 litros, Inverter, bivolt e três funções (refrigerar, conservar e congelar, de 10 °C a -28 °C, pelo controle externo). Segundo o anúncio, tem puxador ergonômico, rodízios e é fabricado no Brasil.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Midea"
+        },
+        "url": "https://www.amazon.com.br/dp/B0GJFS2Y3W?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "Product",
+        "name": "Freezer horizontal Philco PFH160B (cerca de 140 L)",
+        "image": "https://www.casaemalta.com.br/images/freezer-horizontal-pequeno/freezer-philco-pfh160b.webp",
+        "description": "É o maior da lista, com cerca de 140 litros, dupla função, trava com chave, dreno frontal e 4 rodas. O anúncio informa 27,9 kWh por mês e classificação energética A. É também o que mais ocupa o chão, perto de 0,39 m².",
+        "brand": {
+          "@type": "Brand",
+          "name": "Philco"
+        },
+        "url": "https://www.amazon.com.br/dp/B0DSJX1LT4?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "Product",
+        "name": "Freezer horizontal Electrolux HB150 Inverter 141 L Bivolt",
+        "image": "https://www.casaemalta.com.br/images/freezer-horizontal-pequeno/freezer-electrolux-hb150.webp",
+        "description": "O HB150 tem 141 litros, tecnologia Inverter, funcionamento bivolt e uma porta com abertura por cima. O anúncio informa 17,2 kWh por mês, o menor número entre os modelos que trazem esse dado. A venda é feita por um vendedor parceiro da Amazon.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Electrolux"
+        },
+        "url": "https://www.amazon.com.br/dp/B0H2NMQWLY?tag=casaemalta03-20"
+      }
+    }
+  ]
+})} />
+
+        <div style="margin:24px 0 0;font-family:sans-serif;">
+          <p style="font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#c2410c;margin:0 0 12px;">Leia também:</p>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <a href="/melhor-frigobar" rel="noopener" style="text-decoration:none;background:#ffffff;border:1px solid #e8e8e8;border-radius:14px;overflow:hidden;display:flex;align-items:stretch;">
+            <div style="width:clamp(90px,28vw,200px);flex-shrink:0;">
+              <img src="/images/melhor-frigobar/capa-melhor-frigobar.webp" alt="Melhor frigobar" style="width:100%;height:100%;min-height:72px;object-fit:cover;display:block;" loading="lazy" width="200" height="133" />
+            </div>
+            <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+              <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
+              <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Melhor Frigobar: Qual Comprar</span>
+            </div>
+          </a>
+          <a href="/potes-hermeticos" rel="noopener" style="text-decoration:none;background:#ffffff;border:1px solid #e8e8e8;border-radius:14px;overflow:hidden;display:flex;align-items:stretch;">
+            <div style="width:clamp(90px,28vw,200px);flex-shrink:0;">
+              <img src="/images/potes-hermeticos/capa-potes-hermeticos.webp" alt="Potes herméticos para mantimentos" style="width:100%;height:100%;min-height:72px;object-fit:cover;display:block;" loading="lazy" width="200" height="133" />
+            </div>
+            <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+              <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
+              <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Potes Herméticos para Mantimentos: Vidro ou Plástico?</span>
             </div>
           </a>
         </div>
