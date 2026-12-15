@@ -763,6 +763,16 @@ export const posts: Post[] = [
     categoria: 'rankings-e-listas',
     categoriaLabel: 'Rankings e Listas',
     categoriaColor: 'bg-green-100 text-green-700',
+  },
+  {
+    slug: 'varal-de-chao',
+    titulo: 'Varal de Chão: Modelos que Fecham e Cabem Atrás da Porta',
+    resumo: 'Varal de chão: comparamos 5 modelos de abas, 3 andares e retrátil para saber qual cabe e aguenta o peso no apartamento.',
+    tempo: '8 min de leitura',
+    imagem: '/images/varal-de-chao/capa-varal-de-chao.webp',
+    categoria: 'rankings-e-listas',
+    categoriaLabel: 'Rankings e Listas',
+    categoriaColor: 'bg-green-100 text-green-700',
   }
 ];
 
