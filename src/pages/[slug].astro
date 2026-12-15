@@ -510,6 +510,13 @@ const posts: Record<string, { titulo: string; descricao: string; categoria: stri
     dataCriacao: '2026-12-10',
     dataModificacao: '2026-12-10',
   },
+  'varal-de-chao': {
+    titulo: 'Varal de Chão: Modelos que Fecham e Cabem Atrás da Porta',
+    descricao: 'Varal de chão para apartamento: compare 5 modelos de abas, 3 andares e retrátil, com medidas, capacidade e notas dos mais vendidos da Amazon.',
+    categoria: 'Rankings e Listas',
+    dataCriacao: '2026-12-15',
+    dataModificacao: '2026-12-15',
+  },
 };
 
 export function getStaticPaths() {
@@ -579,6 +586,7 @@ export function getStaticPaths() {
     'climatizador-wap': {},
     'mixer-3-em-1': {},
     'melhor-ferro-de-passar-roupa': {},
+    'varal-de-chao': {},
     'freezer-horizontal-pequeno': {},
     'potes-hermeticos': {},
     'ventilador-de-teto-com-controle-remoto': {},
@@ -691,6 +699,7 @@ const isClimatizadorMidea = slug === 'climatizador-midea';
 const isClimatizadorWap = slug === 'climatizador-wap';
 const isMixer3em1 = slug === 'mixer-3-em-1';
 const isMelhorFerroPassarRoupa = slug === 'melhor-ferro-de-passar-roupa';
+const isVaralDeChao = slug === 'varal-de-chao';
 const isFreezerHorizontalPequeno = slug === 'freezer-horizontal-pequeno';
 const isPotesHermeticos = slug === 'potes-hermeticos';
 const isVentiladorTetoControleRemoto = slug === 'ventilador-de-teto-com-controle-remoto';
@@ -762,6 +771,7 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
   : isClimatizadorWap ? '/images/climatizador-wap/capa-climatizador-wap.webp'
   : isMixer3em1 ? '/images/mixer-3-em-1/capa-mixer-3-em-1.webp'
   : isMelhorFerroPassarRoupa ? '/images/melhor-ferro-de-passar-roupa/capa-melhor-ferro-de-passar-roupa.webp'
+  : isVaralDeChao ? '/images/varal-de-chao/capa-varal-de-chao.webp'
   : isFreezerHorizontalPequeno ? '/images/freezer-horizontal-pequeno/capa-freezer-horizontal-pequeno.webp'
   : isPotesHermeticos ? '/images/potes-hermeticos/capa-potes-hermeticos.webp'
   : isVentiladorTetoControleRemoto ? '/images/ventilador-de-teto-com-controle-remoto/capa-ventilador-de-teto-com-controle-remoto.webp'
@@ -771,7 +781,7 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
 ---
 
 <BaseLayout
-  title={isPanelaEletricaOuConvencional || isMelhoresCafeteiras || isProjetorShopee || isComoArrumarArmarios || isLavaSeca || isFrigideiraAntiaderenteFerro || isFrigideira || isMelhorFrigideiraAntiaderente || isMelhorClimatizador || isArCondicionadoPortatil || isMelhorVentiladorColuna || isMelhorUmidificadorQuarto || isClimatizadorOuVentilador || isMelhorFrigobar || isMelhorSanduicheira || isMelhorCooktop || isMelhorMopGiratorio || isClimatizadorQuenteFrio || isClimatizadorMidea || isClimatizadorWap || isMixer3em1 || isMelhorFerroPassarRoupa || isFreezerHorizontalPequeno || isPotesHermeticos || isVentiladorTetoControleRemoto || isExtratoraWap || isMelhorBatedeiraPlanetaria ? post.titulo : `${post.titulo} - Casa em Alta`}
+  title={isPanelaEletricaOuConvencional || isMelhoresCafeteiras || isProjetorShopee || isComoArrumarArmarios || isLavaSeca || isFrigideiraAntiaderenteFerro || isFrigideira || isMelhorFrigideiraAntiaderente || isMelhorClimatizador || isArCondicionadoPortatil || isMelhorVentiladorColuna || isMelhorUmidificadorQuarto || isClimatizadorOuVentilador || isMelhorFrigobar || isMelhorSanduicheira || isMelhorCooktop || isMelhorMopGiratorio || isClimatizadorQuenteFrio || isClimatizadorMidea || isClimatizadorWap || isMixer3em1 || isMelhorFerroPassarRoupa || isVaralDeChao || isFreezerHorizontalPequeno || isPotesHermeticos || isVentiladorTetoControleRemoto || isExtratoraWap || isMelhorBatedeiraPlanetaria ? post.titulo : `${post.titulo} - Casa em Alta`}
   description={post.descricao}
   image={coverImage}
   type="article"
@@ -35432,6 +35442,615 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
             <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
               <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
               <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Potes Herméticos para Mantimentos: Vidro ou Plástico?</span>
+            </div>
+          </a>
+        </div>
+        </div>
+
+      </div>
+    )}
+
+    {isVaralDeChao && (
+      <div>
+
+        <!-- Capa -->
+        <div class="rounded-2xl overflow-hidden mb-8 shadow-md">
+          <img src="/images/varal-de-chao/capa-varal-de-chao.webp" alt="Varal de chão com abas aberto na área de serviço de um apartamento" width="1280" height="720" class="w-full h-auto object-cover" loading="eager" />
+        </div>
+
+        <!-- Introdução -->
+        <div class="bg-orange-50 border border-orange-100 rounded-2xl p-6 mb-8">
+          <p class="text-slate-800 text-base leading-relaxed mb-3">
+            Para apartamento pequeno, o varal de chão com abas é o mais equilibrado: tem de 15 a 23 kg de capacidade informada e cerca de 1,45 m por 49 cm quando aberto. O de 3 andares serve para quem tem pouco chão e muita roupa leve, e o retrátil em sanfona para um canto estreito. Esses são os três tipos entre os cinco varais de roupas de chão desta lista, e o de 3 andares foi o mais vendido da busca.
+          </p>
+          <p class="text-slate-800 text-base leading-relaxed mb-3">
+            Tenho um varal de chão dobrável da Mor, o Slim, e uso muito no meu apartamento, principalmente para as roupas que não podem ir na secadora. Para os outros quatro modelos, fiz uma curadoria com base nos dados dos anúncios.
+          </p>
+          <p class="text-slate-800 text-base leading-relaxed">
+            A seleção partiu da busca por "varal de chão" na Amazon Brasil, ordenada pelos mais vendidos, em 15/12/2026, com um modelo de cada tipo e dos principais materiais.
+          </p>
+        </div>
+
+        <!-- Em resumo -->
+        <div class="bg-purple-50 border border-purple-100 rounded-2xl p-6 mb-10">
+          <p class="text-slate-800 font-bold text-base mb-3">Em resumo</p>
+          <p class="text-sm text-slate-700 leading-relaxed">
+            O que eu uso: <a href="#avaliacao-mor-slim" class="text-orange-500 font-semibold hover:underline"><strong>Mor Slim</strong></a>. Mais vendido: <a href="#avaliacao-3-andares-rodinhas" class="text-orange-500 font-semibold hover:underline"><strong>3 andares com rodinhas</strong></a>. Aço mais leve: <a href="#avaliacao-vittak-slim" class="text-orange-500 font-semibold hover:underline"><strong>Vittak Slim</strong></a>. Mais estreito: <a href="#avaliacao-powermaid-retratil" class="text-orange-500 font-semibold hover:underline"><strong>Powermaid retrátil</strong></a>. Maior capacidade: <a href="#avaliacao-aluminio-abas" class="text-orange-500 font-semibold hover:underline"><strong>alumínio com abas</strong></a>.
+          </p>
+        </div>
+
+        <!-- Índice -->
+        <nav class="border border-slate-200 rounded-2xl p-6 mb-10 bg-white">
+          <p class="font-bold text-slate-800 mb-3">Índice</p>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#tabela-comparativa" class="text-orange-500 hover:text-orange-600 font-medium">Comparação dos varais de chão</a></li>
+            <li><a href="#como-escolher" class="text-orange-500 hover:text-orange-600 font-medium">Como escolher um varal de chão para apartamento</a></li>
+            <li><a href="#modelos" class="text-orange-500 hover:text-orange-600 font-medium">As 5 opções analisadas</a></li>
+            <li><a href="#como-uso" class="text-orange-500 hover:text-orange-600 font-medium">Como eu uso o meu</a></li>
+            <li><a href="#faq" class="text-orange-500 hover:text-orange-600 font-medium">Perguntas frequentes</a></li>
+          </ul>
+        </nav>
+
+        <h2 id="tabela-comparativa" class="text-2xl font-bold text-slate-900 mb-4">Comparação dos varais de chão</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-4">
+          Clique no nome do produto para ir direto à avaliação.
+        </p>
+        <div class="overflow-x-auto mb-3">
+          <table class="w-full text-sm border-collapse"><caption class="sr-only">Comparação de 5 varais de chão: tipo, medidas, capacidade informada e nota (fontes: anúncios da Amazon Brasil, 15/12/2026)</caption>
+            <thead>
+              <tr class="bg-slate-100">
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Produto</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Tipo</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Medidas C x L x A (cm)</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Capacidade informada</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Nota (avaliações)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-mor-slim" class="text-orange-600 hover:text-orange-700 underline font-semibold">Mor Slim</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Abas</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">144 x 49 x 89</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">15 kg</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,8 (10.364)*</td>
+              </tr>
+              <tr class="bg-slate-50">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-3-andares-rodinhas" class="text-orange-600 hover:text-orange-700 underline font-semibold">3 andares com rodinhas</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Vertical</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">73 x 55 x 160</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">3 kg por andar</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,4 (6.910)*</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-vittak-slim" class="text-orange-600 hover:text-orange-700 underline font-semibold">Vittak Slim</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Abas</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">146 x 48 x 89,5</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">15 kg</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,1 (205)</td>
+              </tr>
+              <tr class="bg-slate-50">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-powermaid-retratil" class="text-orange-600 hover:text-orange-700 underline font-semibold">Powermaid retrátil</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Sanfona</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">74 x 37 x 103</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">10 kg</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,6 (133)</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-aluminio-abas" class="text-orange-600 hover:text-orange-700 underline font-semibold">Alumínio com abas</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Abas</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">não informado</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">23 kg</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,9 (20)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-slate-500 text-xs mb-1">* As avaliações são somadas entre as variações do mesmo anúncio (Slim e Maxi no Mor; cores e tamanhos no de 3 andares). Medidas: comprimento x largura x altura, com o varal aberto.</p>
+        <p class="text-slate-500 text-xs mb-10">Dados dos anúncios da Amazon Brasil em 15/12/2026. Notas e estoque podem mudar.</p>
+
+        <h2 id="como-escolher" class="text-2xl font-bold text-slate-900 mb-4">Como escolher um varal de chão para apartamento</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-4">
+          Antes de olhar o preço, confira estes pontos:
+        </p>
+        <ul class="list-disc list-inside space-y-2 text-slate-700 mb-10 ml-2">
+          <li><strong>Tipo:</strong> o de abas aproveita bem o comprimento e tem capacidade maior (de 15 a 23 kg nos modelos desta lista). O vertical de 3 andares seca mais peças ocupando menos chão, mas é alto. O retrátil em sanfona é o mais estreito.</li>
+          <li><strong>Espaço aberto:</strong> os varais de abas têm cerca de 1,45 m de comprimento por 48 a 49 cm de largura. Meça o canto onde ele vai ficar, com folga para circular.</li>
+          <li><strong>Espaço fechado:</strong> o varal é guardado dobrado. Quanto mais fino fechado, mais fácil de guardar atrás de uma porta ou entre a parede e um móvel.</li>
+          <li><strong>Capacidade e pés:</strong> use o limite do anúncio como teto e distribua o peso. Pés com acabamento plástico ou antiderrapante protegem porcelanato e laminado.</li>
+          <li><strong>Avaliações:</strong> aqui, só o Mor e o de 3 andares passam de mil. Nos outros, você escolhe com menos informação sobre durabilidade.</li>
+        </ul>
+
+        <h2 id="modelos" class="text-2xl font-bold text-slate-900 mb-4">As 5 opções de varal de chão analisadas</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-8">
+          Posições, notas e compras do mês são as que apareciam em 15/12/2026 e podem mudar.
+        </p>
+
+        <h3 id="mor-slim" class="text-xl font-bold text-slate-900 mb-3">Mor Varal de Chão com Abas Slim: o modelo que eu uso</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          Este é o modelo que eu uso: um varal de chão dobrável da Mor Slim, no meu apartamento. O anúncio tem nota 4,8 de 5, somando as avaliações do Slim e do Maxi (mais de 10 mil), e passou de 700 compras no mês passado.
+        </p>
+
+        <div id="avaliacao-mor-slim" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-orange-500 px-6 py-4">
+            <span class="inline-block bg-white text-orange-600 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">O modelo que eu uso</span>
+            <p class="text-white font-black text-xl">Mor Varal de Chão com Abas Aço Slim</p>
+            <p class="text-orange-100 text-sm mt-1">Anúncio da Amazon Brasil</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-full md:w-60 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-1 h-80 md:h-72">
+              <img src="/images/varal-de-chao/varal-mor-slim.webp" alt="Varal de chão com abas Mor Slim aberto, em aço branco com peças plásticas azuis" width="976" height="625" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                É um varal de aço pintado com tinta epóxi, com seis varetas no centro e duas abas laterais de quatro varetas cada. Segundo o anúncio, comporta até 8,54 metros de roupas ou 15 kg bem distribuídos. A Mor também vende o Maxi, um tamanho maior da mesma linha.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B076X8DWCQ?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Tipo:</strong> com abas, dobrável</li>
+                <li><strong>Medidas (comprimento x largura x altura):</strong> 144 x 49 x 89 cm</li>
+                <li><strong>Capacidade informada:</strong> 15 kg ou 8,54 m de varal</li>
+                <li><strong>Material:</strong> aço com pintura epóxi e peças plásticas</li>
+                <li><strong>Garantia:</strong> 90 dias</li>
+                <li><strong>Vendido por:</strong> Amazon</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Nota 4,8 com mais de 10 mil avaliações</li>
+                    <li>Marca conhecida, vendida pela própria Amazon</li>
+                    <li>Existe o tamanho Maxi, se precisar de mais espaço</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Preço acima dos modelos genéricos da lista</li>
+                    <li>Garantia de 90 dias</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para quem quer um varal de abas de marca conhecida, com muitas avaliações, e vai usá-lo toda semana.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="3-andares-rodinhas" class="text-xl font-bold text-slate-900 mb-3">Varal de chão de 3 andares com rodinhas: o mais vendido da busca</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          Foi o 1º da busca por mais vendidos, com mais de 3 mil compras no mês passado. A nota é 4,4 de 5, somando as avaliações das variações do mesmo modelo (mais de 6,9 mil).
+        </p>
+
+        <div id="avaliacao-3-andares-rodinhas" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-slate-800 px-6 py-4">
+            <span class="inline-block bg-white text-slate-800 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Mais vendido da busca</span>
+            <p class="text-white font-black text-xl">Varal de Chão 3 Andares Dobrável com Rodinhas e Cabideiros</p>
+            <p class="text-slate-300 text-sm mt-1">Anúncio da Amazon Brasil</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-full md:w-60 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-1 h-80 md:h-72">
+              <img src="/images/varal-de-chao/varal-3-andares-rodinhas.webp" alt="Varal de chão vertical de 3 andares com rodinhas e hastes laterais, com roupas penduradas" width="1067" height="1280" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                Em vez de abrir as roupas na horizontal, ele empilha três andares na vertical. Segundo o anúncio, cada andar aguenta 3 kg, e as hastes laterais aguentam até 2 kg de cada lado e servem para cabides. As rodinhas giram 360° e há um compartimento embaixo que pode servir de sapateira.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0CVNK6PDX?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Tipo:</strong> vertical, de 3 andares, dobrável</li>
+                <li><strong>Medidas (comprimento x largura x altura):</strong> 73 x 55 x cerca de 160 cm</li>
+                <li><strong>Capacidade informada:</strong> 3 kg por andar e 2 kg em cada haste lateral</li>
+                <li><strong>Peso do varal:</strong> 2,38 kg</li>
+                <li><strong>Rodinhas:</strong> sim, giram 360°</li>
+                <li><strong>Cabides:</strong> até 6 de cada lado</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Secar muita roupa ocupando pouco chão</li>
+                    <li>Rodinhas e hastes para cabides</li>
+                    <li>O mais vendido da busca, com mais de 6,9 mil avaliações</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>É alto: cerca de 1,6 m</li>
+                    <li>A capacidade por andar é de 3 kg, menor que a dos varais de abas</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para quem seca muita roupa de uma vez, tem pouco chão e não se importa com um varal alto.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="vittak-slim" class="text-xl font-bold text-slate-900 mb-3">Vittak Varal de Chão Slim com Abas: o mais leve entre os de aço</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          Ficou em 3º na busca, com mais de 900 compras no mês passado. A nota é 4,1 de 5, mas em apenas 205 avaliações, então é um modelo com histórico curto.
+        </p>
+
+        <div id="avaliacao-vittak-slim" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-orange-500 px-6 py-4">
+            <span class="inline-block bg-white text-orange-600 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Abas, até 15 kg</span>
+            <p class="text-white font-black text-xl">Vittak Varal de Chão Dobrável Slim com Abas Laterais</p>
+            <p class="text-orange-100 text-sm mt-1">Anúncio da Amazon Brasil</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-full md:w-60 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-1 h-80 md:h-72">
+              <img src="/images/varal-de-chao/varal-vittak-slim.webp" alt="Varal de chão Vittak Slim branco com abas laterais, aberto" width="983" height="655" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                É um varal de abas em aço carbono, com seis varetas centrais e duas abas com três varetas cada. O anúncio informa até 15 kg distribuídos, cerca de 7,60 m de roupas esticadas e pés plásticos antiderrapantes. É o mais leve entre os varais de aço da lista, com 1,7 kg.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0GP9R5TJP?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Tipo:</strong> com abas, dobrável</li>
+                <li><strong>Medidas (comprimento x largura x altura):</strong> 146 x 48 x 89,5 cm</li>
+                <li><strong>Capacidade informada:</strong> 15 kg ou cerca de 7,60 m de varal</li>
+                <li><strong>Peso do varal:</strong> 1,7 kg</li>
+                <li><strong>Material:</strong> aço carbono</li>
+                <li><strong>Pés:</strong> plásticos antiderrapantes</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Leve e fácil de carregar</li>
+                    <li>Mesma capacidade informada (15 kg) do Mor</li>
+                    <li>Segundo o anúncio, fechado cabe em vãos estreitos e atrás de portas</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Só 205 avaliações</li>
+                    <li>O anúncio não informa o tempo de garantia</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para quem quer um varal de abas leve e mais barato que o de marca, aceitando um modelo com menos avaliações.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="powermaid-retratil" class="text-xl font-bold text-slate-900 mb-3">Powermaid Varal de Chão Retrátil: o que abre como sanfona</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          É o único da lista que abre em sanfona, e a nota é 4,6 de 5, em 133 avaliações. Passou de 300 compras no mês passado.
+        </p>
+
+        <div id="avaliacao-powermaid-retratil" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-slate-800 px-6 py-4">
+            <span class="inline-block bg-white text-slate-800 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Retrátil, estende em dois sentidos</span>
+            <p class="text-white font-black text-xl">Powermaid Varal de Chão Retrátil, até 10 kg</p>
+            <p class="text-slate-300 text-sm mt-1">Anúncio da Amazon Brasil</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-full md:w-60 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-1 h-80 md:h-72">
+              <img src="/images/varal-de-chao/varal-powermaid-retratil.webp" alt="Varal de chão retrátil Powermaid branco, em formato sanfona, aberto" width="642" height="913" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                O anúncio descreve 11 varetas que se estendem na horizontal e na vertical, trava para fixar o varal aberto e base antiderrapante. A capacidade informada é de 10 kg de roupas úmidas, e o fabricante o indica para apartamentos e espaços pequenos.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0DJHFDY3T?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Tipo:</strong> retrátil, em sanfona</li>
+                <li><strong>Medidas (comprimento x largura x altura):</strong> 74 x 37 x 103 cm</li>
+                <li><strong>Capacidade informada:</strong> 10 kg</li>
+                <li><strong>Peso do varal:</strong> 2 kg</li>
+                <li><strong>Material:</strong> ferro e plástico</li>
+                <li><strong>Vendido por:</strong> Amazon</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Largura de só 37 cm</li>
+                    <li>Tem trava para manter aberto</li>
+                    <li>Vendido pela Amazon, com nota 4,6</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Capacidade de 10 kg, menor que a dos varais de abas</li>
+                    <li>Só 133 avaliações</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para quem tem um canto estreito e seca poucas peças por vez.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="aluminio-abas" class="text-xl font-bold text-slate-900 mb-3">Varal de chão de alumínio com abas: o de maior capacidade</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          A nota é 4,9 de 5, mas em apenas 20 avaliações, e passou de 400 compras no mês passado. É o mais caro da lista, e por isso a pouca quantidade de avaliações pesa na decisão.
+        </p>
+
+        <div id="avaliacao-aluminio-abas" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-orange-500 px-6 py-4">
+            <span class="inline-block bg-white text-orange-600 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Alumínio, até 23 kg</span>
+            <p class="text-white font-black text-xl">Varal de Chão com Abas em Alumínio Reforçado</p>
+            <p class="text-orange-100 text-sm mt-1">Anúncio da Amazon Brasil</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-full md:w-60 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-1 h-80 md:h-72">
+              <img src="/images/varal-de-chao/varal-aluminio-abas.webp" alt="Varal de chão com abas em alumínio, aberto, com pés de acabamento vermelho" width="909" height="513" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                É um varal de abas feito de alumínio. O anúncio diz que o material não enferruja, que as varetas são fixadas com o sistema remanchado e que os pés têm acabamento que protege o piso. A capacidade informada é de 23 kg de roupas úmidas ou 9,30 m de área de secagem.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0HKTNB9QR?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Tipo:</strong> com abas, dobrável</li>
+                <li><strong>Capacidade informada:</strong> 23 kg ou 9,30 m de varal</li>
+                <li><strong>Material:</strong> alumínio</li>
+                <li><strong>Peso do varal:</strong> 1 kg</li>
+                <li><strong>Pés:</strong> com proteção contra riscos no piso</li>
+                <li><strong>Vendido por:</strong> JHFER Casa e Construção</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Maior capacidade informada da lista: 23 kg</li>
+                    <li>O mais leve da lista: 1 kg</li>
+                    <li>Alumínio, que não enferruja</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Só 20 avaliações</li>
+                    <li>O mais caro da lista</li>
+                    <li>O anúncio não informa as medidas do varal aberto</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para quem seca muita roupa, quer um varal leve e que não enferruja e aceita pagar mais por um modelo ainda pouco avaliado.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin:32px 0;font-family:sans-serif;">
+          <p style="font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#c2410c;margin:0 0 12px;">Leia também:</p>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <a href="/como-montar-lavanderia-apartamento" rel="noopener" style="text-decoration:none;background:#ffffff;border:1px solid #e8e8e8;border-radius:14px;overflow:hidden;display:flex;align-items:stretch;">
+            <div style="width:clamp(90px,28vw,200px);flex-shrink:0;">
+              <img src="/images/lavanderia-guia/capa-como-montar-lavanderia-apartamento.webp" alt="Como montar a lavanderia de um apartamento" style="width:100%;height:100%;min-height:72px;object-fit:cover;display:block;" loading="lazy" width="200" height="133" />
+            </div>
+            <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+              <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
+              <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Como Montar a Lavanderia de um Apartamento</span>
+            </div>
+          </a>
+        </div>
+        </div>
+
+        <h2 id="como-uso" class="text-2xl font-bold text-slate-900 mb-4">Como eu uso o meu varal de chão dobrável</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-10">
+          Meu Mor Slim fica guardado dobrado e só sai quando tem roupa para secar, então a área de serviço não fica ocupada o tempo todo. Isso vale para qualquer varal de chão dobrável: o melhor é o que você consegue abrir e guardar sem esforço, porque é isso que faz você usá-lo.
+        </p>
+
+        <h2 id="faq" class="text-2xl font-bold text-slate-900 mb-6">Perguntas frequentes</h2>
+        <div class="space-y-3 mb-6">
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Qual o melhor varal de chão para apartamento pequeno?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              Depende do espaço livre. Os varais de abas desta lista ocupam cerca de 1,45 m de comprimento por 48 a 49 cm de largura quando abertos. O de 3 andares ocupa 73 x 55 cm no chão, mas tem cerca de 1,6 m de altura. O retrátil em sanfona tem só 37 cm de largura. Meça o canto onde ele vai ficar antes de escolher.
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Varal de chão com abas ou de 3 andares: qual é melhor?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              O de abas distribui as roupas na horizontal e tem capacidade informada maior, de 15 a 23 kg nos modelos desta lista. O de 3 andares seca mais peças ocupando menos chão, mas cada andar aguenta 3 kg e ele é alto. Para peças pesadas como toalhas e jeans, o de abas costuma servir melhor; para muita roupa leve e cabides, o de 3 andares.
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Quanto peso um varal de chão aguenta?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              Os anúncios informam de 10 kg (Powermaid) a 23 kg (alumínio com abas), e 3 kg por andar no de 3 andares. Respeite o limite do anúncio e distribua o peso por igual entre as varetas, porque roupa molhada pesa bem mais que roupa seca.
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Varal de chão de alumínio ou de aço: qual escolher?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              O alumínio é o mais leve da lista (1 kg, contra 1,7 kg do Vittak em aço carbono) e, segundo o anúncio, não enferruja. Os de aço, como o Mor, usam pintura e peças plásticas de proteção. Se a área é úmida, o alumínio tem vantagem; se o preço pesa mais, os de aço são mais baratos.
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Varal de chão ou varal de teto: qual escolher em apartamento?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              O varal de chão não exige furo nem instalação, dobra para guardar e vai com você se você mudar, o que ajuda em imóvel alugado. O de teto libera o chão enquanto está em uso, mas depende de fixação e de um local com altura e estrutura adequadas. Para quem quer praticidade e só precisa de espaço quando a roupa está secando, o de chão costuma ser a escolha mais simples.
+            </div>
+          </details>
+        </div>
+        <!-- Schema FAQ -->
+        <script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Qual o melhor varal de chão para apartamento pequeno?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Depende do espaço livre. Os varais de abas desta lista ocupam cerca de 1,45 m de comprimento por 48 a 49 cm de largura quando abertos. O de 3 andares ocupa 73 x 55 cm no chão, mas tem cerca de 1,6 m de altura. O retrátil em sanfona tem só 37 cm de largura. Meça o canto onde ele vai ficar antes de escolher."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Varal de chão com abas ou de 3 andares: qual é melhor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O de abas distribui as roupas na horizontal e tem capacidade informada maior, de 15 a 23 kg nos modelos desta lista. O de 3 andares seca mais peças ocupando menos chão, mas cada andar aguenta 3 kg e ele é alto. Para peças pesadas como toalhas e jeans, o de abas costuma servir melhor; para muita roupa leve e cabides, o de 3 andares."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quanto peso um varal de chão aguenta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os anúncios informam de 10 kg (Powermaid) a 23 kg (alumínio com abas), e 3 kg por andar no de 3 andares. Respeite o limite do anúncio e distribua o peso por igual entre as varetas, porque roupa molhada pesa bem mais que roupa seca."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Varal de chão de alumínio ou de aço: qual escolher?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O alumínio é o mais leve da lista (1 kg, contra 1,7 kg do Vittak em aço carbono) e, segundo o anúncio, não enferruja. Os de aço, como o Mor, usam pintura e peças plásticas de proteção. Se a área é úmida, o alumínio tem vantagem; se o preço pesa mais, os de aço são mais baratos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Varal de chão ou varal de teto: qual escolher em apartamento?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O varal de chão não exige furo nem instalação, dobra para guardar e vai com você se você mudar, o que ajuda em imóvel alugado. O de teto libera o chão enquanto está em uso, mas depende de fixação e de um local com altura e estrutura adequadas. Para quem quer praticidade e só precisa de espaço quando a roupa está secando, o de chão costuma ser a escolha mais simples."
+      }
+    }
+  ]
+})} />
+
+        <!-- Schema ItemList (Product de afiliado, sem offers) -->
+        <script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "5 opções de varal de chão",
+  "numberOfItems": 5,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Product",
+        "name": "Mor Varal de Chão com Abas Aço Slim",
+        "image": "https://www.casaemalta.com.br/images/varal-de-chao/varal-mor-slim.webp",
+        "description": "É um varal de aço pintado com tinta epóxi, com seis varetas no centro e duas abas laterais de quatro varetas cada. Segundo o anúncio, comporta até 8,54 metros de roupas ou 15 kg bem distribuídos. A Mor também vende o Maxi, um tamanho maior da mesma linha.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Mor"
+        },
+        "url": "https://www.amazon.com.br/dp/B076X8DWCQ?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Product",
+        "name": "Varal de Chão 3 Andares Dobrável com Rodinhas e Cabideiros",
+        "image": "https://www.casaemalta.com.br/images/varal-de-chao/varal-3-andares-rodinhas.webp",
+        "description": "Em vez de abrir as roupas na horizontal, ele empilha três andares na vertical. Segundo o anúncio, cada andar aguenta 3 kg, e as hastes laterais aguentam até 2 kg de cada lado e servem para cabides. As rodinhas giram 360° e há um compartimento embaixo que pode servir de sapateira.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Kontuz"
+        },
+        "url": "https://www.amazon.com.br/dp/B0CVNK6PDX?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Product",
+        "name": "Vittak Varal de Chão Dobrável Slim com Abas Laterais",
+        "image": "https://www.casaemalta.com.br/images/varal-de-chao/varal-vittak-slim.webp",
+        "description": "É um varal de abas em aço carbono, com seis varetas centrais e duas abas com três varetas cada. O anúncio informa até 15 kg distribuídos, cerca de 7,60 m de roupas esticadas e pés plásticos antiderrapantes. É o mais leve entre os varais de aço da lista, com 1,7 kg.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Vittak"
+        },
+        "url": "https://www.amazon.com.br/dp/B0GP9R5TJP?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "Product",
+        "name": "Powermaid Varal de Chão Retrátil, até 10 kg",
+        "image": "https://www.casaemalta.com.br/images/varal-de-chao/varal-powermaid-retratil.webp",
+        "description": "O anúncio descreve 11 varetas que se estendem na horizontal e na vertical, trava para fixar o varal aberto e base antiderrapante. A capacidade informada é de 10 kg de roupas úmidas, e o fabricante o indica para apartamentos e espaços pequenos.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Powermaid"
+        },
+        "url": "https://www.amazon.com.br/dp/B0DJHFDY3T?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "Product",
+        "name": "Varal de Chão com Abas em Alumínio Reforçado",
+        "image": "https://www.casaemalta.com.br/images/varal-de-chao/varal-aluminio-abas.webp",
+        "description": "É um varal de abas feito de alumínio. O anúncio diz que o material não enferruja, que as varetas são fixadas com o sistema remanchado e que os pés têm acabamento que protege o piso. A capacidade informada é de 23 kg de roupas úmidas ou 9,30 m de área de secagem.",
+        "brand": {
+          "@type": "Brand",
+          "name": "ST Indústria"
+        },
+        "url": "https://www.amazon.com.br/dp/B0HKTNB9QR?tag=casaemalta03-20"
+      }
+    }
+  ]
+})} />
+
+        <div style="margin:24px 0 0;font-family:sans-serif;">
+          <p style="font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#c2410c;margin:0 0 12px;">Leia também:</p>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <a href="/lava-e-seca-ou-secadora-apartamento" rel="noopener" style="text-decoration:none;background:#ffffff;border:1px solid #e8e8e8;border-radius:14px;overflow:hidden;display:flex;align-items:stretch;">
+            <div style="width:clamp(90px,28vw,200px);flex-shrink:0;">
+              <img src="/images/lava-seca/capa-lava-seca.webp" alt="Lava e seca ou secadora de roupas" style="width:100%;height:100%;min-height:72px;object-fit:cover;display:block;" loading="lazy" width="200" height="133" />
+            </div>
+            <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+              <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
+              <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Lava e Seca ou Secadora de Roupas: Qual Compensa Mais para Quem Mora em Apartamento?</span>
+            </div>
+          </a>
+          <a href="/melhor-ferro-de-passar-roupa" rel="noopener" style="text-decoration:none;background:#ffffff;border:1px solid #e8e8e8;border-radius:14px;overflow:hidden;display:flex;align-items:stretch;">
+            <div style="width:clamp(90px,28vw,200px);flex-shrink:0;">
+              <img src="/images/melhor-ferro-de-passar-roupa/capa-melhor-ferro-de-passar-roupa.webp" alt="Melhor ferro de passar roupa" style="width:100%;height:100%;min-height:72px;object-fit:cover;display:block;" loading="lazy" width="200" height="133" />
+            </div>
+            <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+              <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
+              <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Melhor Ferro de Passar Roupa: a Vapor ou a Seco?</span>
             </div>
           </a>
         </div>
