@@ -773,6 +773,16 @@ export const posts: Post[] = [
     categoria: 'rankings-e-listas',
     categoriaLabel: 'Rankings e Listas',
     categoriaColor: 'bg-green-100 text-green-700',
+  },
+  {
+    slug: 'climatizador-ventisol',
+    titulo: 'Climatizador Ventisol: Qual Tamanho Serve para Sua Casa',
+    resumo: 'Climatizador Ventisol: comparamos 6 modelos de 9 a 70 litros por área indicada, medidas e consumo para saber qual cabe na sua casa.',
+    tempo: '8 min de leitura',
+    imagem: '/images/climatizador-ventisol/capa-climatizador-ventisol.webp',
+    categoria: 'rankings-e-listas',
+    categoriaLabel: 'Rankings e Listas',
+    categoriaColor: 'bg-green-100 text-green-700',
   }
 ];
 

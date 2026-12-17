@@ -517,6 +517,13 @@ const posts: Record<string, { titulo: string; descricao: string; categoria: stri
     dataCriacao: '2026-12-15',
     dataModificacao: '2026-12-15',
   },
+  'climatizador-ventisol': {
+    titulo: 'Climatizador Ventisol: Qual Tamanho Serve para Sua Casa',
+    descricao: 'Climatizador Ventisol de 9, 16, 35, 45, 60 ou 70 litros? Compare área indicada, medidas, consumo e notas e veja qual tamanho cabe na sua casa.',
+    categoria: 'Rankings e Listas',
+    dataCriacao: '2026-12-17',
+    dataModificacao: '2026-12-17',
+  },
 };
 
 export function getStaticPaths() {
@@ -586,6 +593,7 @@ export function getStaticPaths() {
     'climatizador-wap': {},
     'mixer-3-em-1': {},
     'melhor-ferro-de-passar-roupa': {},
+    'climatizador-ventisol': {},
     'varal-de-chao': {},
     'freezer-horizontal-pequeno': {},
     'potes-hermeticos': {},
@@ -699,6 +707,7 @@ const isClimatizadorMidea = slug === 'climatizador-midea';
 const isClimatizadorWap = slug === 'climatizador-wap';
 const isMixer3em1 = slug === 'mixer-3-em-1';
 const isMelhorFerroPassarRoupa = slug === 'melhor-ferro-de-passar-roupa';
+const isClimatizadorVentisol = slug === 'climatizador-ventisol';
 const isVaralDeChao = slug === 'varal-de-chao';
 const isFreezerHorizontalPequeno = slug === 'freezer-horizontal-pequeno';
 const isPotesHermeticos = slug === 'potes-hermeticos';
@@ -771,6 +780,7 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
   : isClimatizadorWap ? '/images/climatizador-wap/capa-climatizador-wap.webp'
   : isMixer3em1 ? '/images/mixer-3-em-1/capa-mixer-3-em-1.webp'
   : isMelhorFerroPassarRoupa ? '/images/melhor-ferro-de-passar-roupa/capa-melhor-ferro-de-passar-roupa.webp'
+  : isClimatizadorVentisol ? '/images/climatizador-ventisol/capa-climatizador-ventisol.webp'
   : isVaralDeChao ? '/images/varal-de-chao/capa-varal-de-chao.webp'
   : isFreezerHorizontalPequeno ? '/images/freezer-horizontal-pequeno/capa-freezer-horizontal-pequeno.webp'
   : isPotesHermeticos ? '/images/potes-hermeticos/capa-potes-hermeticos.webp'
@@ -781,7 +791,7 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
 ---
 
 <BaseLayout
-  title={isPanelaEletricaOuConvencional || isMelhoresCafeteiras || isProjetorShopee || isComoArrumarArmarios || isLavaSeca || isFrigideiraAntiaderenteFerro || isFrigideira || isMelhorFrigideiraAntiaderente || isMelhorClimatizador || isArCondicionadoPortatil || isMelhorVentiladorColuna || isMelhorUmidificadorQuarto || isClimatizadorOuVentilador || isMelhorFrigobar || isMelhorSanduicheira || isMelhorCooktop || isMelhorMopGiratorio || isClimatizadorQuenteFrio || isClimatizadorMidea || isClimatizadorWap || isMixer3em1 || isMelhorFerroPassarRoupa || isVaralDeChao || isFreezerHorizontalPequeno || isPotesHermeticos || isVentiladorTetoControleRemoto || isExtratoraWap || isMelhorBatedeiraPlanetaria ? post.titulo : `${post.titulo} - Casa em Alta`}
+  title={isPanelaEletricaOuConvencional || isMelhoresCafeteiras || isProjetorShopee || isComoArrumarArmarios || isLavaSeca || isFrigideiraAntiaderenteFerro || isFrigideira || isMelhorFrigideiraAntiaderente || isMelhorClimatizador || isArCondicionadoPortatil || isMelhorVentiladorColuna || isMelhorUmidificadorQuarto || isClimatizadorOuVentilador || isMelhorFrigobar || isMelhorSanduicheira || isMelhorCooktop || isMelhorMopGiratorio || isClimatizadorQuenteFrio || isClimatizadorMidea || isClimatizadorWap || isMixer3em1 || isMelhorFerroPassarRoupa || isClimatizadorVentisol || isVaralDeChao || isFreezerHorizontalPequeno || isPotesHermeticos || isVentiladorTetoControleRemoto || isExtratoraWap || isMelhorBatedeiraPlanetaria ? post.titulo : `${post.titulo} - Casa em Alta`}
   description={post.descricao}
   image={coverImage}
   type="article"
@@ -23837,7 +23847,7 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
         <div class="bg-purple-50 border border-purple-100 rounded-2xl p-6 mb-10">
           <p class="text-slate-800 font-bold text-base mb-3">Em resumo</p>
           <p class="text-sm text-slate-700 leading-relaxed">
-            O <strong>Midea AKAF1</strong> é o melhor no geral, ideal para quarto e escritório. O <strong>WAP Air Fresh</strong> é a torre para pouco espaço e o <strong>Ventisol CLIN16-01</strong> atende ambientes maiores. O <strong>Britânia BCL05A</strong> é 220V, então confira a tomada antes. Climatizador rende mais em clima seco.
+            O <strong>Midea AKAF1</strong> é o melhor no geral, ideal para quarto e escritório. O <strong>WAP Air Fresh</strong> é a torre para pouco espaço e o <strong>Ventisol CLIN16-01</strong> tem o maior reservatório da lista. O <strong>Britânia BCL05A</strong> é 220V, então confira a tomada antes. Climatizador rende mais em clima seco.
           </p>
         </div>
 
@@ -24039,7 +24049,7 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
                 </div>
               </div>
               <p class="text-slate-700 text-sm leading-relaxed mt-4">
-                <strong>Veredito:</strong> boa para pouco espaço. Para áreas grandes, olhe o Ventisol.
+                <strong>Veredito:</strong> boa para pouco espaço. Para um tanque maior, olhe o Ventisol.
               </p>
             </div>
           </div>
@@ -24061,7 +24071,7 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
         <div id="avaliacao-ventisol-clin16-01" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-8 shadow-sm">
           <div class="bg-slate-800 px-6 py-4">
             <h3 class="text-white font-black text-xl">3º lugar - Ventisol CLIN16-01 Climatizador 16 L</h3>
-            <p class="text-slate-300 text-sm mt-1">Melhor para ambiente grande: nota 4,2/5 em 1.104 avaliações e mais de 400 compras no mês</p>
+            <p class="text-slate-300 text-sm mt-1">Maior reservatório da lista: nota 4,2/5 em 1.104 avaliações e mais de 400 compras no mês</p>
           </div>
           <div class="p-6 flex flex-col md:flex-row gap-8">
             <div class="w-40 md:w-44 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-4 h-64">
@@ -24097,7 +24107,7 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
                 </div>
               </div>
               <p class="text-slate-700 text-sm leading-relaxed mt-4">
-                <strong>Veredito:</strong> é a escolha para sala e ambiente amplo, se o consumo maior não pesar.
+                <strong>Veredito:</strong> é a escolha para sala de até 20 m², se o consumo maior não pesar. Veja os outros tamanhos no comparativo de <a href="/climatizador-ventisol" class="text-orange-500 font-semibold hover:underline">climatizador Ventisol</a>.
               </p>
             </div>
           </div>
@@ -24220,7 +24230,7 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
                 <td class="px-4 py-3 text-slate-600 border border-slate-200">Britânia BCL05A</td>
               </tr>
               <tr class="bg-white">
-                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200">Sala ou ambiente grande, até 20 m²</td>
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200">Sala de até 20 m²</td>
                 <td class="px-4 py-3 text-slate-600 border border-slate-200">Maior reservatório</td>
                 <td class="px-4 py-3 text-slate-600 border border-slate-200">Ventisol CLIN16-01</td>
               </tr>
@@ -24303,7 +24313,7 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
         </ul>
         <h2 id="qual-escolher" class="text-2xl font-bold text-slate-900 mb-4">Qual climatizador escolher para o seu caso?</h2>
         <p class="text-slate-700 text-base leading-relaxed mb-4">
-          Sem tempo para comparar, vá no Midea AKAF1: maior nota, maior base de avaliações e menor potência. Sala grande pede o Ventisol. Pouco espaço, a torre WAP. Para uso pessoal em quarto pequeno, o Britânia BCL05A entra, desde que a rede seja 220V.
+          Sem tempo para comparar, vá no Midea AKAF1: maior nota, maior base de avaliações e menor potência. Quem quer encher menos vezes pode ir no Ventisol de 16 litros, para até 20 m². Pouco espaço, a torre WAP. Para uso pessoal em quarto pequeno, o Britânia BCL05A entra, desde que a rede seja 220V.
         </p>
         <p class="text-slate-700 text-base leading-relaxed mb-6">
           Antes de fechar, confira a voltagem (o Britânia é 220V e os outros quatro são 127V), o preço atual e as avaliações na página do produto.
@@ -30767,7 +30777,7 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
           Não há vencedor para todo mundo, e a comparação mais honesta é por ficha. O Midea AKAF1 tem 60 W e tanque de 4,5 L, menos potência e mais água que os 90 W e 3 L do WAP Air Fresh. Os três modelos WAP cobrem mais opções de painel e tanque: do analógico do Air Fresh ao touch com timer de 12 h do Torre Control Digital e ao tanque de 20 L do Air Protect.
         </p>
         <p class="text-slate-700 text-base leading-relaxed mb-10">
-          Quem prefere conferir o Midea por inteiro encontra tudo no artigo <a href="/climatizador-midea" class="text-orange-500 font-semibold hover:underline">Climatizador Midea: qual modelo escolher</a>. O Ventisol não entra nesta comparação por ficha. Ele aparece, junto com outras marcas, no <a href="/melhor-climatizador-de-ar" class="text-orange-500 font-semibold hover:underline">ranking geral de climatizadores</a>.
+          Quem prefere conferir o Midea por inteiro encontra tudo no artigo <a href="/climatizador-midea" class="text-orange-500 font-semibold hover:underline">Climatizador Midea: qual modelo escolher</a>. O Ventisol tem um comparativo próprio: <a href="/climatizador-ventisol" class="text-orange-500 font-semibold hover:underline">climatizador Ventisol, qual tamanho escolher</a>. Para ver várias marcas juntas, vá ao <a href="/melhor-climatizador-de-ar" class="text-orange-500 font-semibold hover:underline">ranking geral de climatizadores</a>.
         </p>
 
         <h2 id="para-quem" class="text-2xl font-bold text-slate-900 mb-4">Climatizador WAP serve para quem?</h2>
@@ -36068,6 +36078,733 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
             <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
               <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
               <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Melhor Ferro de Passar Roupa: a Vapor ou a Seco?</span>
+            </div>
+          </a>
+        </div>
+        </div>
+
+      </div>
+    )}
+
+    {isClimatizadorVentisol && (
+      <div>
+
+        <!-- Capa -->
+        <div class="rounded-2xl overflow-hidden mb-8 shadow-md">
+          <img src="/images/climatizador-ventisol/capa-climatizador-ventisol.webp" alt="Climatizador portátil ligado na sala de um apartamento com a janela aberta" width="1280" height="720" class="w-full h-auto object-cover" loading="eager" />
+        </div>
+
+        <!-- Introdução -->
+        <div class="bg-orange-50 border border-orange-100 rounded-2xl p-6 mb-8">
+          <p class="text-slate-800 text-base leading-relaxed mb-3">
+            O climatizador Ventisol de 16 litros é o melhor ponto de partida para quarto ou sala de até 20 m²: foi o mais vendido da marca na minha busca e tem nota 4,4. Para sala grande ou integrada, o de 35 litros vai até 40 m². O de 60 litros só compensa se você usa por muitas horas e não quer ficar enchendo o tanque.
+          </p>
+          <p class="text-slate-800 text-base leading-relaxed mb-3">
+            Nunca tive um climatizador, então este artigo não é um teste. Comparei as fichas de seis modelos da marca, de 9 a 70 litros, que apareciam entre os mais vendidos da Amazon Brasil em 17/12/2026.
+          </p>
+          <p class="text-slate-800 text-base leading-relaxed">
+            Nenhum deles aquece. Eles refrescam, mas não esfriam o cômodo como um ar-condicionado.
+          </p>
+        </div>
+
+        <!-- Em resumo -->
+        <div class="bg-purple-50 border border-purple-100 rounded-2xl p-6 mb-10">
+          <p class="text-slate-800 font-bold text-base mb-3">Em resumo</p>
+          <p class="text-sm text-slate-700 leading-relaxed">
+            Quarto e sala pequena: <a href="#avaliacao-clin16" class="text-orange-500 font-semibold hover:underline"><strong>16 litros</strong></a>. Sala grande: <a href="#avaliacao-clin35pro" class="text-orange-500 font-semibold hover:underline"><strong>35 litros</strong></a>. Muitas horas sem reabastecer: <a href="#avaliacao-clin60pro" class="text-orange-500 font-semibold hover:underline"><strong>60 litros</strong></a>. Menor consumo: <a href="#avaliacao-cli09" class="text-orange-500 font-semibold hover:underline"><strong>9 litros</strong></a>. Comércio: <a href="#avaliacao-cli45pro" class="text-orange-500 font-semibold hover:underline"><strong>45 litros</strong></a>. Maior reservatório: <a href="#avaliacao-cli70pro" class="text-orange-500 font-semibold hover:underline"><strong>70 litros</strong></a>.
+          </p>
+        </div>
+
+        <!-- Índice -->
+        <nav class="border border-slate-200 rounded-2xl p-6 mb-10 bg-white">
+          <p class="font-bold text-slate-800 mb-3">Índice</p>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#tabela-comparativa" class="text-orange-500 hover:text-orange-600 font-medium">Comparação dos climatizadores Ventisol</a></li>
+            <li><a href="#qual-tamanho" class="text-orange-500 hover:text-orange-600 font-medium">Qual tamanho escolher</a></li>
+            <li><a href="#modelos" class="text-orange-500 hover:text-orange-600 font-medium">Os 6 modelos analisados</a></li>
+            <li><a href="#como-usar" class="text-orange-500 hover:text-orange-600 font-medium">Como usar para refrescar de verdade</a></li>
+            <li><a href="#consumo" class="text-orange-500 hover:text-orange-600 font-medium">Quanto gasta de energia</a></li>
+            <li><a href="#faq" class="text-orange-500 hover:text-orange-600 font-medium">Perguntas frequentes</a></li>
+          </ul>
+        </nav>
+
+        <h2 id="tabela-comparativa" class="text-2xl font-bold text-slate-900 mb-4">Comparação dos climatizadores Ventisol</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-4">
+          Clique no nome do modelo para ir direto à avaliação.
+        </p>
+        <div class="overflow-x-auto mb-3">
+          <table class="w-full text-sm border-collapse"><caption class="sr-only">Comparação de 6 climatizadores Ventisol: reservatório, área indicada, potência, medidas e nota (fontes: anúncios da Amazon Brasil, 17/12/2026)</caption>
+            <thead>
+              <tr class="bg-slate-100">
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Modelo</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Reservatório</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Área indicada</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Potência</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Medidas P x L x A (cm)</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Nota (avaliações)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-clin16" class="text-orange-600 hover:text-orange-700 underline font-semibold">CLIN16</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">16 L</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">20 m²</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">130 W</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">39 x 30 x 76</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,4 (1.314) e 4,4 (1.568)</td>
+              </tr>
+              <tr class="bg-slate-50">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-clin35pro" class="text-orange-600 hover:text-orange-700 underline font-semibold">CLIN35PRO</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">35 L</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">40 m²</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">150 W</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">50 x 35,5 x 85</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,2 (414) e 4,3 (594)</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-clin60pro" class="text-orange-600 hover:text-orange-700 underline font-semibold">CLIN60PRO</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">60 L</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">50 m²</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">150 W</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">50 x 35,5 x 101</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,2 (240) e 4,3 (1.211)</td>
+              </tr>
+              <tr class="bg-slate-50">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-cli09" class="text-orange-600 hover:text-orange-700 underline font-semibold">CLI09</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">9 L</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">20 m²</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">65 W</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">35 x 20 x 58,5</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,1 (80) e 4,2 (80)</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-cli45pro" class="text-orange-600 hover:text-orange-700 underline font-semibold">CLI45PRO</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">45 L</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">não informada</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">210 W</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">68 x 42 x 100</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,0 (19)</td>
+              </tr>
+              <tr class="bg-slate-50">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-cli70pro" class="text-orange-600 hover:text-orange-700 underline font-semibold">CLI70PRO</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">70 L</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">não informada</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">não informada</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">68 x 42 x 116</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">3,7 (12) e 4,4 (32)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-slate-500 text-xs mb-1">Notas na ordem 127V (ou 110V) e 220V. O CLI45PRO está na versão 127V. Medidas: profundidade x largura x altura.</p>
+        <p class="text-slate-500 text-xs mb-10">Dados dos anúncios da Amazon Brasil em 17/12/2026. Notas, compras do mês e estoque podem mudar.</p>
+
+        <h2 id="qual-tamanho" class="text-2xl font-bold text-slate-900 mb-4">Climatizador Ventisol: qual tamanho escolher</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-4">
+          Os litros só dizem quanta água cabe no aparelho. Com um reservatório maior, ele funciona por mais tempo sem reabastecer, mas o ar não sai mais frio por causa disso. Compare os de 35 e 60 litros: os dois têm 150 W e a mesma base. Se ainda está em dúvida sobre a marca, veja o <a href="/melhor-climatizador-de-ar" class="text-orange-500 font-semibold hover:underline">ranking dos melhores climatizadores de ar</a>.
+        </p>
+        <p class="text-slate-700 text-base leading-relaxed mb-4">
+          Por isso, olhe nesta ordem:
+        </p>
+        <ul class="list-disc list-inside space-y-2 text-slate-700 mb-10 ml-2">
+          <li><strong>Área indicada:</strong> meça o cômodo. Até 20 m², fique nos de 9 ou 16 litros. Acima disso, vá para o de 35 (até 40 m²) ou o de 60 (até 50 m²).</li>
+          <li><strong>Espaço no chão:</strong> o de 9 litros ocupa 35 x 20 cm. Os de 45 e 70 litros pedem 68 x 42 cm, quase o dobro de profundidade.</li>
+          <li><strong>Peso com água:</strong> cada litro pesa 1 kg. O de 60 litros tem 10,3 kg vazio e passa de 70 kg cheio, então encha já no lugar onde ele vai ficar.</li>
+        </ul>
+
+        <h2 id="modelos" class="text-2xl font-bold text-slate-900 mb-4">Os 6 modelos analisados</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-8">
+          O modelo de 80 litros ficou de fora porque o anúncio não mostrava compras no mês passado, e a nota era 3,8, em 41 avaliações.
+        </p>
+
+        <h3 id="clin16" class="text-xl font-bold text-slate-900 mb-3">Climatizador Ventisol 16 litros (CLIN16): para quarto e sala pequena</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          As duas voltagens ocupam os dois primeiros lugares da busca, cada uma com mais de mil compras no mês passado. A nota é 4,4 de 5, com 1.314 avaliações na versão 127V e 1.568 na 220V.
+        </p>
+
+        <div id="avaliacao-clin16" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-orange-500 px-6 py-4">
+            <span class="inline-block bg-white text-orange-600 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Mais vendido da marca</span>
+            <p class="text-white font-black text-xl">Climatizador Ventisol CLIN16, 16 litros</p>
+            <p class="text-orange-100 text-sm mt-1">Anúncio da Amazon Brasil</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-full md:w-60 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-1 h-80 md:h-72">
+              <img src="/images/climatizador-ventisol/ventisol-clin16-16-litros.webp" alt="Climatizador Ventisol CLIN16 de 16 litros visto de frente, com rodinhas" width="563" height="1154" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                É um tamanho fácil de acomodar em apartamento: pesa 5,3 kg vazio e ocupa 39 x 30 cm de chão. A ficha indica ambientes de até 20 m². Tem três velocidades, rodinhas e um compartimento para gelo na tampa de cima.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0CCBGXKLP?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-3 transition-colors">Ver preço na Amazon (127V)</a>
+              <a href="https://www.amazon.com.br/dp/B0CCBVWFTC?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon (220V)</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Reservatório:</strong> 16 litros</li>
+                <li><strong>Área indicada:</strong> 20 m²</li>
+                <li><strong>Potência:</strong> 130 W</li>
+                <li><strong>Medidas (P x L x A):</strong> 39 x 30 x 76 cm</li>
+                <li><strong>Peso vazio:</strong> 5,3 kg</li>
+                <li><strong>Garantia:</strong> 12 meses</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Maior nota entre os modelos com mais de 100 avaliações</li>
+                    <li>Ocupa pouco chão</li>
+                    <li>Filtro removível e lavável</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Gasta o dobro do modelo de 9 litros para a mesma área indicada</li>
+                    <li>Não é a melhor escolha para sala integrada com cozinha</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> é por ele que eu começaria a procurar, se o cômodo tem até 20 m². O de 9 litros tem a mesma área indicada e gasta metade, mas leva 7 litros a menos de água e tem bem menos avaliações.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="clin35pro" class="text-xl font-bold text-slate-900 mb-3">Climatizador Ventisol 35 litros (CLIN35PRO): para sala maior</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          É o segundo tamanho mais vendido da marca, com mais de 800 compras no mês passado em cada voltagem.
+        </p>
+
+        <div id="avaliacao-clin35pro" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-slate-800 px-6 py-4">
+            <span class="inline-block bg-white text-slate-800 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Até 40 m²</span>
+            <p class="text-white font-black text-xl">Climatizador Ventisol CLIN35PRO, 35 litros</p>
+            <p class="text-slate-300 text-sm mt-1">Anúncio da Amazon Brasil</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-full md:w-60 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-1 h-80 md:h-72">
+              <img src="/images/climatizador-ventisol/ventisol-clin35pro-35-litros.webp" alt="Climatizador Ventisol CLIN35PRO de 35 litros branco e cinza, com rodinhas" width="462" height="774" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                A ficha dobra a área indicada em relação ao de 16 litros, para 40 m², com só 20 W a mais de potência. A água entra pelas laterais ou pela tampa de cima, e a bomba desliga sozinha quando o reservatório seca.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0B7XXC643?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-3 transition-colors">Ver preço na Amazon (127V)</a>
+              <a href="https://www.amazon.com.br/dp/B0B7XYTVSN?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon (220V)</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Reservatório:</strong> 35 litros</li>
+                <li><strong>Área indicada:</strong> 40 m²</li>
+                <li><strong>Potência:</strong> 150 W</li>
+                <li><strong>Medidas (P x L x A):</strong> 50 x 35,5 x 85 cm</li>
+                <li><strong>Peso vazio:</strong> 9,8 kg</li>
+                <li><strong>Garantia:</strong> 12 meses</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Três pontos para colocar água</li>
+                    <li>Bomba desliga na falta de água</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Com o tanque cheio, passa de 44 kg</li>
+                    <li>Precisa de um canto livre de 50 cm de profundidade</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para sala ampla ou integrada com a cozinha, em casa ou em apartamento com espaço.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="clin60pro" class="text-xl font-bold text-slate-900 mb-3">Climatizador Ventisol 60 litros (CLIN60PRO): para encher menos vezes</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          No mês passado, foram mais de 100 compras da versão 127V e mais de 200 da 220V.
+        </p>
+
+        <div id="avaliacao-clin60pro" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-orange-500 px-6 py-4">
+            <span class="inline-block bg-white text-orange-600 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Mais água, mesmo chão</span>
+            <p class="text-white font-black text-xl">Climatizador Ventisol CLIN60PRO, 60 litros</p>
+            <p class="text-orange-100 text-sm mt-1">Anúncio da Amazon Brasil</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-full md:w-60 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-1 h-80 md:h-72">
+              <img src="/images/climatizador-ventisol/ventisol-clin60pro-60-litros.webp" alt="Climatizador Ventisol CLIN60PRO de 60 litros branco e cinza, visto de frente" width="410" height="770" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                Ele tem os mesmos 150 W e ocupa o mesmo espaço no chão que o de 35 litros. A diferença está na altura, 16 cm maior, e nos 25 litros a mais de água. A área indicada sobe de 40 para 50 m².
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0B7Y363KH?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-3 transition-colors">Ver preço na Amazon (127V)</a>
+              <a href="https://www.amazon.com.br/dp/B0B7XXNX63?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon (220V)</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Reservatório:</strong> 60 litros</li>
+                <li><strong>Área indicada:</strong> 50 m²</li>
+                <li><strong>Potência:</strong> 150 W</li>
+                <li><strong>Medidas (P x L x A):</strong> 50 x 35,5 x 101 cm</li>
+                <li><strong>Peso vazio:</strong> 10,3 kg</li>
+                <li><strong>Garantia:</strong> 12 meses</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Maior reservatório entre os modelos de 150 W</li>
+                    <li>Mesmo consumo do de 35 litros</li>
+                    <li>Três pontos para colocar água</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Com o tanque cheio, passa de 70 kg</li>
+                    <li>Tem 1 metro de altura</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para quem usa o climatizador por muitas horas seguidas e não quer parar para encher.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="cli09" class="text-xl font-bold text-slate-900 mb-3">Climatizador Ventisol 9 litros (CLI09): o menor e mais econômico</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          Ainda tem poucas avaliações, 80 por versão, mas cada voltagem passou de 200 compras no mês passado.
+        </p>
+
+        <div id="avaliacao-cli09" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-slate-800 px-6 py-4">
+            <span class="inline-block bg-white text-slate-800 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Menor consumo</span>
+            <p class="text-white font-black text-xl">Climatizador Ventisol CLI09, 9 litros</p>
+            <p class="text-slate-300 text-sm mt-1">Anúncio da Amazon Brasil</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-full md:w-60 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-1 h-80 md:h-72">
+              <img src="/images/climatizador-ventisol/ventisol-cli09-9-litros.webp" alt="Climatizador Ventisol CLI09 de 9 litros branco e preto, com botões no topo" width="727" height="1280" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                Com 58,5 cm de altura e 3,2 kg vazio, é o mais fácil de levar de um cômodo para outro. A ficha indica os mesmos 20 m² do modelo de 16 litros, com metade da potência. Tem dreno para esvaziar a água, o que ajuda na limpeza.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0GFPF5GKR?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-3 transition-colors">Ver preço na Amazon (127V)</a>
+              <a href="https://www.amazon.com.br/dp/B0GFPRTYHH?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon (220V)</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Reservatório:</strong> 9 litros</li>
+                <li><strong>Área indicada:</strong> 20 m²</li>
+                <li><strong>Potência:</strong> 65 W</li>
+                <li><strong>Medidas (P x L x A):</strong> 35 x 20 x 58,5 cm</li>
+                <li><strong>Peso vazio:</strong> 3,2 kg</li>
+                <li><strong>Garantia:</strong> 12 meses</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Menor potência da lista</li>
+                    <li>Leve para carregar</li>
+                    <li>Dreno para esvaziar o reservatório</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Só 80 avaliações por versão</li>
+                    <li>Reservatório pequeno para quem usa o dia inteiro</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para quarto pequeno ou escritório, quando espaço e conta de luz pesam mais.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="cli45pro" class="text-xl font-bold text-slate-900 mb-3">Climatizador Ventisol 45 litros (CLI45PRO): para comércio e área grande</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          A nota é 4,0, mas com só 19 avaliações. Teve mais de 100 compras no mês passado.
+        </p>
+
+        <div id="avaliacao-cli45pro" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-orange-500 px-6 py-4">
+            <span class="inline-block bg-white text-orange-600 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Para espaço grande</span>
+            <p class="text-white font-black text-xl">Climatizador Ventisol CLI45PRO, 45 litros</p>
+            <p class="text-orange-100 text-sm mt-1">Anúncio da Amazon Brasil</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-full md:w-60 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-1 h-80 md:h-72">
+              <img src="/images/climatizador-ventisol/ventisol-cli45pro-45-litros.webp" alt="Climatizador Ventisol CLI45PRO de 45 litros com a tampa superior aberta" width="525" height="971" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                Apesar de ter menos água que o de 60 litros, é um aparelho mais forte, de 210 W. O próprio anúncio o indica para comércios, indústrias e eventos. Pode ser ligado direto na rede de água, e aí o reservatório se enche sozinho.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0DY9XF7SJ?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon (127V)</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Reservatório:</strong> 45 litros</li>
+                <li><strong>Potência:</strong> 210 W</li>
+                <li><strong>Medidas (P x L x A):</strong> 68 x 42 x 100 cm</li>
+                <li><strong>Peso vazio:</strong> 14,5 kg</li>
+                <li><strong>Ligação na rede de água:</strong> sim</li>
+                <li><strong>Garantia:</strong> 360 dias</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Abastecimento automático, se ligado na rede de água</li>
+                    <li>Quatro rodas</li>
+                    <li>Bomba desliga na falta de água</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Só 19 avaliações</li>
+                    <li>Grande demais para a maioria dos apartamentos</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para loja, salão ou varanda grande, aceitando comprar um modelo ainda pouco avaliado.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="cli70pro" class="text-xl font-bold text-slate-900 mb-3">Climatizador Ventisol 70 litros (CLI70PRO): o maior da lista</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          Cada voltagem passou de 100 compras no mês passado. A versão 220V tem nota 4,4, em 32 avaliações, e a 110V tem 3,7, em apenas 12.
+        </p>
+
+        <div id="avaliacao-cli70pro" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-slate-800 px-6 py-4">
+            <span class="inline-block bg-white text-slate-800 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Maior reservatório</span>
+            <p class="text-white font-black text-xl">Climatizador Ventisol CLI70PRO, 70 litros</p>
+            <p class="text-slate-300 text-sm mt-1">Anúncio da Amazon Brasil</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-full md:w-60 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-1 h-80 md:h-72">
+              <img src="/images/climatizador-ventisol/ventisol-cli70pro-70-litros.webp" alt="Climatizador Ventisol CLI70PRO de 70 litros com quatro rodas, visto de lado" width="403" height="749" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                É uma versão maior do modelo de 45 litros, também com quatro rodas, três velocidades e ligação na rede de água. Pesa 18 kg vazio e tem quase 1,20 m de altura, então pede um lugar fixo.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0DZFHTWW2?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-3 transition-colors">Ver preço na Amazon (110V)</a>
+              <a href="https://www.amazon.com.br/dp/B0DW4JQWMC?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon (220V)</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Reservatório:</strong> 70 litros</li>
+                <li><strong>Medidas (P x L x A):</strong> 68 x 42 x 116 cm</li>
+                <li><strong>Peso vazio:</strong> 18 kg</li>
+                <li><strong>Ligação na rede de água:</strong> sim</li>
+                <li><strong>Rodas:</strong> 4</li>
+                <li><strong>Garantia:</strong> 12 meses</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Maior reservatório da lista</li>
+                    <li>Abastecimento automático, se ligado na rede de água</li>
+                    <li>Compartimento para gelo</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Poucas avaliações, e nota 3,7 na versão 110V</li>
+                    <li>Com o tanque cheio, passa de 85 kg</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para quem tem espaço de sobra e quer ligar o aparelho na rede de água. Na maioria das casas, o de 60 litros resolve ocupando menos chão.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin:32px 0;font-family:sans-serif;">
+          <p style="font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#c2410c;margin:0 0 12px;">Leia também:</p>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <a href="/climatizador-ou-ventilador" rel="noopener" style="text-decoration:none;background:#ffffff;border:1px solid #e8e8e8;border-radius:14px;overflow:hidden;display:flex;align-items:stretch;">
+            <div style="width:clamp(90px,28vw,200px);flex-shrink:0;">
+              <img src="/images/climatizador-ou-ventilador/capa-climatizador-ou-ventilador.webp" alt="Climatizador ou ventilador para apartamento" style="width:100%;height:100%;min-height:72px;object-fit:cover;display:block;" loading="lazy" width="200" height="133" />
+            </div>
+            <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+              <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
+              <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Climatizador ou Ventilador: Qual é Melhor para Apartamento?</span>
+            </div>
+          </a>
+        </div>
+        </div>
+
+        <h2 id="como-usar" class="text-2xl font-bold text-slate-900 mb-4">Como usar para refrescar de verdade</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-4">
+          O aparelho puxa o ar e o faz passar por um filtro molhado, em formato de colmeia. A água evapora e o ar sai mais fresco. Quanto mais seco o dia, melhor funciona. Em cidade litorânea ou em dia de chuva, o efeito diminui bastante.
+        </p>
+        <ul class="list-disc list-inside space-y-2 text-slate-700 mb-10 ml-2">
+          <li><strong>Deixe uma janela aberta.</strong> Com tudo fechado, a umidade se acumula e o cômodo fica abafado.</li>
+          <li><strong>Coloque o aparelho perto da entrada de ar,</strong> com o vento virado para onde você está.</li>
+          <li><strong>Use gelo como reforço.</strong> Ele deixa a água mais fria por um tempo, até derreter.</li>
+          <li><strong>Não deixe água parada.</strong> Se for ficar dias sem usar, esvazie o reservatório e seque. Água parada cria cheiro, mofo e mosquito.</li>
+          <li><strong>Lave o filtro</strong> na frequência que o manual do seu modelo indica.</li>
+        </ul>
+
+        <h2 id="consumo" class="text-2xl font-bold text-slate-900 mb-4">Quanto gasta de energia um climatizador Ventisol</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-4">
+          Nos modelos de 9 a 60 litros para casa, a conta vai de R$ 15 a R$ 35 por mês, com 8 horas de uso por dia:
+        </p>
+        <ul class="list-disc list-inside space-y-2 text-slate-700 mb-4 ml-2">
+          <li><strong>9 litros (65 W):</strong> 15,6 kWh, cerca de R$ 15</li>
+          <li><strong>16 litros (130 W):</strong> 31,2 kWh, cerca de R$ 31</li>
+          <li><strong>35 e 60 litros (150 W):</strong> 36 kWh, cerca de R$ 35</li>
+          <li><strong>45 litros (210 W):</strong> 50,4 kWh, cerca de R$ 49</li>
+          <li><strong>70 litros:</strong> o anúncio não informa a potência, então ficou fora da conta</li>
+        </ul>
+        <p class="text-slate-700 text-base leading-relaxed mb-10">
+          Usei a potência da ficha, 30 dias de uso e a tarifa média de R$ 0,98 por kWh (a medida de consumo que vem na conta de luz), de julho de 2026. Para fazer a conta com a tarifa da sua cidade, use a <a href="/quanto-gasta-de-energia-eletrodomesticos" class="text-orange-500 font-semibold hover:underline">calculadora de energia dos eletrodomésticos</a>.
+        </p>
+
+        <h2 id="faq" class="text-2xl font-bold text-slate-900 mb-6">Perguntas frequentes</h2>
+        <div class="space-y-3 mb-6">
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Climatizador Ventisol é bom?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              Os dois tamanhos mais vendidos da marca, 16 e 35 litros, têm notas entre 4,2 e 4,4 na Amazon. O de 16 litros soma quase 2.900 avaliações nas duas voltagens. Como todo climatizador, funciona melhor em dia quente e seco, com janela aberta. Em lugar úmido o alívio é menor, e nenhum climatizador gela o ambiente como um ar-condicionado.
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">O climatizador Ventisol de 16 litros serve para qual tamanho de ambiente?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              A ficha indica até 20 m², o que atende um quarto ou uma sala pequena. Para sala integrada com cozinha, o de 35 litros tem indicação de até 40 m².
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Qual a diferença entre o climatizador Ventisol de 35 e o de 60 litros?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              A potência é a mesma, 150 W, e os dois ocupam 50 x 35,5 cm de chão. O de 60 litros é 16 cm mais alto, guarda 25 litros a mais de água e tem área indicada de 50 m², contra 40 m² do de 35 litros.
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Climatizador Ventisol gasta muita energia?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              Não. Ligado 8 horas por dia durante 30 dias, o de 9 litros gasta cerca de R$ 15 por mês, o de 16 litros cerca de R$ 31 e os de 35 e 60 litros cerca de R$ 35. A conta usa a tarifa média de R$ 0,98 por kWh, de julho de 2026.
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Precisa deixar a janela aberta com o climatizador ligado?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              Sim, deixe uma janela ou porta aberta. O aparelho solta umidade no ar, e em cômodo fechado essa umidade se acumula e o ambiente fica abafado.
+            </div>
+          </details>
+        </div>
+        <!-- Schema FAQ -->
+        <script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Climatizador Ventisol é bom?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os dois tamanhos mais vendidos da marca, 16 e 35 litros, têm notas entre 4,2 e 4,4 na Amazon. O de 16 litros soma quase 2.900 avaliações nas duas voltagens. Como todo climatizador, funciona melhor em dia quente e seco, com janela aberta. Em lugar úmido o alívio é menor, e nenhum climatizador gela o ambiente como um ar-condicionado."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O climatizador Ventisol de 16 litros serve para qual tamanho de ambiente?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A ficha indica até 20 m², o que atende um quarto ou uma sala pequena. Para sala integrada com cozinha, o de 35 litros tem indicação de até 40 m²."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual a diferença entre o climatizador Ventisol de 35 e o de 60 litros?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A potência é a mesma, 150 W, e os dois ocupam 50 x 35,5 cm de chão. O de 60 litros é 16 cm mais alto, guarda 25 litros a mais de água e tem área indicada de 50 m², contra 40 m² do de 35 litros."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Climatizador Ventisol gasta muita energia?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Ligado 8 horas por dia durante 30 dias, o de 9 litros gasta cerca de R$ 15 por mês, o de 16 litros cerca de R$ 31 e os de 35 e 60 litros cerca de R$ 35. A conta usa a tarifa média de R$ 0,98 por kWh, de julho de 2026."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Precisa deixar a janela aberta com o climatizador ligado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim, deixe uma janela ou porta aberta. O aparelho solta umidade no ar, e em cômodo fechado essa umidade se acumula e o ambiente fica abafado."
+      }
+    }
+  ]
+})} />
+
+        <!-- Schema ItemList (Product de afiliado, sem offers) -->
+        <script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "6 modelos de climatizador Ventisol",
+  "numberOfItems": 6,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Product",
+        "name": "Climatizador Ventisol CLIN16, 16 litros",
+        "image": "https://www.casaemalta.com.br/images/climatizador-ventisol/ventisol-clin16-16-litros.webp",
+        "description": "É um tamanho fácil de acomodar em apartamento: pesa 5,3 kg vazio e ocupa 39 x 30 cm de chão. A ficha indica ambientes de até 20 m². Tem três velocidades, rodinhas e um compartimento para gelo na tampa de cima.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Ventisol"
+        },
+        "url": "https://www.amazon.com.br/dp/B0CCBGXKLP?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Product",
+        "name": "Climatizador Ventisol CLIN35PRO, 35 litros",
+        "image": "https://www.casaemalta.com.br/images/climatizador-ventisol/ventisol-clin35pro-35-litros.webp",
+        "description": "A ficha dobra a área indicada em relação ao de 16 litros, para 40 m², com só 20 W a mais de potência. A água entra pelas laterais ou pela tampa de cima, e a bomba desliga sozinha quando o reservatório seca.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Ventisol"
+        },
+        "url": "https://www.amazon.com.br/dp/B0B7XXC643?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Product",
+        "name": "Climatizador Ventisol CLIN60PRO, 60 litros",
+        "image": "https://www.casaemalta.com.br/images/climatizador-ventisol/ventisol-clin60pro-60-litros.webp",
+        "description": "Ele tem os mesmos 150 W e ocupa o mesmo espaço no chão que o de 35 litros. A diferença está na altura, 16 cm maior, e nos 25 litros a mais de água. A área indicada sobe de 40 para 50 m².",
+        "brand": {
+          "@type": "Brand",
+          "name": "Ventisol"
+        },
+        "url": "https://www.amazon.com.br/dp/B0B7Y363KH?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "Product",
+        "name": "Climatizador Ventisol CLI09, 9 litros",
+        "image": "https://www.casaemalta.com.br/images/climatizador-ventisol/ventisol-cli09-9-litros.webp",
+        "description": "Com 58,5 cm de altura e 3,2 kg vazio, é o mais fácil de levar de um cômodo para outro. A ficha indica os mesmos 20 m² do modelo de 16 litros, com metade da potência. Tem dreno para esvaziar a água, o que ajuda na limpeza.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Ventisol"
+        },
+        "url": "https://www.amazon.com.br/dp/B0GFPF5GKR?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "Product",
+        "name": "Climatizador Ventisol CLI45PRO, 45 litros",
+        "image": "https://www.casaemalta.com.br/images/climatizador-ventisol/ventisol-cli45pro-45-litros.webp",
+        "description": "Apesar de ter menos água que o de 60 litros, é um aparelho mais forte, de 210 W. O próprio anúncio o indica para comércios, indústrias e eventos. Pode ser ligado direto na rede de água, e aí o reservatório se enche sozinho.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Ventisol"
+        },
+        "url": "https://www.amazon.com.br/dp/B0DY9XF7SJ?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "Product",
+        "name": "Climatizador Ventisol CLI70PRO, 70 litros",
+        "image": "https://www.casaemalta.com.br/images/climatizador-ventisol/ventisol-cli70pro-70-litros.webp",
+        "description": "É uma versão maior do modelo de 45 litros, também com quatro rodas, três velocidades e ligação na rede de água. Pesa 18 kg vazio e tem quase 1,20 m de altura, então pede um lugar fixo.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Ventisol"
+        },
+        "url": "https://www.amazon.com.br/dp/B0DZFHTWW2?tag=casaemalta03-20"
+      }
+    }
+  ]
+})} />
+
+        <div style="margin:24px 0 0;font-family:sans-serif;">
+          <p style="font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#c2410c;margin:0 0 12px;">Leia também:</p>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <a href="/melhor-climatizador-de-ar" rel="noopener" style="text-decoration:none;background:#ffffff;border:1px solid #e8e8e8;border-radius:14px;overflow:hidden;display:flex;align-items:stretch;">
+            <div style="width:clamp(90px,28vw,200px);flex-shrink:0;">
+              <img src="/images/melhor-climatizador-de-ar/capa-melhor-climatizador-de-ar.webp" alt="Melhor climatizador de ar" style="width:100%;height:100%;min-height:72px;object-fit:cover;display:block;" loading="lazy" width="200" height="133" />
+            </div>
+            <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+              <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
+              <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Melhor Climatizador de Ar: os 5 Mais Vendidos de 2026</span>
+            </div>
+          </a>
+          <a href="/climatizador-midea" rel="noopener" style="text-decoration:none;background:#ffffff;border:1px solid #e8e8e8;border-radius:14px;overflow:hidden;display:flex;align-items:stretch;">
+            <div style="width:clamp(90px,28vw,200px);flex-shrink:0;">
+              <img src="/images/climatizador-midea/capa-climatizador-midea.webp" alt="Climatizador Midea" style="width:100%;height:100%;min-height:72px;object-fit:cover;display:block;" loading="lazy" width="200" height="133" />
+            </div>
+            <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+              <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
+              <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Climatizador Midea: Qual Modelo Escolher</span>
+            </div>
+          </a>
+          <a href="/climatizador-wap" rel="noopener" style="text-decoration:none;background:#ffffff;border:1px solid #e8e8e8;border-radius:14px;overflow:hidden;display:flex;align-items:stretch;">
+            <div style="width:clamp(90px,28vw,200px);flex-shrink:0;">
+              <img src="/images/climatizador-wap/capa-climatizador-wap.webp" alt="Climatizador WAP" style="width:100%;height:100%;min-height:72px;object-fit:cover;display:block;" loading="lazy" width="200" height="133" />
+            </div>
+            <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+              <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
+              <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Climatizador WAP: Qual Modelo Escolher</span>
             </div>
           </a>
         </div>
