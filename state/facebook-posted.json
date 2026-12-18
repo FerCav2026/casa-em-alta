@@ -70,7 +70,8 @@
     "ventilador-de-teto-com-controle-remoto",
     "potes-hermeticos",
     "freezer-horizontal-pequeno",
-    "varal-de-chao"
+    "varal-de-chao",
+    "climatizador-ventisol"
   ],
   "indicacasa": [
     "11921",
@@ -183,6 +184,7 @@
     "14997",
     "15005",
     "15034",
-    "15055"
+    "15055",
+    "15064"
   ]
 }
