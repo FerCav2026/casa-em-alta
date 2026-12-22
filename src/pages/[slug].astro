@@ -524,6 +524,13 @@ const posts: Record<string, { titulo: string; descricao: string; categoria: stri
     dataCriacao: '2026-12-17',
     dataModificacao: '2026-12-17',
   },
+  'climatizador-philco': {
+    titulo: 'Climatizador Philco: 5 Modelos, Incluindo o Quente e Frio',
+    descricao: 'Climatizador Philco: compare PCL10QF quente e frio, PCL14F, PCL05A, PCL08A e PCL1F por reservatório, potência, consumo e notas antes de escolher.',
+    categoria: 'Rankings e Listas',
+    dataCriacao: '2026-12-22',
+    dataModificacao: '2026-12-22',
+  },
 };
 
 export function getStaticPaths() {
@@ -593,6 +600,7 @@ export function getStaticPaths() {
     'climatizador-wap': {},
     'mixer-3-em-1': {},
     'melhor-ferro-de-passar-roupa': {},
+    'climatizador-philco': {},
     'climatizador-ventisol': {},
     'varal-de-chao': {},
     'freezer-horizontal-pequeno': {},
@@ -707,6 +715,7 @@ const isClimatizadorMidea = slug === 'climatizador-midea';
 const isClimatizadorWap = slug === 'climatizador-wap';
 const isMixer3em1 = slug === 'mixer-3-em-1';
 const isMelhorFerroPassarRoupa = slug === 'melhor-ferro-de-passar-roupa';
+const isClimatizadorPhilco = slug === 'climatizador-philco';
 const isClimatizadorVentisol = slug === 'climatizador-ventisol';
 const isVaralDeChao = slug === 'varal-de-chao';
 const isFreezerHorizontalPequeno = slug === 'freezer-horizontal-pequeno';
@@ -780,6 +789,7 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
   : isClimatizadorWap ? '/images/climatizador-wap/capa-climatizador-wap.webp'
   : isMixer3em1 ? '/images/mixer-3-em-1/capa-mixer-3-em-1.webp'
   : isMelhorFerroPassarRoupa ? '/images/melhor-ferro-de-passar-roupa/capa-melhor-ferro-de-passar-roupa.webp'
+  : isClimatizadorPhilco ? '/images/climatizador-philco/capa-climatizador-philco.webp'
   : isClimatizadorVentisol ? '/images/climatizador-ventisol/capa-climatizador-ventisol.webp'
   : isVaralDeChao ? '/images/varal-de-chao/capa-varal-de-chao.webp'
   : isFreezerHorizontalPequeno ? '/images/freezer-horizontal-pequeno/capa-freezer-horizontal-pequeno.webp'
@@ -791,7 +801,7 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
 ---
 
 <BaseLayout
-  title={isPanelaEletricaOuConvencional || isMelhoresCafeteiras || isProjetorShopee || isComoArrumarArmarios || isLavaSeca || isFrigideiraAntiaderenteFerro || isFrigideira || isMelhorFrigideiraAntiaderente || isMelhorClimatizador || isArCondicionadoPortatil || isMelhorVentiladorColuna || isMelhorUmidificadorQuarto || isClimatizadorOuVentilador || isMelhorFrigobar || isMelhorSanduicheira || isMelhorCooktop || isMelhorMopGiratorio || isClimatizadorQuenteFrio || isClimatizadorMidea || isClimatizadorWap || isMixer3em1 || isMelhorFerroPassarRoupa || isClimatizadorVentisol || isVaralDeChao || isFreezerHorizontalPequeno || isPotesHermeticos || isVentiladorTetoControleRemoto || isExtratoraWap || isMelhorBatedeiraPlanetaria ? post.titulo : `${post.titulo} - Casa em Alta`}
+  title={isPanelaEletricaOuConvencional || isMelhoresCafeteiras || isProjetorShopee || isComoArrumarArmarios || isLavaSeca || isFrigideiraAntiaderenteFerro || isFrigideira || isMelhorFrigideiraAntiaderente || isMelhorClimatizador || isArCondicionadoPortatil || isMelhorVentiladorColuna || isMelhorUmidificadorQuarto || isClimatizadorOuVentilador || isMelhorFrigobar || isMelhorSanduicheira || isMelhorCooktop || isMelhorMopGiratorio || isClimatizadorQuenteFrio || isClimatizadorMidea || isClimatizadorWap || isMixer3em1 || isMelhorFerroPassarRoupa || isClimatizadorPhilco || isClimatizadorVentisol || isVaralDeChao || isFreezerHorizontalPequeno || isPotesHermeticos || isVentiladorTetoControleRemoto || isExtratoraWap || isMelhorBatedeiraPlanetaria ? post.titulo : `${post.titulo} - Casa em Alta`}
   description={post.descricao}
   image={coverImage}
   type="article"
@@ -36786,6 +36796,667 @@ const coverImage = isAspiradores ? '/images/aspiradores/capa-aspiradores.webp'
             <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
               <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
               <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Melhor Climatizador de Ar: os 5 Mais Vendidos de 2026</span>
+            </div>
+          </a>
+          <a href="/climatizador-midea" rel="noopener" style="text-decoration:none;background:#ffffff;border:1px solid #e8e8e8;border-radius:14px;overflow:hidden;display:flex;align-items:stretch;">
+            <div style="width:clamp(90px,28vw,200px);flex-shrink:0;">
+              <img src="/images/climatizador-midea/capa-climatizador-midea.webp" alt="Climatizador Midea" style="width:100%;height:100%;min-height:72px;object-fit:cover;display:block;" loading="lazy" width="200" height="133" />
+            </div>
+            <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+              <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
+              <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Climatizador Midea: Qual Modelo Escolher</span>
+            </div>
+          </a>
+          <a href="/climatizador-wap" rel="noopener" style="text-decoration:none;background:#ffffff;border:1px solid #e8e8e8;border-radius:14px;overflow:hidden;display:flex;align-items:stretch;">
+            <div style="width:clamp(90px,28vw,200px);flex-shrink:0;">
+              <img src="/images/climatizador-wap/capa-climatizador-wap.webp" alt="Climatizador WAP" style="width:100%;height:100%;min-height:72px;object-fit:cover;display:block;" loading="lazy" width="200" height="133" />
+            </div>
+            <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+              <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
+              <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Climatizador WAP: Qual Modelo Escolher</span>
+            </div>
+          </a>
+        </div>
+        </div>
+
+      </div>
+    )}
+
+    {isClimatizadorPhilco && (
+      <div>
+
+        <!-- Capa -->
+        <div class="rounded-2xl overflow-hidden mb-8 shadow-md">
+          <img src="/images/climatizador-philco/capa-climatizador-philco.webp" alt="Climatizador portátil branco ligado na sala de uma casa" width="1280" height="720" class="w-full h-auto object-cover" loading="eager" />
+        </div>
+
+        <!-- Introdução -->
+        <div class="bg-orange-50 border border-orange-100 rounded-2xl p-6 mb-8">
+          <p class="text-slate-800 text-base leading-relaxed mb-3">
+            O climatizador Philco mais vendido é o PCL10QF, e ele é o único da marca nesta lista que também esquenta. Se você só quer refrescar o quarto ou a sala, os modelos de 5 e 8 litros gastam 80 W e resolvem. O PCL14F, de 14 litros, é para quem deixa o aparelho ligado o dia inteiro.
+          </p>
+          <p class="text-slate-800 text-base leading-relaxed mb-3">
+            Nunca tive um climatizador, então este artigo não é um teste. Comparei cinco modelos da Philco que apareciam entre os mais vendidos da Amazon Brasil em 22/12/2026, usando as fichas técnicas da fabricante e os dados dos anúncios.
+          </p>
+          <p class="text-slate-800 text-base leading-relaxed">
+            Todos refrescam com água, sem gás. Eles aliviam o calor, mas não esfriam o cômodo como um ar-condicionado.
+          </p>
+        </div>
+
+        <!-- Em resumo -->
+        <div class="bg-purple-50 border border-purple-100 rounded-2xl p-6 mb-10">
+          <p class="text-slate-800 font-bold text-base mb-3">Em resumo</p>
+          <p class="text-sm text-slate-700 leading-relaxed">
+            Quente e frio: <a href="#avaliacao-pcl10qf" class="text-orange-500 font-semibold hover:underline"><strong>PCL10QF</strong></a>. Muitas horas ligado: <a href="#avaliacao-pcl14f" class="text-orange-500 font-semibold hover:underline"><strong>PCL14F</strong></a>. Quarto com tomada 220V: <a href="#avaliacao-pcl05a" class="text-orange-500 font-semibold hover:underline"><strong>PCL05A</strong></a>. Mesmo formato com mais água, também em 127V: <a href="#avaliacao-pcl08a" class="text-orange-500 font-semibold hover:underline"><strong>PCL08A</strong></a>. Menor consumo: <a href="#avaliacao-pcl1f" class="text-orange-500 font-semibold hover:underline"><strong>PCL1F</strong></a>.
+          </p>
+        </div>
+
+        <!-- Índice -->
+        <nav class="border border-slate-200 rounded-2xl p-6 mb-10 bg-white">
+          <p class="font-bold text-slate-800 mb-3">Índice</p>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#tabela-comparativa" class="text-orange-500 hover:text-orange-600 font-medium">Comparação dos climatizadores Philco</a></li>
+            <li><a href="#qual-escolher" class="text-orange-500 hover:text-orange-600 font-medium">Qual climatizador Philco escolher</a></li>
+            <li><a href="#modelos" class="text-orange-500 hover:text-orange-600 font-medium">Os 5 modelos analisados</a></li>
+            <li><a href="#como-usar" class="text-orange-500 hover:text-orange-600 font-medium">Como usar para refrescar de verdade</a></li>
+            <li><a href="#consumo" class="text-orange-500 hover:text-orange-600 font-medium">Quanto gasta de energia</a></li>
+            <li><a href="#faq" class="text-orange-500 hover:text-orange-600 font-medium">Perguntas frequentes</a></li>
+          </ul>
+        </nav>
+
+        <h2 id="tabela-comparativa" class="text-2xl font-bold text-slate-900 mb-4">Comparação dos climatizadores Philco</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-4">
+          Clique no nome do modelo para ir direto à avaliação.
+        </p>
+        <div class="overflow-x-auto mb-3">
+          <table class="w-full text-sm border-collapse"><caption class="sr-only">Comparação de 5 climatizadores Philco: reservatório, se aquece, potência, medidas e nota (fontes: anúncios da Amazon Brasil e fichas da fabricante, 22/12/2026)</caption>
+            <thead>
+              <tr class="bg-slate-100">
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Modelo</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Reservatório</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Esquenta</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Potência</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Medidas P x L x A (cm)</th>
+                <th class="text-left px-4 py-3 font-bold text-slate-800 border border-slate-200">Nota (avaliações)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-pcl10qf" class="text-orange-600 hover:text-orange-700 underline font-semibold">PCL10QF</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">5 L</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Sim</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">1.500 ou 2.000 W aquecendo</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">25,4 x 28,5 x 66,5</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,3 (739) e 4,3 (634)</td>
+              </tr>
+              <tr class="bg-slate-50">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-pcl14f" class="text-orange-600 hover:text-orange-700 underline font-semibold">PCL14F</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">14 L</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Não</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">150 W</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">33 x 31,2 x 79</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,0 (466)</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-pcl05a" class="text-orange-600 hover:text-orange-700 underline font-semibold">PCL05A</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">5 L</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Não</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">80 W</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">29 x 31 x 67</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,0 (134)</td>
+              </tr>
+              <tr class="bg-slate-50">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-pcl08a" class="text-orange-600 hover:text-orange-700 underline font-semibold">PCL08A</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">8 L</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Não</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">80 W</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">29 x 29 x 65</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,3 (25) e 3,7 (21)</td>
+              </tr>
+              <tr class="bg-white">
+                <td class="px-4 py-3 font-medium text-slate-700 border border-slate-200"><a href="#avaliacao-pcl1f" class="text-orange-600 hover:text-orange-700 underline font-semibold">PCL1F</a></td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,5 L</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">Não</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">70 W</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">não informada</td>
+                <td class="px-4 py-3 text-slate-600 border border-slate-200">4,3 (966)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-slate-500 text-xs mb-1">Notas na ordem 127V e 220V. PCL14F, PCL05A e PCL1F aparecem só na versão 220V, a única disponível no dia. Medidas: profundidade x largura x altura.</p>
+        <p class="text-slate-500 text-xs mb-10">Notas da Amazon Brasil e fichas técnicas da Philco em 22/12/2026. Notas, compras do mês e estoque podem mudar.</p>
+
+        <h2 id="qual-escolher" class="text-2xl font-bold text-slate-900 mb-4">Qual climatizador Philco escolher</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-4">
+          A primeira pergunta é se você quer usar o aparelho também no frio. Se sim, a escolha é o PCL10QF, o único que aquece. Antes de comprar, veja no <a href="/climatizador-quente-e-frio" class="text-orange-500 font-semibold hover:underline">guia do climatizador quente e frio</a> o que esperar da função de aquecer.
+        </p>
+        <p class="text-slate-700 text-base leading-relaxed mb-4">
+          Se for só para o calor, olhe nesta ordem:
+        </p>
+        <ul class="list-disc list-inside space-y-2 text-slate-700 mb-10 ml-2">
+          <li><strong>Quanto tempo fica ligado:</strong> o tanque define quantas horas o aparelho funciona sem você encher de novo. São até 26 horas no de 5 litros, 42 no de 8 e 60 no de 14, segundo as fichas.</li>
+          <li><strong>Tamanho do cômodo:</strong> só o anúncio do PCL08A informa área, de até 20 m². Para sala grande, compare com marcas que informam área maior, como no <a href="/melhor-climatizador-de-ar" class="text-orange-500 font-semibold hover:underline">ranking dos melhores climatizadores de ar</a>.</li>
+          <li><strong>Espaço no chão:</strong> todos ocupam cerca de 30 x 30 cm. O PCL14F é o mais alto, com 79 cm.</li>
+        </ul>
+
+        <h2 id="modelos" class="text-2xl font-bold text-slate-900 mb-4">Os 5 modelos analisados</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-8">
+          As torres PCL22A e PCL14A ficaram de fora: são lançamentos e tinham 20 e 12 avaliações no dia da pesquisa.
+        </p>
+
+        <h3 id="pcl10qf" class="text-xl font-bold text-slate-900 mb-3">Climatizador Philco PCL10QF: o quente e frio da marca</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          É o climatizador Philco mais vendido da busca, com mais de 400 compras no mês passado na versão 127V e mais de 300 na 220V. A nota é 4,3 nas duas, com 739 e 634 avaliações.
+        </p>
+
+        <div id="avaliacao-pcl10qf" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-orange-500 px-6 py-4">
+            <span class="inline-block bg-white text-orange-600 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">O único que esquenta</span>
+            <p class="text-white font-black text-xl">Climatizador Philco PCL10QF 5 em 1, 5 litros</p>
+            <p class="text-orange-100 text-sm mt-1">Anúncio da Amazon Brasil</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-full md:w-60 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-1 h-80 md:h-72">
+              <img src="/images/climatizador-philco/philco-pcl10qf-5-em-1-quente-e-frio.webp" alt="Climatizador Philco PCL10QF branco e preto, com painel touch no alto e rodinhas" width="483" height="1280" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                Além de refrescar com água, ele tem uma resistência que aquece o ar, com dois níveis de calor. No modo aquecer, a ficha da fabricante indica 1.500 W na versão 127V e 2.000 W na 220V. Tem painel touch, controle remoto, timer de até 7 horas e duas caixas de gelo.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0BZWRMQWC?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-3 transition-colors">Ver preço na Amazon (127V)</a>
+              <a href="https://www.amazon.com.br/dp/B0BZWSVXKT?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon (220V)</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Reservatório:</strong> 5 litros</li>
+                <li><strong>Funções:</strong> refresca, aquece, umidifica, filtra e ventila</li>
+                <li><strong>Potência aquecendo:</strong> 1.500 W (127V) e 2.000 W (220V)</li>
+                <li><strong>Medidas (P x L x A):</strong> 25,4 x 28,5 x 66,5 cm</li>
+                <li><strong>Peso:</strong> 5,75 kg</li>
+                <li><strong>Garantia:</strong> 1 ano</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Serve no verão e no inverno</li>
+                    <li>Mais avaliado entre os Philco da lista</li>
+                    <li>Controle remoto e timer</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Aquecendo, gasta muito mais que no modo frio</li>
+                    <li>A ficha não informa a potência no modo frio</li>
+                    <li>Reservatório pequeno para o dia inteiro</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> é o modelo para quem quer um aparelho só para o ano todo. Se você só precisa de alívio no calor, os outros quatro gastam menos e custam menos para manter.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="pcl14f" class="text-xl font-bold text-slate-900 mb-3">Climatizador Philco PCL14F: 14 litros para ficar ligado o dia todo</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          Tem nota 4,0 em 466 avaliações na versão 220V. A versão 127V aparecia indisponível na Amazon em 22/12/2026.
+        </p>
+
+        <div id="avaliacao-pcl14f" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-slate-800 px-6 py-4">
+            <span class="inline-block bg-white text-slate-800 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Maior reservatório</span>
+            <p class="text-white font-black text-xl">Climatizador Philco PCL14F, 14 litros</p>
+            <p class="text-slate-300 text-sm mt-1">Anúncio da Amazon Brasil</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-full md:w-60 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-1 h-80 md:h-72">
+              <img src="/images/climatizador-philco/philco-pcl14f-14-litros-torre.webp" alt="Climatizador Philco PCL14F de 14 litros branco, em formato de torre, com rodinhas" width="375" height="870" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                É o maior tanque da marca nesta lista, com autonomia de até 60 horas segundo a ficha da fabricante. Vem com painel touch, controle remoto, timer de até 7 horas e duas caixas de gelo. A ficha avisa que a função umidificar não solta névoa.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0BBJWY9Y3?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon (220V)</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Reservatório:</strong> 14 litros</li>
+                <li><strong>Autonomia:</strong> até 60 horas</li>
+                <li><strong>Potência:</strong> 150 W</li>
+                <li><strong>Medidas (P x L x A):</strong> 33 x 31,2 x 79 cm</li>
+                <li><strong>Peso vazio:</strong> 6,9 kg</li>
+                <li><strong>Garantia:</strong> 1 ano</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Reabastece bem menos vezes</li>
+                    <li>Duas caixas de gelo</li>
+                    <li>Controle remoto</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Gasta quase o dobro dos modelos de 5 e 8 litros</li>
+                    <li>Só a versão 220V estava disponível</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para quem deixa o climatizador ligado muitas horas e não quer ficar enchendo o tanque.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="pcl05a" class="text-xl font-bold text-slate-900 mb-3">Climatizador Philco PCL05A: o 4 em 1 de 5 litros</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          A versão 220V tem nota 4,0 em 134 avaliações. A 127V, com 230 avaliações, estava indisponível na Amazon em 22/12/2026.
+        </p>
+
+        <div id="avaliacao-pcl05a" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-orange-500 px-6 py-4">
+            <span class="inline-block bg-white text-orange-600 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Mais simples</span>
+            <p class="text-white font-black text-xl">Climatizador Philco PCL05A 4 em 1, 5 litros</p>
+            <p class="text-orange-100 text-sm mt-1">Anúncio da Amazon Brasil</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-full md:w-60 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-1 h-80 md:h-72">
+              <img src="/images/climatizador-philco/philco-pcl05a-5-litros.webp" alt="Climatizador Philco PCL05A branco com aletas na frente e indicador de nível de água" width="542" height="1280" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                É um dos modelos da marca que já aparece no nosso ranking geral de climatizadores. Gasta só 80 W, tem três velocidades, modo dormir, controle remoto e timer de 1, 2, 4 ou 8 horas. A ficha indica autonomia de até 26 horas com o tanque cheio.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0DGGVPYP9?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon (220V)</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Reservatório:</strong> 5 litros</li>
+                <li><strong>Autonomia:</strong> até 26 horas</li>
+                <li><strong>Potência:</strong> 80 W</li>
+                <li><strong>Medidas (P x L x A):</strong> 29 x 31 x 67 cm</li>
+                <li><strong>Peso:</strong> 4,7 kg</li>
+                <li><strong>Garantia:</strong> 1 ano</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Baixo consumo</li>
+                    <li>Leve para levar de um cômodo para outro</li>
+                    <li>Modo dormir</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Só a versão 220V estava disponível</li>
+                    <li>Tanque menor que o do PCL08A, com o mesmo consumo</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para quarto ou escritório, se a sua tomada é 220V. Quem tem 127V encontra o mesmo corpo, com tanque maior, no PCL08A.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="pcl08a" class="text-xl font-bold text-slate-900 mb-3">Climatizador Philco PCL08A: o mesmo formato, com 8 litros</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          É o lançamento mais vendido da marca: a versão 127V passou de 200 compras no mês passado, com nota 4,3 em 25 avaliações. A 220V tem nota 3,7 em 21 avaliações.
+        </p>
+
+        <div id="avaliacao-pcl08a" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-slate-800 px-6 py-4">
+            <span class="inline-block bg-white text-slate-800 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Lançamento</span>
+            <p class="text-white font-black text-xl">Climatizador Philco PCL08A 4 em 1, 8 litros</p>
+            <p class="text-slate-300 text-sm mt-1">Anúncio da Amazon Brasil</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-full md:w-60 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-1 h-80 md:h-72">
+              <img src="/images/climatizador-philco/philco-pcl08a-8-litros.webp" alt="Climatizador Philco PCL08A de 8 litros branco, visto de frente" width="468" height="1106" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                Por fora, parece o PCL05A. A diferença está no tanque, de 8 litros, que segundo o anúncio dura até 42 horas. Também gasta 80 W e tem três velocidades, controle remoto, rodinhas e timer de 1, 2, 4 ou 8 horas. O anúncio indica ambientes de até 20 m². Na Amazon, quem vende é uma loja parceira, não a própria Amazon.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B0H3QS71R1?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-3 transition-colors">Ver preço na Amazon (127V)</a>
+              <a href="https://www.amazon.com.br/dp/B0H3QLK1NM?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon (220V)</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Reservatório:</strong> 8 litros</li>
+                <li><strong>Área indicada:</strong> 20 m²</li>
+                <li><strong>Autonomia:</strong> até 42 horas</li>
+                <li><strong>Potência:</strong> 80 W</li>
+                <li><strong>Medidas (P x L x A):</strong> 29 x 29 x 65 cm</li>
+                <li><strong>Peso:</strong> 5,2 kg</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Mais água com o mesmo consumo do PCL05A</li>
+                    <li>Tem nas duas voltagens</li>
+                    <li>Único da lista com área indicada no anúncio</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Poucas avaliações, por ser novo</li>
+                    <li>Vendido por loja parceira</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> é a melhor troca para quem queria o PCL05A em 127V, aceitando comprar um modelo ainda pouco avaliado.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="pcl1f" class="text-xl font-bold text-slate-900 mb-3">Climatizador Philco PCL1F: a torre mais avaliada</h3>
+        <p class="text-slate-700 text-base leading-relaxed mb-5">
+          É o Philco com mais avaliações entre os modelos só de frio: 966, com nota 4,3, na versão 220V.
+        </p>
+
+        <div id="avaliacao-pcl1f" class="scroll-mt-24 border border-slate-200 rounded-2xl overflow-hidden mb-10 shadow-sm">
+          <div class="bg-orange-500 px-6 py-4">
+            <span class="inline-block bg-white text-orange-600 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-2">Torre compacta</span>
+            <p class="text-white font-black text-xl">Climatizador Philco PCL1F, 4,5 litros</p>
+            <p class="text-orange-100 text-sm mt-1">Anúncio da Amazon Brasil</p>
+          </div>
+          <div class="p-6 flex flex-col md:flex-row gap-8">
+            <div class="w-full md:w-60 mx-auto md:mx-0 flex-shrink-0 flex items-center justify-center bg-white rounded-xl p-1 h-80 md:h-72">
+              <img src="/images/climatizador-philco/philco-pcl1f-torre-4-5-litros.webp" alt="Climatizador Philco PCL1F branco em formato de torre, com botões no topo" width="398" height="980" class="max-w-full max-h-full object-contain rounded-lg" loading="lazy" />
+            </div>
+            <div class="flex-1">
+              <p class="text-slate-700 text-sm leading-relaxed mb-4">
+                Tem formato de torre, 70 W de potência e quatro rodinhas. O filtro e o pré-filtro são antibacterianos e antimofo e podem ser removidos para lavar. O controle remoto alcança até 6 metros e o timer vai até 8 horas.
+              </p>
+              <a href="https://www.amazon.com.br/dp/B07SVFNSXQ?tag=casaemalta03-20" target="_blank" rel="nofollow sponsored noopener" class="block w-full bg-orange-500 hover:bg-orange-600 text-white text-center font-bold py-3 rounded-xl mb-6 transition-colors">Ver preço na Amazon (220V)</a>
+              <h4 class="font-bold text-slate-800 mb-3">Ficha Técnica</h4>
+              <ul class="text-sm text-slate-600 space-y-1 mb-6">
+                <li><strong>Reservatório:</strong> 4,5 litros</li>
+                <li><strong>Potência:</strong> 70 W</li>
+                <li><strong>Timer:</strong> até 8 horas</li>
+                <li><strong>Velocidades:</strong> 3</li>
+                <li><strong>Rodinhas:</strong> 4</li>
+                <li><strong>Garantia:</strong> 1 ano</li>
+              </ul>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <p class="text-green-600 font-bold text-sm mb-2">Vantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Menor consumo da lista</li>
+                    <li>Muitas avaliações</li>
+                    <li>Filtro antibacteriano e antimofo</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="text-red-500 font-bold text-sm mb-2">Desvantagens</p>
+                  <ul class="text-sm text-slate-600 space-y-1">
+                    <li>Menor reservatório da lista</li>
+                    <li>Só a versão 220V estava à venda, com pouco estoque</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="text-slate-700 text-sm leading-relaxed mt-4">
+                <strong>Veredito:</strong> para quarto pequeno, em casa com tomada 220V, quando gastar pouco de energia pesa mais que encher o tanque com frequência.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin:32px 0;font-family:sans-serif;">
+          <p style="font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#c2410c;margin:0 0 12px;">Leia também:</p>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <a href="/climatizador-quente-e-frio" rel="noopener" style="text-decoration:none;background:#ffffff;border:1px solid #e8e8e8;border-radius:14px;overflow:hidden;display:flex;align-items:stretch;">
+            <div style="width:clamp(90px,28vw,200px);flex-shrink:0;">
+              <img src="/images/climatizador-quente-e-frio/capa-climatizador-quente-e-frio.webp" alt="Climatizador quente e frio" style="width:100%;height:100%;min-height:72px;object-fit:cover;display:block;" loading="lazy" width="200" height="133" />
+            </div>
+            <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+              <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
+              <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Climatizador Quente e Frio Existe? Veja os que Aquecem</span>
+            </div>
+          </a>
+        </div>
+        </div>
+
+        <h2 id="como-usar" class="text-2xl font-bold text-slate-900 mb-4">Como usar para refrescar de verdade</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-4">
+          O aparelho puxa o ar e o faz passar por um filtro molhado, em formato de colmeia. A água evapora e o ar sai mais fresco. Quanto mais seco o dia, melhor funciona. Em cidade litorânea ou em dia de chuva, o efeito diminui bastante.
+        </p>
+        <ul class="list-disc list-inside space-y-2 text-slate-700 mb-10 ml-2">
+          <li><strong>Deixe uma janela aberta.</strong> Com tudo fechado, a umidade se acumula e o cômodo fica abafado.</li>
+          <li><strong>Use as caixas de gelo como reforço.</strong> PCL10QF e PCL14F vêm com duas. O gelo deixa a água mais fria por um tempo, até derreter.</li>
+          <li><strong>Ligue direto na tomada.</strong> As fichas da Philco pedem para não usar benjamim nem T, o que vale ainda mais para o PCL10QF no modo aquecer.</li>
+          <li><strong>Não deixe água parada.</strong> Se for ficar dias sem usar, esvazie o reservatório e seque. Água parada cria cheiro, mofo e mosquito.</li>
+          <li><strong>Lave o filtro</strong> na frequência que o manual do seu modelo indica.</li>
+        </ul>
+
+        <h2 id="consumo" class="text-2xl font-bold text-slate-900 mb-4">Quanto gasta de energia um climatizador Philco</h2>
+        <p class="text-slate-700 text-base leading-relaxed mb-4">
+          No modo frio, a conta fica entre R$ 16 e R$ 35 por mês, com 8 horas de uso por dia:
+        </p>
+        <ul class="list-disc list-inside space-y-2 text-slate-700 mb-4 ml-2">
+          <li><strong>PCL1F (70 W):</strong> 16,8 kWh, cerca de R$ 16</li>
+          <li><strong>PCL05A e PCL08A (80 W):</strong> 19,2 kWh, cerca de R$ 19</li>
+          <li><strong>PCL14F (150 W):</strong> 36 kWh, cerca de R$ 35</li>
+          <li><strong>PCL10QF no modo frio:</strong> a ficha não informa a potência, então ficou fora da conta</li>
+        </ul>
+        <p class="text-slate-700 text-base leading-relaxed mb-4">
+          Aquecendo, o PCL10QF gasta como um aquecedor elétrico. Na potência máxima, cada hora consome 1,5 kWh no 127V, cerca de R$ 1,47, e 2 kWh no 220V, cerca de R$ 1,96. Duas horas por noite durante um mês dão cerca de R$ 88 no 127V e R$ 118 no 220V.
+        </p>
+        <p class="text-slate-700 text-base leading-relaxed mb-10">
+          Usei a potência das fichas, 30 dias de uso e a tarifa média de R$ 0,98 por kWh (a medida de consumo que vem na conta de luz), de julho de 2026. Para fazer a conta com a tarifa da sua cidade, use a <a href="/quanto-gasta-de-energia-eletrodomesticos" class="text-orange-500 font-semibold hover:underline">calculadora de energia dos eletrodomésticos</a>.
+        </p>
+
+        <h2 id="faq" class="text-2xl font-bold text-slate-900 mb-6">Perguntas frequentes</h2>
+        <div class="space-y-3 mb-6">
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Climatizador Philco é bom?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              Os modelos com mais avaliações têm notas entre 4,0 e 4,3 na Amazon. O PCL10QF soma mais de 1.300 avaliações nas duas voltagens, e o PCL1F tem 966. Como todo climatizador, funciona melhor em dia quente e seco, com janela aberta. Nenhum deles gela o cômodo como um ar-condicionado.
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Qual climatizador Philco é quente e frio?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              Dos cinco modelos comparados, só o PCL10QF aquece. Ele tem uma resistência com dois níveis de calor, de 1.500 W na versão 127V e 2.000 W na 220V. PCL14F, PCL05A, PCL08A e PCL1F só refrescam.
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Qual a diferença entre o climatizador Philco PCL05A e o PCL08A?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              Os dois têm o mesmo formato, 80 W e três velocidades. O PCL08A leva 8 litros de água, contra 5 do PCL05A, e a autonomia sobe de 26 para 42 horas. Em 22/12/2026, o PCL05A só estava disponível em 220V, e o PCL08A tinha as duas voltagens.
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Climatizador Philco gasta muita energia?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              No modo frio, não. Ligado 8 horas por dia durante 30 dias, o PCL1F gasta cerca de R$ 16 por mês, o PCL05A e o PCL08A cerca de R$ 19 e o PCL14F cerca de R$ 35. Aquecendo, o PCL10QF muda de patamar: cada hora custa cerca de R$ 1,47 no 127V e R$ 1,96 no 220V. A conta usa a tarifa média de R$ 0,98 por kWh, de julho de 2026.
+            </div>
+          </details>
+          <details class="group border border-slate-200 rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between p-5 cursor-pointer bg-white hover:bg-slate-50 transition-colors">
+              <span class="font-semibold text-slate-800 text-sm pr-4">Precisa deixar a janela aberta com o climatizador ligado?</span>
+              <svg class="w-5 h-5 text-orange-500 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </summary>
+            <div class="px-5 pb-5 text-slate-700 text-sm leading-relaxed bg-white">
+              No modo frio, sim. O aparelho solta umidade no ar, e em cômodo fechado essa umidade se acumula e o ambiente fica abafado. No modo aquecer do PCL10QF, o manual também pede que o ambiente tenha ventilação.
+            </div>
+          </details>
+        </div>
+        <!-- Schema FAQ -->
+        <script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Climatizador Philco é bom?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os modelos com mais avaliações têm notas entre 4,0 e 4,3 na Amazon. O PCL10QF soma mais de 1.300 avaliações nas duas voltagens, e o PCL1F tem 966. Como todo climatizador, funciona melhor em dia quente e seco, com janela aberta. Nenhum deles gela o cômodo como um ar-condicionado."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual climatizador Philco é quente e frio?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dos cinco modelos comparados, só o PCL10QF aquece. Ele tem uma resistência com dois níveis de calor, de 1.500 W na versão 127V e 2.000 W na 220V. PCL14F, PCL05A, PCL08A e PCL1F só refrescam."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual a diferença entre o climatizador Philco PCL05A e o PCL08A?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os dois têm o mesmo formato, 80 W e três velocidades. O PCL08A leva 8 litros de água, contra 5 do PCL05A, e a autonomia sobe de 26 para 42 horas. Em 22/12/2026, o PCL05A só estava disponível em 220V, e o PCL08A tinha as duas voltagens."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Climatizador Philco gasta muita energia?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No modo frio, não. Ligado 8 horas por dia durante 30 dias, o PCL1F gasta cerca de R$ 16 por mês, o PCL05A e o PCL08A cerca de R$ 19 e o PCL14F cerca de R$ 35. Aquecendo, o PCL10QF muda de patamar: cada hora custa cerca de R$ 1,47 no 127V e R$ 1,96 no 220V. A conta usa a tarifa média de R$ 0,98 por kWh, de julho de 2026."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Precisa deixar a janela aberta com o climatizador ligado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No modo frio, sim. O aparelho solta umidade no ar, e em cômodo fechado essa umidade se acumula e o ambiente fica abafado. No modo aquecer do PCL10QF, o manual também pede que o ambiente tenha ventilação."
+      }
+    }
+  ]
+})} />
+
+        <!-- Schema ItemList (Product de afiliado, sem offers) -->
+        <script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "5 modelos de climatizador Philco",
+  "numberOfItems": 5,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Product",
+        "name": "Climatizador Philco PCL10QF 5 em 1, 5 litros",
+        "image": "https://www.casaemalta.com.br/images/climatizador-philco/philco-pcl10qf-5-em-1-quente-e-frio.webp",
+        "description": "Além de refrescar com água, ele tem uma resistência que aquece o ar, com dois níveis de calor. No modo aquecer, a ficha da fabricante indica 1.500 W na versão 127V e 2.000 W na 220V. Tem painel touch, controle remoto, timer de até 7 horas e duas caixas de gelo.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Philco"
+        },
+        "url": "https://www.amazon.com.br/dp/B0BZWRMQWC?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Product",
+        "name": "Climatizador Philco PCL14F, 14 litros",
+        "image": "https://www.casaemalta.com.br/images/climatizador-philco/philco-pcl14f-14-litros-torre.webp",
+        "description": "É o maior tanque da marca nesta lista, com autonomia de até 60 horas segundo a ficha da fabricante. Vem com painel touch, controle remoto, timer de até 7 horas e duas caixas de gelo. A ficha avisa que a função umidificar não solta névoa.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Philco"
+        },
+        "url": "https://www.amazon.com.br/dp/B0BBJWY9Y3?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Product",
+        "name": "Climatizador Philco PCL05A 4 em 1, 5 litros",
+        "image": "https://www.casaemalta.com.br/images/climatizador-philco/philco-pcl05a-5-litros.webp",
+        "description": "É um dos modelos da marca que já aparece no nosso ranking geral de climatizadores. Gasta só 80 W, tem três velocidades, modo dormir, controle remoto e timer de 1, 2, 4 ou 8 horas. A ficha indica autonomia de até 26 horas com o tanque cheio.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Philco"
+        },
+        "url": "https://www.amazon.com.br/dp/B0DGGVPYP9?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "Product",
+        "name": "Climatizador Philco PCL08A 4 em 1, 8 litros",
+        "image": "https://www.casaemalta.com.br/images/climatizador-philco/philco-pcl08a-8-litros.webp",
+        "description": "Por fora, parece o PCL05A. A diferença está no tanque, de 8 litros, que segundo o anúncio dura até 42 horas. Também gasta 80 W e tem três velocidades, controle remoto, rodinhas e timer de 1, 2, 4 ou 8 horas. O anúncio indica ambientes de até 20 m². Na Amazon, quem vende é uma loja parceira, não a própria Amazon.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Philco"
+        },
+        "url": "https://www.amazon.com.br/dp/B0H3QS71R1?tag=casaemalta03-20"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "Product",
+        "name": "Climatizador Philco PCL1F, 4,5 litros",
+        "image": "https://www.casaemalta.com.br/images/climatizador-philco/philco-pcl1f-torre-4-5-litros.webp",
+        "description": "Tem formato de torre, 70 W de potência e quatro rodinhas. O filtro e o pré-filtro são antibacterianos e antimofo e podem ser removidos para lavar. O controle remoto alcança até 6 metros e o timer vai até 8 horas.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Philco"
+        },
+        "url": "https://www.amazon.com.br/dp/B07SVFNSXQ?tag=casaemalta03-20"
+      }
+    }
+  ]
+})} />
+
+        <div style="margin:24px 0 0;font-family:sans-serif;">
+          <p style="font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#c2410c;margin:0 0 12px;">Leia também:</p>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <a href="/melhor-climatizador-de-ar" rel="noopener" style="text-decoration:none;background:#ffffff;border:1px solid #e8e8e8;border-radius:14px;overflow:hidden;display:flex;align-items:stretch;">
+            <div style="width:clamp(90px,28vw,200px);flex-shrink:0;">
+              <img src="/images/melhor-climatizador-de-ar/capa-melhor-climatizador-de-ar.webp" alt="Melhor climatizador de ar" style="width:100%;height:100%;min-height:72px;object-fit:cover;display:block;" loading="lazy" width="200" height="133" />
+            </div>
+            <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+              <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
+              <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Melhor Climatizador de Ar: os 5 Mais Vendidos de 2026</span>
+            </div>
+          </a>
+          <a href="/climatizador-ventisol" rel="noopener" style="text-decoration:none;background:#ffffff;border:1px solid #e8e8e8;border-radius:14px;overflow:hidden;display:flex;align-items:stretch;">
+            <div style="width:clamp(90px,28vw,200px);flex-shrink:0;">
+              <img src="/images/climatizador-ventisol/capa-climatizador-ventisol.webp" alt="Climatizador Ventisol" style="width:100%;height:100%;min-height:72px;object-fit:cover;display:block;" loading="lazy" width="200" height="133" />
+            </div>
+            <div style="padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+              <span style="font-size:11px;text-transform:uppercase;color:#94a3b8;letter-spacing:0.05em;">Leia Também</span>
+              <span style="font-size:14px;font-weight:700;color:#1e293b;line-height:1.35;">Climatizador Ventisol: Qual Tamanho Serve para Sua Casa</span>
             </div>
           </a>
           <a href="/climatizador-midea" rel="noopener" style="text-decoration:none;background:#ffffff;border:1px solid #e8e8e8;border-radius:14px;overflow:hidden;display:flex;align-items:stretch;">

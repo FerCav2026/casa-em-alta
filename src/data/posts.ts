@@ -783,6 +783,16 @@ export const posts: Post[] = [
     categoria: 'rankings-e-listas',
     categoriaLabel: 'Rankings e Listas',
     categoriaColor: 'bg-green-100 text-green-700',
+  },
+  {
+    slug: 'climatizador-philco',
+    titulo: 'Climatizador Philco: 5 Modelos, Incluindo o Quente e Frio',
+    resumo: 'Climatizador Philco: comparamos 5 modelos, do PCL10QF que também aquece ao PCL14F de 14 litros, por consumo, tanque e notas.',
+    tempo: '8 min de leitura',
+    imagem: '/images/climatizador-philco/capa-climatizador-philco.webp',
+    categoria: 'rankings-e-listas',
+    categoriaLabel: 'Rankings e Listas',
+    categoriaColor: 'bg-green-100 text-green-700',
   }
 ];
 
