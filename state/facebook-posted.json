@@ -71,7 +71,8 @@
     "potes-hermeticos",
     "freezer-horizontal-pequeno",
     "varal-de-chao",
-    "climatizador-ventisol"
+    "climatizador-ventisol",
+    "climatizador-philco"
   ],
   "indicacasa": [
     "11921",
@@ -185,6 +186,7 @@
     "15005",
     "15034",
     "15055",
-    "15064"
+    "15064",
+    "15072"
   ]
 }
